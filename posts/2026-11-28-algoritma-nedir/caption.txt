@@ -8,9 +8,9 @@ Reels'te en önemli 4 tahmin:
 • Beğenir misin?
 • Sesine tıklayıp ses sayfasına gider misin? (Instagram bunu "kendi videonu yapmak isteyebilirsin" işareti olarak görüyor.)
 
-Bu tahminlerde en çok senin son hareketlerin sayılıyor: Son zamanlarda beğendiğin, kaydettiğin, paylaştığın ve yorum yaptığın Reels'ler. Ardından paylaşan kişiyle etkileşim geçmişin, videonun kendisi (ses, görüntü, popülerlik) ve paylaşan hesap geliyor.
+Bu tahminlerde en çok senin son hareketlerin sayılıyor: son zamanlarda beğendiğin, kaydettiğin, paylaştığın ve yorum yaptığın Reels'ler. Ardından paylaşan kişiyle etkileşim geçmişin, videonun kendisi (ses, görüntü, popülerlik) ve paylaşan hesap geliyor.
 
-Yani algoritma, ne yapacağını tahmin etmeye çalışan bir sistem. Ona yön veren de senin davranışın.
+Yani algoritma, senin ne yapacağını tahmin etmeye çalışan bir sistem. Ona yön veren de senin davranışın.
 
 Sen Instagram'da en çok hangi bölümde vakit geçiriyorsun? Yorumlara yaz.
 
