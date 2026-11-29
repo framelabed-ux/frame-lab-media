@@ -923,6 +923,29 @@
       ],
       "media_id": "18110076407256142",
       "published_at": "2026-11-28T19:16+03:00"
+    },
+    {
+      "slug": "2026-11-29-black-friday-rekor",
+      "kind": "short-reel",
+      "style": "oyun",
+      "media_id": "17867159262696566",
+      "publish_date": "2026-11-29",
+      "published_at": "2026-11-29T09:00+03:00",
+      "cover_type": "gorsel",
+      "cover_tone": "light",
+      "topic_area": "para",
+      "files": [
+        "posts/2026-11-29-black-friday-rekor/reel.mp4"
+      ],
+      "cover": "posts/2026-11-29-black-friday-rekor/cover.jpg",
+      "music": "funk",
+      "music_seed": 2911,
+      "voice": false,
+      "caption": "ABD'de Black Friday'de insanlar bir günde internetten 13,1 milyar dolar harcadı. Bu bir rekor.\n\nAdobe Analytics'in verisine göre online harcama geçen yıla göre %11 arttı. Elektronik ve oyuncak alışverişi öne çıktı.\n\nMağaza tarafı ise ters yönde: RetailNext'in ilk verisine göre mağazalara gelen müşteri sayısı geçen yıla göre %2,9 azaldı.\n\nKüçük bir işin varsa ders basit: İndirimini nerede duyurduğun önemli. Bu yıl alışveriş ekrana biraz daha taşındı.\n\nSen bu indirim döneminde bir şey aldın mı? İnternetten mi, mağazadan mı? Yorumlara yaz.\n\nKaynak: Reuters ve AP (28 Kasım 2026). Veriler: Adobe Analytics, RetailNext.\n\n#blackfriday #eticaret #alışveriş #indirim #dijitalpazarlama #girişimcilik #küçükişletme",
+      "sources": [
+        "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html",
+        "https://www.ksl.com/article/51648616/shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
+      ]
     }
   ],
   "queue": [
@@ -1281,7 +1304,8 @@
     "whatsapp-zamanlanmis-mesaj",
     "saatlik-mi-proje-basi-mi",
     "tidal-yapay-zeka-muzik-yasagi",
-    "instagram-algoritmasi-nedir"
+    "instagram-algoritmasi-nedir",
+    "black-friday-2026-online-rekor"
   ],
   "hot_pending": [
     {
@@ -1864,6 +1888,40 @@
       },
       "note": "doksan-dokuz 2. günde 219 erişim (skip %50, 7,6 sn, 0 paylaşım). turuncu-mavi-afisler 145. Takipçi 9 → 9.",
       "lesson": "Şimdiye kadarki en kötü açılış: telefonda teklif formu (arayüz, karakter yok) ile açılan akşam Reel'i %91 skip, 1,6 sn. Aynı gün 0. karede izleyiciye bakan büyük 3D Kare ile açılan sabah Reel'i %54 skip. Bugün iki gönderi de 0. karede büyük Kare ile açıldı: akşam Reel'i Kare'nin 'Instagram'da tek bir algoritma yok' cümlesiyle (sonucu önce söyleyen kanca), sabah Reel'i oyun sahnesinde Kare + kapıda silinen kaset ile."
+    },
+    {
+      "date": "2026-11-29",
+      "followers": 9,
+      "yesterday_morning": {
+        "media_id": "17994682997863751",
+        "slug": "2026-11-28-tidal-yapay-zeka",
+        "kind": "short-reel",
+        "style": "oyun",
+        "reach": 114,
+        "views": 131,
+        "skip_rate": 0.458,
+        "avg_watch_s": 5.1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 1
+      },
+      "yesterday_evening": {
+        "media_id": "18110076407256142",
+        "slug": "2026-11-28-algoritma-nedir",
+        "kind": "reel",
+        "style": "3d (seslendirmesiz)",
+        "reach": 99,
+        "views": 113,
+        "skip_rate": 0.738,
+        "avg_watch_s": 3.5,
+        "shares": 0,
+        "saved": 0,
+        "likes": 1,
+        "comments": 0,
+        "note": "Yayından ~15 saat sonra ölçüldü"
+      },
+      "note": "doksan-dokuz 219 (skip %50, 7,6 sn). youtube-tv-izlenme 1.203 (skip %41, 15,4 sn). Son 7 günde test havuzunu geçen yeni Reel yok. Takipçi 9 → 9.",
+      "lesson": "Oyun tarzı sabah Reel'i şimdiye kadarki en iyi sabah skip'i (%46) ama 0 paylaşım; 3D akşam Reel'i (büyük Kare + 'tek algoritma yok') %74 skip, 3,5 sn: konuşan 3D Kare + üstte iki satır yazı açılışı tutmadı. Sessiz açılışta oyun sahneleri en iyisi (YouTube TV %41, Tidal %46, Doksan dokuz %50). Bugün sabah oyun tarzında, 0. karede hareket (para yağmuru + sayaç) ve herkesin bildiği Black Friday ile açıldı; akşam 3D Reel'i konuşan Kare yerine ilk karede dağınık bir slaytın titrediği ve Kare'nin şaşırdığı bir 'sorun' sahnesiyle açılıyor."
     }
   ],
   "planned_reels": [
