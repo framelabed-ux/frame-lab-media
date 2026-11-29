@@ -1,0 +1,149 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#111114;overflow:hidden}#g{position:absolute;left:0;top:0;width:1080px;height:1920px}#o{position:absolute;left:0;top:0}</style></head>
+<body><canvas id="g" width="600" height="1067"></canvas><canvas id="o" width="1080" height="1920"></canvas>
+<script>
+/* Frame Lab akşam Reel'i 29 Kasım (3D, Kare Açıklıyor): Sunumun neden ucuz görünüyor?
+   Mini hikâye: dağınık bir slayt titrer, 3D Kare şaşırır; üç kural slaytı adım adım toparlar (yazı tipleri ikiye iner,
+   her şey tek çizgiye hizalanır, gereksiz süsler uçar); önce/sonra; Kare izleyiciye sorar. Genel tasarım tavsiyesi, istatistik yok. */
+const FS="#version 300 es\nprecision highp float;\nuniform vec2 R; uniform int SC; uniform float T; uniform int FACE;\nuniform vec3 BG0, BG1, RIMA, RIMB, OBJ; uniform vec2 GC; uniform float GR; uniform float YAW, PITCH, ZOOM, OY;\nout vec4 o;\nint M; vec3 LP;\nmat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}\nfloat sdRB(vec3 p, vec3 b, float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}\nfloat sdCap(vec3 p, vec3 a, vec3 b, float r){vec3 pa=p-a,ba=b-a;float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);return length(pa-ba*h)-r;}\nfloat sdRCyl(vec3 p, float ra, float rb, float h){vec2 d=vec2(length(p.xz)-ra+rb,abs(p.y)-h+rb);return min(max(d.x,d.y),0.)+length(max(d,0.))-rb;}\nfloat sdTorus(vec3 p, vec2 t){vec2 q=vec2(length(p.xy)-t.x,p.z);return length(q)-t.y;}\nfloat sdTri(vec2 p, float r){const float k=1.7320508;p.x=abs(p.x)-r;p.y=p.y+r/k;if(p.x+k*p.y>0.)p=vec2(p.x-k*p.y,-k*p.x-p.y)/2.;p.x-=clamp(p.x,-2.*r,0.);return -length(p)*sign(p.y);}\nfloat sdBox2(vec2 p, vec2 b, float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}\nfloat sdGear(vec3 p, float R, float N, float th, float ang){\n  float r=length(p.xy); float a=atan(p.y,p.x)+ang;\n  float tooth=smoothstep(-.3,.3,cos(N*a))*.075;\n  float d2=(r-(R+tooth))*.7;\n  d2=max(d2,R*.34-r);\n  vec2 w=vec2(d2,abs(p.z)-th);\n  return min(max(w.x,w.y),0.)+length(max(w,0.))-.02;\n}\nvoid U(float d, int m, inout float D){if(d<D){D=d;M=m;}}\nfloat GY;\nfloat map(vec3 p){\n  float D=1e9; M=0;\n  U(p.y-GY, 5, D);\n  vec3 q=p; q.y-=OY; q.y-=0.03*sin(T*2.0); q.xz*=rot(YAW+0.12*sin(T*1.3)); q.yz*=rot(PITCH);\n  if(SC==0){ // Kare\n    float head=sdRB(q-vec3(0.,.15,0.), vec3(.62,.5,.34), .17);\n    float cut=sdRB(q-vec3(0.,.15,.36), vec3(.49,.37,.05), .11);\n    head=max(head,-cut);\n    U(head,1,D);\n    float scr=sdRB(q-vec3(0.,.15,.29), vec3(.485,.365,.03), .10);\n    if(scr<D){D=scr;M=2;LP=q;}\n    U(sdCap(q,vec3(0.,.62,0.),vec3(0.,.93,0.),.028),1,D);\n    U(length(q-vec3(0.,1.0,0.))-.095,3,D);\n    U(sdRCyl(q-vec3(0.,-.42,0.),.10,.02,.10),1,D);\n    U(sdRB(q-vec3(0.,-.56,0.), vec3(.40,.05,.17), .05),4,D);\n  } else if(SC==1){ // oynat d\u00fc\u011fmesi\n    vec2 t2=vec2(q.y,q.x+.08);\n    float d2=sdTri(t2,.40)-.20;\n    vec2 w=vec2(d2,abs(q.z)-.13);\n    U(min(max(w.x,w.y),0.)+length(max(w,0.))-.09,1,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(.98,.62,-.3))-.15,6,D);\n    U(length(s-vec3(-.9,-.55,.35))-.09,7,D);\n    U(length(s-vec3(-.82,.78,-.5))-.11,3,D);\n  } else if(SC==2){ // madeni paralar\n    for(int i=0;i<4;i++){\n      float fi=float(i);\n      vec3 c=q-vec3(.05*sin(fi*2.1)-.15,-.48+fi*.15,.04*cos(fi*1.7));\n      float d=sdRCyl(c,.50,.035,.068);\n      if(i==3){ float g=abs(sdBox2(c.xz,vec2(.22),.07))-.022; d=max(d,-max(g,.045-c.y)); }\n      U(d,1,D);\n    }\n    vec3 c=q-vec3(.72,-.20,.12); c.xy*=rot(-1.18);\n    float d=sdRCyl(c,.50,.035,.068);\n    float g=abs(sdBox2(c.xz,vec2(.22),.07))-.022; d=max(d,-max(g,.045-c.y));\n    U(d,1,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(-.95,.55,-.2))-.12,6,D);\n    U(length(s-vec3(1.05,.75,-.5))-.08,3,D);\n  } else if(SC==4){ // saatli mesaj balonu\n    float bb=sdRB(q, vec3(.70,.52,.13), .26);\n    vec3 tq=q-vec3(-.42,-.58,0.); tq.xy*=rot(.65);\n    bb=min(bb, sdRB(tq, vec3(.13,.17,.10), .07));\n    U(bb,1,D);\n    vec3 cq=q-vec3(0.,0.,.14);\n    U(sdRCyl(cq.xzy, .36, .03, .035),7,D);\n    U(sdTorus(cq,vec2(.36,.035)),4,D);\n    float ah=-T*2.4, am=-T*9.0;\n    U(sdCap(cq,vec3(0.,0.,.04),vec3(.20*sin(ah),.20*cos(ah),.04),.028),4,D);\n    U(sdCap(cq,vec3(0.,0.,.06),vec3(.29*sin(am),.29*cos(am),.06),.022),6,D);\n    U(length(cq-vec3(0.,0.,.07))-.045,6,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(1.0,.70,-.3))-.12,6,D);\n    U(length(s-vec3(-1.0,.62,-.4))-.08,3,D);\n  } else if(SC==5){ // dört çark: akış, hikâyeler, keşfet, Reels\n    for(int i=0;i<4;i++){\n      float fi=float(i);\n      vec2 c=vec2(mod(fi,2.)<.5?-.46:.46, fi<1.5?.46:-.46);\n      float sp=(i==0?.5:(i==1?-.9:(i==2?1.4:-2.2)));\n      U(sdGear(q-vec3(c,0.),.34,10.,.09,T*sp+fi), i==3?6:1, D);\n    }\n  } else if(SC==6){ // büyük Reels çarkı + oynat simgesi\n    U(sdGear(q,.78,16.,.12,T*.7),6,D);\n    vec2 t2=vec2(q.y,q.x+.03);\n    float d2=sdTri(t2,.14)-.04;\n    vec2 w=vec2(d2,abs(q.z)-.10);\n    U(min(max(w.x,w.y),0.)+length(max(w,0.))-.03,7,D);\n  } else if(SC==3){ // yüzde etiketi\n    float tg=sdRB(q, vec3(.44,.64,.05), .12);\n    tg=max(tg,-(length(q.xy-vec2(0.,.42))-.085));\n    U(tg,6,D);\n    U(sdTorus(q-vec3(0.,.42,0.),vec2(.10,.022)),4,D);\n    U(sdCap(q,vec3(0.,.52,0.),vec3(-.05,1.1,-.1),.012),4,D);\n    U(length(q-vec3(-.17,.02,.06))-.085,1,D);\n    U(length(q-vec3(.17,-.40,.06))-.085,1,D);\n    U(sdCap(q,vec3(.19,.08,.06),vec3(-.19,-.46,.06),.04),1,D);\n  }\n  return D;\n}\nvec3 nrm(vec3 p){vec2 e=vec2(.0012,0.);int m=M;vec3 n=normalize(vec3(map(p+e.xyy)-map(p-e.xyy),map(p+e.yxy)-map(p-e.yxy),map(p+e.yyx)-map(p-e.yyx)));M=m;return n;}\nfloat shadow(vec3 ro, vec3 rd){float r=1.,t=.03;for(int i=0;i<48;i++){float h=map(ro+rd*t);r=min(r,9.*h/t);t+=clamp(h,.02,.25);if(r<.01||t>6.)break;}return clamp(r,0.,1.);}\nfloat ao(vec3 p, vec3 n){float a=0.,s=1.;for(int i=1;i<=5;i++){float h=.05*float(i);a+=(h-map(p+n*h))*s;s*=.72;}return clamp(1.-2.2*a,0.,1.);}\nvec3 lin(vec3 c){return pow(c,vec3(2.2));}\nvec3 bg(vec2 uv){float d=length((uv-GC)*vec2(1.,.85))/GR;return mix(lin(BG0),lin(BG1),smoothstep(0.,1.,d));}\nvec3 env(vec3 d){float t=smoothstep(.35,.95,d.y);float box=smoothstep(.55,.75,d.y)*smoothstep(.9,.2,abs(d.x));return vec3(.10)+vec3(1.4)*box+vec3(.25)*t;}\nvec3 face(vec3 q){\n  vec2 p=q.xy-vec2(0.,.15); vec3 c=vec3(0.);\n  float aa=.006;\n  vec2 e=vec2(abs(p.x)-.19,p.y-.05);\n  float eye;\n  if(FACE==2){ eye=abs(length(e-vec2(0.,-.03))-.075)-.02; eye=max(eye,-(e.y+.03)); }\n  else if(FACE==3){ eye=sdBox2(e-vec2(0.,-.02),vec2(.08,.018),.018); }\n  else eye=length(e)-.075;\n  c+=vec3(1.)*smoothstep(aa,-aa,eye);\n  if(FACE==1){ c*=smoothstep(-aa,aa,length(e-vec2(-.02*sign(p.x)+.0,-.015))-.032); c+=vec3(1.)*smoothstep(aa,-aa,abs(length(p-vec2(0.,-.15))-.04)-.014); }\n  else if(FACE==3){ c+=vec3(1.)*smoothstep(aa,-aa,abs(length(p-vec2(0.,-.15))-.03)-.012); }\n  else { float m=abs(length(p-vec2(0.,-.08))-.11)-.018; m=max(m,p.y+.11); c+=vec3(1.)*smoothstep(aa,-aa,m); }\n  vec2 k=abs(p)-vec2(.40,.28);\n  float tick=min(max(abs(k.x)-.008,abs(k.y+.035)-.04),max(abs(k.y)-.008,abs(k.x+.035)-.04));\n  c+=lin(vec3(.776,.949,.306))*.9*smoothstep(aa,-aa,tick);\n  return c;\n}\nvec3 shade(vec2 uv){\n  vec3 ro=vec3(0.,.25,ZOOM), ta=vec3(0.,.12,0.);\n  if(SC==2){ro=vec3(0.,1.25,ZOOM);ta=vec3(0.,-.1,0.);}\n  vec3 f=normalize(ta-ro), r=normalize(cross(f,vec3(0.,1.,0.))), u=cross(r,f);\n  vec3 rd=normalize(f*3.6+r*uv.x+u*uv.y);\n  float t=0.; int m=0; bool hit=false;\n  for(int i=0;i<140;i++){float h=map(ro+rd*t); if(h<.0008){hit=true;break;} t+=h; if(t>14.)break;}\n  vec3 B=bg(uv);\n  if(!hit) return B;\n  m=M; vec3 lp=LP; vec3 p=ro+rd*t; vec3 n=nrm(p);\n  vec3 L=normalize(vec3(-.45,.9,.55));\n  float sh=shadow(p+n*.004,L), a=ao(p,n);\n  if(m==5){ float k=mix(.42,1.,sh)*mix(.6,1.,a); return B*k; }\n  vec3 alb; float rough=.35; vec3 em=vec3(0.);\n  if(m==1) alb=lin(OBJ);\n  else if(m==2){ alb=vec3(.012); rough=.08; em=face(lp)*1.25; }\n  else if(m==3) alb=lin(vec3(1.,.18,.56));\n  else if(m==4){ alb=vec3(.02); rough=.25; }\n  else if(m==6) alb=lin(vec3(1.,.18,.56));\n  else if(m==7){ alb=vec3(.92); rough=.5; }\n  else if(m==9){ alb=lin(OBJ)*mix(.42,1.,smoothstep(.25,.45,abs(fract(lp.y*11.)-.5)*2.)); rough=.3; }\n  else alb=vec3(.9);\n  float nl=max(dot(n,L),0.), nv=max(dot(n,-rd),0.);\n  vec3 col=alb*(nl*sh*1.15+ (0.22+.20*n.y)*a);\n  col+=alb*.35*lin(RIMA)*max(dot(n,normalize(vec3(.9,.1,-.3))),0.)*a;\n  col+=alb*.35*lin(RIMB)*max(dot(n,normalize(vec3(-.9,.2,-.2))),0.)*a;\n  float fr=.04+.96*pow(1.-nv,5.);\n  vec3 h=normalize(L-rd);\n  col+=pow(max(dot(n,h),0.),mix(220.,40.,rough))*sh*(1.-rough)*1.2;\n  col+=env(reflect(rd,n))*fr*a*(1.-rough*.5);\n  col+=pow(1.-nv,2.5)*(lin(RIMA)*smoothstep(-.2,.9,n.x)+lin(RIMB)*smoothstep(-.2,.9,-n.x))*.55;\n  if(m==4||m==2) return col*.0+alb*(nl*sh+.2*a)+env(reflect(rd,n))*fr*a+pow(max(dot(n,h),0.),200.)*sh+em;\n  return col+em;\n}\nfloat hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}\nvoid main(){\n  GY=(SC==5?-1.05:(SC==6?-1.02:(SC==0?-.78:(SC==1?-1.05:(SC==3?-.71:(SC==4?-.92:-.55))))))+OY;\n  vec3 c=vec3(0.);\n  c=shade((2.*gl_FragCoord.xy-R)/R.y);\n  c=c*(2.51*c+.03)/(c*(2.43*c+.59)+.14);\n  c=pow(clamp(c,0.,1.),vec3(1./2.2));\n  c+=(hash(gl_FragCoord.xy)-.5)/255.*2.;\n  o=vec4(c,1.);\n}";
+const g=document.getElementById('g').getContext('webgl2',{preserveDrawingBuffer:true});
+const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw g.getShaderInfoLog(x);return x};
+const P=g.createProgram();g.attachShader(P,sh(g.VERTEX_SHADER,'#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));g.attachShader(P,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(P);g.useProgram(P);
+const B=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,B);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
+const L=g.getAttribLocation(P,'a');g.enableVertexAttribArray(L);g.vertexAttribPointer(L,2,g.FLOAT,false,0,0);g.viewport(0,0,600,1067);
+const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);
+function U(k,v){const u=g.getUniformLocation(P,k);if(k=='SC'||k=='FACE')g.uniform1i(u,v);else if(Array.isArray(v)&&v.length==3)g.uniform3fv(u,v);else if(Array.isArray(v))g.uniform2fv(u,v);else g.uniform1f(u,v);}
+const O=document.getElementById('o').getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', WHITE='#FFFFFF', GREY='#8A8880';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), sm=x=>{x=clamp(x);return x*x*(3-2*x)};
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function big(txt,x,y,size,fill,lh=0.98){O.font=`900 ${size}px "Inter Display"`;O.letterSpacing=(-Math.round(size*0.035))+'px';O.textAlign='center';O.textBaseline='alphabetic';
+  txt.split('\n').forEach((l,i)=>{O.fillStyle=fill;O.fillText(l,x,y+i*size*lh);});O.letterSpacing='0px';}
+function sub(txt,x,y,size,fill,a=1){if(a<=0)return;O.globalAlpha=a;O.font=`600 ${size}px "Inter"`;O.textAlign='center';O.textBaseline='alphabetic';O.fillStyle=fill;
+  txt.split('\n').forEach((l,i)=>O.fillText(l,x,y+i*size*1.3));O.globalAlpha=1;}
+function pill(txt,x,y,size,bg,fg,a=1,sc=1,border=null){if(sc<=0.01||a<=0)return;O.save();O.globalAlpha=a;O.translate(x,y);O.scale(sc,sc);O.font=`800 ${size}px "Inter"`;const w=O.measureText(txt).width+size*1.6,h=size*2;
+  O.beginPath();O.roundRect(-w/2,-h/2,w,h,h/2);O.fillStyle=bg;O.fill();if(border){O.lineWidth=4;O.strokeStyle=border;O.stroke();}O.fillStyle=fg;O.textAlign='center';O.textBaseline='middle';O.fillText(txt,0,size*.06);O.restore();}
+
+
+window.DUR=31.0;
+window.SFX=[[0.05,'whoosh'],[0.4,'pop2'],[4.5,'whoosh'],[5.4,'pop'],[6.0,'pop'],[6.6,'pop'],[7.2,'pop'],[7.8,'pop2'],[10.5,'whoosh'],[11.4,'pop'],[11.7,'pop'],[12.0,'pop'],[12.3,'pop'],[12.6,'pop2'],[16.5,'whoosh'],[17.3,'pop'],[17.6,'pop'],[17.9,'pop'],[18.6,'ding'],[22.0,'whoosh'],[22.6,'pop'],[23.2,'pop2'],[26.0,'whoosh'],[27.0,'pop']];
+const DARK0='#2E2E36', DARK1='#111114';
+/* Slayt: 840x472 kart. Öğeler dağınık (font0, x0, rot0) → toparlanmış (font1, x1). */
+const SW=840, SH=472;
+const EL=[
+  {t:'Yeni Kampanya Planı', f0:'700 62px "Comic Relief"', f1:'800 60px "Inter Display"', c0:PINK, c1:INK, x0:150, y0:108, y1:118, r0:-0.04},
+  {t:'Ocak – Mart', f0:'400 40px "Courier 10 Pitch"', f1:'500 36px "Inter"', c0:'#3A7BD5', c1:'#6B6A66', x0:470, y0:170, y1:176, r0:0.03},
+  {t:'• Hedef kitle', f0:'italic 400 44px "Gelasio"', f1:'500 40px "Inter"', c0:INK, c1:INK, x0:96, y0:262, y1:282, r0:0.02},
+  {t:'• Bütçe', f0:'400 56px "Anton"', f1:'500 40px "Inter"', c0:'#2E9E5B', c1:INK, x0:300, y0:338, y1:346, r0:-0.05},
+  {t:'• Takvim', f0:'700 38px "Comic Relief"', f1:'500 40px "Inter"', c0:INK, c1:INK, x0:150, y0:410, y1:410, r0:0.04},
+];
+const X1=60;
+/* durum: fsw[i] (0 dağınık font → 1 düzgün), al[i] (0 → 1 hizalı), cl (0 süs var → 1 süs gitti), wob (titreme) */
+function drawSlide(st,ox,oy,sc,rot=0){
+  O.save();O.translate(ox+SW*sc/2,oy+SH*sc/2);O.rotate(rot);O.scale(sc,sc);O.translate(-SW/2,-SH/2);
+  O.fillStyle='rgba(0,0,0,0.35)';O.beginPath();O.roundRect(10,18,SW,SH,22);O.fill();
+  O.fillStyle=WHITE;O.beginPath();O.roundRect(0,0,SW,SH,22);O.fill();
+  O.save();O.beginPath();O.roundRect(0,0,SW,SH,22);O.clip();
+  // süsler: noktalı çerçeve, yıldız, ok (cl ile uçar)
+  const cl=st.cl;
+  if(cl<1){
+    O.save();O.globalAlpha=1-clamp(cl*1.6);O.setLineDash([10,12]);O.lineWidth=5;O.strokeStyle='#E8A33D';O.strokeRect(16-cl*40,16-cl*40,SW-32+cl*80,SH-32+cl*80);O.restore();
+    const sx=700+cl*420, sy=290-cl*260; O.save();O.translate(sx,sy);O.rotate(0.3+st.wob*0.2+cl*2);O.globalAlpha=1-clamp((cl-0.3)*2);
+    O.beginPath();for(let k=0;k<24;k++){const a=k/24*Math.PI*2, r=k%2?54:82;O.lineTo(Math.cos(a)*r,Math.sin(a)*r);}O.closePath();O.fillStyle='#FFD23F';O.fill();O.lineWidth=4;O.strokeStyle=INK;O.stroke();
+    O.font='900 30px "Inter"';O.fillStyle=INK;O.textAlign='center';O.textBaseline='middle';O.fillText('YENİ!',0,2);O.restore();
+    const ax=560-cl*500, ay=392+cl*200; O.save();O.globalAlpha=1-clamp((cl-0.2)*2);O.translate(ax,ay);O.rotate(-0.45);O.fillStyle='#3A7BD5';
+    O.beginPath();O.moveTo(0,-12);O.lineTo(90,-12);O.lineTo(90,-30);O.lineTo(132,0);O.lineTo(90,30);O.lineTo(90,12);O.lineTo(0,12);O.closePath();O.fill();O.restore();
+  }
+  // hizalama çizgisi
+  if(st.guide>0){O.save();O.globalAlpha=st.guide;O.setLineDash([16,12]);O.lineWidth=5;O.strokeStyle=PINK;O.beginPath();O.moveTo(X1-16,30);O.lineTo(X1-16,SH-30);O.stroke();O.restore();}
+  EL.forEach((e,i)=>{
+    const fs=st.fsw[i], a=st.al[i];
+    const x=e.x0+(X1-e.x0)*a, y=e.y0+(e.y1-e.y0)*st.sp, r=e.r0*(1-a)+st.wob*e.r0*0.6*(1-a);
+    const s=st.pop?st.pop[i]:1;
+    O.save();O.translate(x,y);O.rotate(r);O.scale(s,s);
+    O.font=fs>=0.5?e.f1:e.f0;O.fillStyle=fs>=0.5?e.c1:e.c0;O.textAlign='left';O.textBaseline='alphabetic';O.letterSpacing='0px';
+    O.fillText(e.t,0,0);O.restore();
+  });
+  O.restore();O.restore();
+}
+function popAt(t,t0){const d=t-t0;if(d<0)return 1;if(d<0.1)return 1+d/0.1*0.18;if(d<0.25)return 1.18-(d-0.1)/0.15*0.18;return 1;}
+function chip(txt,x,y,bg,fg,sc){pill(txt,x,y,34,bg,fg,1,sc);}
+window.render=function(t){
+  let p={SC:0,FACE:0,T:t,BG0:DARK0,BG1:DARK1,RIMA:'#C6F24E',RIMB:'#FF2E93',OBJ:'#C6F24E',GC:[0,-0.35],GR:1.25,YAW:-0.3,PITCH:0.06,ZOOM:13.0,OY:-1.78};
+  const talk=f=>(Math.floor(f*7)%2===0)?0:1;
+  // Kare (3D): slaytın altında; sahneye göre yüz ve dönüş
+  if(t<4.5){ p.FACE=1; p.YAW=-0.35+0.08*Math.sin(t*6); }
+  else if(t<22){ const lt=(t-4.5)%6; p.YAW=-0.25+0.05*Math.sin(t*2.2); p.FACE=(lt>1.0&&lt<3.4)?2:talk(t); if(t>=16.5&&t<17.0)p.YAW+= (1-ease((t-16.5)/0.5))*6.28; }
+  else if(t<26){ const lt=t-22; p.FACE=2; p.YAW=0.1*Math.sin(lt*2); p.ZOOM=13.0; p.OY=-1.82; }
+  else { const lt=t-26, e=ease(lt/0.7); p.ZOOM=13.0-3.9*e; p.OY=-1.78+1.45*e; p.YAW=-0.9*(1-e)-0.12*e+0.05*Math.sin(lt*2); p.FACE=lt>1.4?2:talk(lt); p.GC=[0,-0.35+0.3*e]; }
+  for(const k of ['BG0','BG1','RIMA','RIMB','OBJ']) p[k]=hx(p[k]);
+  U('R',[600,1067]); for(const k in p) U(k,p[k]); g.drawArrays(g.TRIANGLES,0,3);
+  O.clearRect(0,0,1080,1920);
+  const st={fsw:[0,0,0,0,0],al:[0,0,0,0,0],cl:0,sp:0,guide:0,wob:Math.sin(t*9),pop:[1,1,1,1,1]};
+  // kuralların birikimli durumu
+  for(let i=0;i<5;i++){const tf=5.4+i*0.6; st.fsw[i]=t>=tf?1:0; st.pop[i]*=popAt(t,tf);}
+  for(let i=0;i<5;i++){const ta=11.4+i*0.3; st.al[i]=back((t-ta)/0.45); if(t>=ta) st.pop[i]*=popAt(t,ta+0.3);}
+  st.guide=t<10.8?0:(t<16.2?clamp((t-10.8)/0.3):clamp(1-(t-16.2)/0.3));
+  st.cl=clamp((t-17.2)/0.9); st.sp=ease((t-17.6)/0.8);
+  if(t>=10.5) st.wob=st.wob*clamp(1-(t-10.5)/1.5);
+  const SX=120, SY=520;
+  if(t<22){
+    const rot=t<10.5?0.012*Math.sin(t*7):0;
+    drawSlide(st,SX,SY,1,rot);
+  }
+  if(t<4.5){
+    big('Sunumun neden',540,330,96,WHITE,1.0);
+    big('ucuz görünüyor?',540,432,96,LIME,1.0);
+    sub('Çoğu zaman sebep tasarım değil, düzen.',540,1085,42,WHITE,clamp((t-1.4)/0.3));
+    pill('Kare Açıklıyor',540,175,34,PINK,WHITE,1,back((t-0.3)/0.45));
+  } else if(t<10.5){
+    const lt=t-4.5;
+    big('1. En fazla',540,330,96,WHITE,1.0);
+    O.globalAlpha=clamp((lt-0.25)/0.25); big('iki yazı tipi.',540,432,96,LIME,1.0); O.globalAlpha=1;
+    if(t<5.3) chip('4 yazı tipi',880,500,PINK,WHITE,back((t-4.6)/0.35)); else if(t>=7.8) chip('2 yazı tipi',880,500,LIME,INK,back((t-7.8)/0.35));
+    sub('Bir başlık, bir metin fontu yeter.',540,1085,42,WHITE,clamp((lt-0.8)/0.3));
+  } else if(t<16.5){
+    const lt=t-10.5;
+    big('2. Her şeyi aynı',540,330,96,WHITE,1.0);
+    O.globalAlpha=clamp((lt-0.25)/0.25); big('çizgiye hizala.',540,432,96,LIME,1.0); O.globalAlpha=1;
+    sub('Dağınık yazılar acemi gösterir.',540,1085,42,WHITE,clamp((lt-0.8)/0.3));
+  } else if(t<22){
+    const lt=t-16.5;
+    big('3. Boşluktan',540,330,96,WHITE,1.0);
+    O.globalAlpha=clamp((lt-0.25)/0.25); big('korkma.',540,432,96,LIME,1.0); O.globalAlpha=1;
+    sub('Sayfayı doldurma, nefes aldır.',540,1085,42,WHITE,clamp((lt-0.8)/0.3));
+  } else if(t<26){
+    const lt=t-22;
+    big('Aynı slayt,',540,330,96,WHITE,1.0);
+    big('üç kural sonra.',540,432,96,LIME,1.0);
+    const messy={fsw:[0,0,0,0,0],al:[0,0,0,0,0],cl:0,sp:0,guide:0,wob:Math.sin(t*9),pop:[1,1,1,1,1]};
+    const clean={fsw:[1,1,1,1,1],al:[1,1,1,1,1],cl:1,sp:1,guide:0,wob:0,pop:[1,1,1,1,1]};
+    const e1=back(lt/0.5), e2=back((lt-0.6)/0.5), sc=0.5;
+    if(e1>0.01){O.save();O.globalAlpha=clamp(lt/0.2);drawSlide(messy,50,660-(1-e1)*80,sc,0.012*Math.sin(t*7));O.restore();
+      pill('Önce',50+SW*sc/2,615,34,'#3A3A44',WHITE,1,e1);}
+    if(e2>0.01){O.save();O.globalAlpha=clamp((lt-0.6)/0.2);drawSlide(clean,610,660-(1-e2)*80,sc,0);O.restore();
+      pill('Sonra',610+SW*sc/2,615,34,LIME,INK,1,e2);}
+    sub('Bir dahaki sunumunda bu üçünü dene.',540,1085,42,WHITE,clamp((lt-1.2)/0.3));
+  } else {
+    const lt=t-26;
+    big('Sunumu olan',540,300,92,WHITE,1.0);
+    big('arkadaşına',540,395,92,WHITE,1.0);
+    big('gönder.',540,490,92,LIME,1.0);
+    pill('Kaydet, lazım olur',540,1395,46,PINK,WHITE,1,back((lt-1.0)/0.45));
+    sub('Her akşam dijital dünyadan bir şeyi\n30 saniyede çözüyoruz.',540,1505,38,'#D8D6CF',clamp((lt-2.0)/0.3));
+    sub('Yarınki: Logon küçükken okunuyor mu?',540,1615,38,LIME,clamp((lt-2.6)/0.3));
+  }
+};
+window.renderCover=function(){
+  let p={SC:0,FACE:1,T:0.4,BG0:DARK0,BG1:DARK1,RIMA:'#C6F24E',RIMB:'#FF2E93',OBJ:'#C6F24E',GC:[0,-0.35],GR:1.2,YAW:-0.3,PITCH:0.08,ZOOM:11.6,OY:-1.22};
+  for(const k of ['BG0','BG1','RIMA','RIMB','OBJ']) p[k]=hx(p[k]);
+  U('R',[600,1067]); for(const k in p) U(k,p[k]); g.drawArrays(g.TRIANGLES,0,3);
+  O.clearRect(0,0,1080,1920);
+  pill('Kare Açıklıyor',540,345,36,PINK,WHITE,1,1);
+  big('Sunumun ucuz',540,480,104,WHITE,1.0);
+  big('mu görünüyor?',540,588,104,LIME,1.0);
+  const messy={fsw:[0,0,0,0,0],al:[0,0,0,0,0],cl:0,sp:0,guide:0,wob:0.6,pop:[1,1,1,1,1]};
+  drawSlide(messy,190,680,0.83,-0.03);
+};
+window.render(0);
+</script></body></html>

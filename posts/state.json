@@ -950,6 +950,26 @@
   ],
   "queue": [
     {
+      "slug": "2026-11-29-sunum-ucuz-gorunuyor",
+      "kind": "reel",
+      "style": "3d",
+      "publish_date": "2026-11-29",
+      "cover_type": "tipografi",
+      "topic_area": "tasarim",
+      "files": [
+        "posts/2026-11-29-sunum-ucuz-gorunuyor/reel.mp4"
+      ],
+      "cover": "posts/2026-11-29-sunum-ucuz-gorunuyor/cover.jpg",
+      "cover_tone": "dark",
+      "music": "lofi",
+      "music_seed": 2912,
+      "voice": false,
+      "caption": "Sunumun ucuz mu görünüyor? Çoğu zaman sebep tasarım değil, düzen.\n\nBir dahaki sunumunda şu üç kuralı dene:\n\n1. En fazla iki yazı tipi. Bir başlık, bir metin fontu yeter. Farkı kalınlık ve boyutla yarat.\n2. Her şeyi aynı çizgiye hizala. Başlık, alt başlık ve maddeler aynı sol çizgiden başlasın. Ortada, solda, sağda dağınık duran yazılar acemi gösterir.\n3. Boşluktan korkma. Sayfayı doldurmak yerine nefes aldır. Yıldızlar, oklar ve süslü çerçeveler çoğu zaman bir şey anlatmaz.\n\nVideodaki slayta bak: Metin hiç değişmedi, yalnızca yazı tipi, hizalama ve boşluk değişti.\n\nBunu sunumu olan bir arkadaşına gönder. Kaydet, lazım olur.\n\nHer akşam dijital dünyadan bir şeyi 30 saniyede çözüyoruz. Yarınki: Logon küçükken okunuyor mu?\n\n#sunum #tasarım #grafiktasarım #tipografi #tasarımipuçları #powerpoint #sunumtasarımı",
+      "sources": [
+        "genel tasarım tavsiyesi; istatistik yok"
+      ]
+    },
+    {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
       "style": "hipergerçekçi",
@@ -1319,7 +1339,8 @@
     "saatlik-mi-proje-basi-mi",
     "tidal-yapay-zeka-muzik-yasagi",
     "instagram-algoritmasi-nedir",
-    "black-friday-2026-online-rekor"
+    "black-friday-2026-online-rekor",
+    "sunum-ucuz-gorunuyor"
   ],
   "hot_pending": [
     {
@@ -1436,9 +1457,31 @@
       "topic": "Visa, Base Design ile marka kimliğini yeniledi ('yeni nesil için')",
       "found": "2026-11-28",
       "big": false,
-      "note": "Dezeen 26 Kasım başlığından görüldü; sayfa bulut ortamında açılamadı, ayrıntılar (logo/renk/yazı tipi değişimi) doğrulanmadı. Marka haberi için resmî görsel gerekiyor (Görseli olmayan marka haberi yok kuralı); görsel alınamadığı için işlenmedi. Ece görsel sağlarsa ya da tarayıcı bağlıysa 'Marka Önce/Sonra' adayı.",
+      "note": "29 Kasım: doğrulandı (It's Nice That 24 Kasım, Design Week). Kelime logo aynı; yeni: kanat ucunu koruyan tek başına 'V' simgesi (uygulama simgesi, hareket, bazı kartlar), Displaay ile yapılan özel yazı tipi Visa Sans (6 ağırlık + italik, 115 dil, logodaki 12° eğim), mavi-sarıya eklenen yeni renkler, yatay 'ilerleme çubuğu' öğesi, yeni işlem sesi. Resmî görsel bulut ortamında alınamadığı için feed'de işlenmedi; 30 Kasım 'Logon küçükken okunuyor mu?' Reel'ine örnek olarak caption'da anılabilir (logo gösterilmeden).",
       "sources": [
+        "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+        "https://www.designweek.co.uk/base-design-refreshes-global-visual-identity-for-visa/",
         "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/"
+      ]
+    },
+    {
+      "key": "instagram-tv-hindistan",
+      "topic": "Instagram for TV Hindistan'da açıldı: yatay geniş ekran Reels, ilgi alanı kanalları, telefondan yansıtma, Arkadaşlar sekmesi, TV başına 5 hesap (Apple TV, Fire TV, Google TV)",
+      "found": "2026-11-29",
+      "big": false,
+      "note": "27 Kasım, Meta newsroom. Türkiye yok; Türkiye'ye gelirse ya da 'TV'de birlikte izleme' açısı (23 Kasım YouTube TV Reel'i iyi gitti) güçlenirse işlenebilir.",
+      "sources": [
+        "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
+      ]
+    },
+    {
+      "key": "spotify-wrapped-2026",
+      "topic": "Spotify Wrapped 2026 henüz yayınlanmadı; son beş yıl ABD Şükran Günü'nden sonraki çarşamba çıktı (tahmin: 2 Aralık, Spotify doğrulamadı)",
+      "found": "2026-11-29",
+      "big": false,
+      "note": "Yayınlanırsa geniş tanınırlıklı trend konusu: aynı gün kontrol et, resmî duyurudan doğrula. 'Kendi Wrapped'ini paylaşırken…' ya da 'markalar Wrapped formatını neden kopyalıyor' açısı.",
+      "sources": [
+        "https://trending.fm/blog/spotify-wrapped-2026-release-date-not-showing/"
       ]
     }
   ],
@@ -2084,7 +2127,9 @@
       "visual_note": "Oyun tarzı: Kare dağınık bir slaytın içinde 'level' geçiyor; her kural bir güçlendirme: fontlar ikiye iner, kutular hizaya kilitlenir, kalabalık öğeler dışarı uçar ve sahne ferahlar. Gerçek uygulama logosu yok.",
       "sources": [
         "genel tavsiye; istatistik yok"
-      ]
+      ],
+      "produced": true,
+      "style_note": "Planda oyun tarzıydı; sabah Reel'i oyun tarzında çıktığı için (aynı tarz art arda olmaz) 3D tarzında üretildi. Ses gelmediği için müzikle; kapanış CTA'sı yorum yerine 'Sunumu olan arkadaşına gönder' (sabah gönderisinde yorum CTA'sı vardı)."
     },
     {
       "date": "2026-11-30",
@@ -2104,10 +2149,46 @@
       "style": "3d",
       "topic_area": "perde-arkasi",
       "title": "Bir Reel'i 30 saniyeye nasıl sığdırıyoruz?",
-      "script": "Bir Reel'i otuz saniyeye nasıl sığdırıyoruz? Üç kesme kuralımız var.\n\nBir: İlk cümle sonucu söyler. Giriş yok, selam yok.\n\nİki: Her cümle tek fikir taşır. İkinci fikir gelirse yeni sahne açarız.\n\nÜç: Bir cümle çıkınca video bozulmuyorsa, o cümle zaten fazlaydı.\n\nBu videoyu da bu kurallarla yaptık.\n\nSen videolarını kaç saniyede tutuyorsun? Yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
+      "script": "Bir Reel'i otuz saniyeye nasıl sığdırıyoruz? Üç kesme kuralımız var.\n\nBir: İlk cümle sonucu söyler. Giriş yok, selam yok.\n\nİki: Her cümle tek fikir taşır. İkinci fikir gelirse yeni sahne açarız.\n\nÜç: Bir cümle çıkınca video bozulmuyorsa, o cümle zaten fazlaydı.\n\nBu videoyu da bu kurallarla yaptık.\n\nSen videolarını kaç saniyede tutuyorsun? Yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Yarınki: Biri fiyatını sorunca ilk ne demelisin?",
       "visual_note": "3D: Kare bir film şeridini makasla keser; her kuralda şeritten bir parça düşer ve kronometre kısalır; sonunda şerit tek ve kısa kalır.",
       "sources": [
         "kendi kurgu kurallarımız; istatistik yok"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "2026-12-02-fiyatini-sorana",
+      "style": "oyun",
+      "topic_area": "para",
+      "title": "Biri fiyatını sorunca ilk ne demelisin?",
+      "script": "Biri sana \"Fiyatın ne kadar?\" diye sorunca hemen rakam verme.\n\nÖnce iki soru sor: Ne zamana lazım? Tam olarak ne istiyorsun?\n\nÇünkü aynı iş, kapsamı değişince bambaşka bir iş olur. Bir logo ile logo, kartvizit ve sosyal medya seti aynı fiyat değildir.\n\nSonra fiyatı yazılı ver, içinde neyin olduğunu ve kaç revizyon olduğunu da yaz.\n\nBunu yeni başlayan bir arkadaşına gönder.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Yarınki: Neden hep üç paket sunulur?",
+      "visual_note": "Oyun tarzı: Kare'nin önüne piksel mesaj balonu düşer ('Fiyatın ne kadar?'); Kare'nin elindeki etiket boş kalır, iki soru balonu 'görev' gibi açılır; kapsam kutuları üst üste binince etiket büyür; sonunda 'teklif' parşömeni ve 'revizyon: 2' rozeti. Gerçek uygulama logosu yok.",
+      "sources": [
+        "genel tavsiye; istatistik yok"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slug": "2026-12-03-uc-paket",
+      "style": "3d",
+      "topic_area": "psikoloji",
+      "title": "Neden hep üç paket sunulur? (orta seçenek etkisi)",
+      "script": "Fiyat listelerinde neden hep üç paket olur?\n\nÇünkü insanlar iki seçenek arasında kararsız kalır, üç seçenekte çoğu zaman ortadakine yönelir. En ucuzu fazla basit, en pahalısı fazla gelir; orta paket \"mantıklı seçim\" gibi görünür.\n\nPaket sunuyorsan şöyle kur: en çok satmak istediğin paketi ortaya koy, en üste daha kapsamlı bir paket ekle.\n\nSen kaç paketle fiyat veriyorsun? Yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Yarınki: Videon sesi kapalı da anlaşılıyor mu?",
+      "visual_note": "3D: üç 3D fiyat kartı yan yana yükselir; Kare'nin gözü kartlar arasında gidip gelir, ortadaki kart pembe ışıkla öne çıkar; sağdaki kart eklenince orta kart 'mantıklı' görünür. Rakam ya da TL tutarı yazılmaz.",
+      "sources": [
+        "Doğrulanacak: orta seçenek / uzlaşma etkisi (Simonson 1989, Journal of Consumer Research) ve Dan Ariely, Predictably Irrational (2008); üretimden önce kaynak açılıp yalnızca doğrulanan ifade kullanılacak, rakam yok"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "2026-12-04-sessiz-izleyen",
+      "style": "oyun",
+      "topic_area": "platform",
+      "title": "Videon sesi kapalı da anlaşılıyor mu?",
+      "script": "Videonu sesi kapalı izleyen biri ne anlıyor?\n\nBasit bir test yap: Videonu sessize al ve ilk üç saniyeye bak. Ne anlattığın yazıyla da belli mi?\n\nDeğilse üç şey ekle: ilk karede tam cümle bir başlık, konuşmanın altyazısı ve kısa satırlar. Altyazı ekranın ortasında dursun; alt kısım Instagram'ın yazılarıyla kapanıyor.\n\nBu testi bir sonraki videonda dene, sonucu yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
+      "visual_note": "Oyun tarzı: Kare bir piksel TV'nin önünde; hoparlör simgesi üstü çizili olunca sahne sessizleşir, Kare'nin sözleri balon yerine altyazı şeridi olarak alttan değil ortadan gelir; 'güvenli alan' kutusu yanıp söner. Instagram logosu yok.",
+      "sources": [
+        "genel tavsiye; kendi verimiz (seslendirmeli/sessiz Reel karşılaştırması, 24 Kasım Reel'i)"
       ]
     }
   ]
