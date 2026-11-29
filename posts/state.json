@@ -946,9 +946,7 @@
         "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html",
         "https://www.ksl.com/article/51648616/shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals"
       ]
-    }
-  ],
-  "queue": [
+    },
     {
       "slug": "2026-11-29-sunum-ucuz-gorunuyor",
       "kind": "reel",
@@ -967,8 +965,12 @@
       "caption": "Sunumun ucuz mu görünüyor? Çoğu zaman sebep tasarım değil, düzen.\n\nBir dahaki sunumunda şu üç kuralı dene:\n\n1. En fazla iki yazı tipi. Bir başlık, bir metin fontu yeter. Farkı kalınlık ve boyutla yarat.\n2. Her şeyi aynı çizgiye hizala. Başlık, alt başlık ve maddeler aynı sol çizgiden başlasın. Ortada, solda, sağda dağınık duran yazılar acemi gösterir.\n3. Boşluktan korkma. Sayfayı doldurmak yerine nefes aldır. Yıldızlar, oklar ve süslü çerçeveler çoğu zaman bir şey anlatmaz.\n\nVideodaki slayta bak: Metin hiç değişmedi, yalnızca yazı tipi, hizalama ve boşluk değişti.\n\nBunu sunumu olan bir arkadaşına gönder. Kaydet, lazım olur.\n\nHer akşam dijital dünyadan bir şeyi 30 saniyede çözüyoruz. Yarınki: Logon küçükken okunuyor mu?\n\n#sunum #tasarım #grafiktasarım #tipografi #tasarımipuçları #powerpoint #sunumtasarımı",
       "sources": [
         "genel tasarım tavsiyesi; istatistik yok"
-      ]
-    },
+      ],
+      "media_id": "18147391360610954",
+      "published_at": "2026-11-29T19:13+03:00"
+    }
+  ],
+  "queue": [
     {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
