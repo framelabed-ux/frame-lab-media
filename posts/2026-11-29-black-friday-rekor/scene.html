@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#F4F1E8;overflow:hidden}canvas{display:block;image-rendering:pixelated}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/* Frame Lab sabah kısa Reel'i 29 Kasım (oyun tarzı): ABD'de Black Friday'de internetten rekor harcama.
+   Mini hikâye: piksel caddede Kare; sağda dev telefona para yağar, sayaç 13,1 milyar dolara çıkar; solda mağaza kapısı,
+   ziyaretçi sayacı %2,9 düşer; Kare izleyiciye sorar: internetten mi, mağazadan mı?
+   Kaynaklar: Reuters (Yahoo Finance, 28 Kasım 2026) ve AP (KSL, 28 Kasım 2026); veriler Adobe Analytics ve RetailNext. */
+const COVER=(location.hash==='#cover');
+const OUT=document.getElementById('c').getContext('2d');
+const S=document.createElement('canvas'); S.width=270; S.height=480; const X=S.getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', CREAM='#F4F1E8', WHITE='#FFFFFF', SHADE='#D9D5C8', GREY='#8A8880', GOLD='#C6F24E';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const G={
+A:[14,17,17,31,17,17,17],B:[30,17,17,30,17,17,30],C:[14,17,16,16,16,17,14],D:[30,17,17,17,17,17,30],E:[31,16,16,30,16,16,31],
+F:[31,16,16,30,16,16,16],G:[14,17,16,23,17,17,15],H:[17,17,17,31,17,17,17],I:[14,4,4,4,4,4,14],J:[7,2,2,2,2,18,12],
+K:[17,18,20,24,20,18,17],L:[16,16,16,16,16,16,31],M:[17,27,21,21,17,17,17],N:[17,17,25,21,19,17,17],O:[14,17,17,17,17,17,14],
+P:[30,17,17,30,16,16,16],R:[30,17,17,30,20,18,17],S:[15,16,16,14,1,1,30],T:[31,4,4,4,4,4,4],U:[17,17,17,17,17,17,14],
+V:[17,17,17,17,17,10,4],Y:[17,17,10,4,4,4,4],Z:[31,1,2,4,8,16,31],W:[17,17,17,21,21,21,10],X:[17,17,10,4,10,17,17],Q:[14,17,17,17,21,18,13],
+'0':[14,17,19,21,25,17,14],'1':[4,12,4,4,4,4,14],'2':[14,17,1,2,4,8,31],'3':[30,1,1,14,1,1,30],'4':[2,6,10,18,31,2,2],
+'5':[31,16,30,1,1,17,14],'6':[6,8,16,30,17,17,14],'7':[31,1,2,4,8,8,8],'8':[14,17,17,14,17,17,14],'9':[14,17,17,15,1,2,12],
+',':[0,0,0,0,0,4,8],'.':[0,0,0,0,0,0,4],'!':[4,4,4,4,4,0,4],':':[0,4,0,0,0,4,0],'?':[14,17,1,2,4,0,4],'-':[0,0,0,31,0,0,0],
+' ':[0,0,0,0,0,0,0],'%':[24,25,2,4,8,19,3],"'":[4,4,8,0,0,0,0],'/':[1,1,2,4,8,16,16],'$':[4,15,20,14,5,30,4]};
+const ACC={'Ç':['C','ced'],'Ğ':['G','breve'],'İ':['I','dot'],'Ö':['O','uml'],'Ş':['S','ced'],'Ü':['U','uml'],'Â':['A','circ']};
+function glyph(ch,x,y,sz,col){
+  let base=ch, acc=null; if(ACC[ch]){base=ACC[ch][0];acc=ACC[ch][1];}
+  const g=G[base]||G['?']; X.fillStyle=col;
+  for(let r=0;r<7;r++)for(let c=0;c<5;c++) if(g[r]&(16>>c)) X.fillRect(x+c*sz,y+r*sz,sz,sz);
+  if(acc==='dot') X.fillRect(x+2*sz,y-2*sz,sz,sz);
+  if(acc==='uml'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);}
+  if(acc==='breve'){X.fillRect(x+1*sz,y-3*sz,sz,sz);X.fillRect(x+3*sz,y-3*sz,sz,sz);X.fillRect(x+2*sz,y-2*sz,sz,sz);}
+  if(acc==='circ'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);X.fillRect(x+2*sz,y-3*sz,sz,sz);}
+  if(acc==='ced'){X.fillRect(x+2*sz,y+7*sz,sz,sz);X.fillRect(x+1*sz,y+8*sz,sz,sz);}
+}
+/* Not: "BLACK FRIDAY" İngilizce ad; büyük harfle yazıldığı için tr-TR büyütmesi I harfini İ yapmaz. */
+function txt(s,x,y,sz=1,col=INK,align='left',shadow=null){
+  s=s.toLocaleUpperCase('tr-TR'); const w=s.length*6*sz-sz; let x0=align==='center'?Math.round(x-w/2):align==='right'?x-w:x;
+  if(shadow){for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz+sz,y+sz,sz,shadow);}
+  for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz,y,sz,col);
+  return w;
+}
+function box(x,y,w,h,fill,border=INK,b=2){X.fillStyle=border;X.fillRect(x,y,w,h);X.fillStyle=fill;X.fillRect(x+b,y+b,w-2*b,h-2*b);}
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const pop=(t,t0)=>{const d=t-t0; if(d<0) return 0; if(d<0.12) return d/0.12*1.25; if(d<0.22) return 1.25-(d-0.12)/0.1*0.25; return 1;};
+window.DUR=9.6;
+window.SFX=[[0.05,'pop2'],[0.6,'tick'],[1.2,'tick'],[1.8,'tick'],[2.4,'tick'],[2.9,'ding'],[3.4,'whoosh'],[4.0,'pop'],[4.9,'pop2'],[6.4,'whoosh'],[7.0,'pop'],[7.2,'pop'],[8.6,'pop']];
+/* Kare sprite 17x18, izleyiciye bakar; face: happy | wow | wink */
+function kare(x0,y0,frame,face,k,armUp,armLeft){
+  X.save();X.translate(Math.round(x0),Math.round(y0));X.scale(k,k);
+  X.fillStyle=PINK;X.fillRect(7,-4,3,3);X.fillStyle=INK;X.fillRect(8,-1,1,2);
+  box(0,1,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,3,13,9);
+  X.fillStyle=WHITE;
+  if(face==='wow'){X.fillRect(4,5,3,3);X.fillRect(10,5,3,3);X.fillStyle=PINK;X.fillRect(7,9,3,2);}
+  else if(face==='wink'){X.fillRect(4,6,3,1);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  else{X.fillRect(4,5,2,3);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  X.fillStyle=INK;
+  if(frame===0){X.fillRect(4,14,2,3);X.fillRect(11,14,2,3);X.fillRect(3,17,4,1);X.fillRect(10,17,4,1);}
+  else{X.fillRect(4,14,2,3);X.fillRect(11,14,2,2);X.fillRect(3,17,4,1);X.fillRect(11,16,4,1);}
+  if(armLeft){X.fillRect(-2,6,2,1);X.fillRect(-3,4,1,2);X.fillRect(-4,2,1,2);} else X.fillRect(-2,7,2,1);
+  if(armUp){X.fillRect(17,6,2,1);X.fillRect(19,4,1,2);X.fillRect(20,2,1,2);} else X.fillRect(17,7,2,1);
+  X.restore();
+}
+/* piksel madeni para 9x9 */
+function coin(x,y,ph){
+  const w=[9,7,3,7][Math.floor(ph)%4], x0=Math.round(x+(9-w)/2), y0=Math.round(y);
+  X.fillStyle=INK;X.fillRect(x0,y0,w,9);X.fillStyle=LIME;X.fillRect(x0+1,y0+1,w-2,7);
+  if(w>=7){X.fillStyle=INK;X.fillRect(x0+Math.floor(w/2),y0+2,1,5);X.fillRect(x0+Math.floor(w/2)-1,y0+3,3,1);X.fillRect(x0+Math.floor(w/2)-1,y0+5,3,1);}
+}
+/* telefon: x 158..250, y 176..350; ekranda sepet */
+function phone(x,y,glow){
+  box(x,y,90,170,INK,INK,2);
+  X.fillStyle=WHITE;X.fillRect(x+6,y+14,78,142);
+  X.fillStyle=INK;X.fillRect(x+36,y+6,18,3);X.fillRect(x+38,y+160,14,4);
+  if(glow>0){X.fillStyle='rgba(198,242,78,'+(0.55*glow)+')';X.fillRect(x+6,y+14,78,142);}
+  // sepet
+  const cx=x+22, cy=y+64;
+  X.fillStyle=INK;X.fillRect(cx-6,cy-6,8,3);X.fillRect(cx,cy-6,3,30);X.fillRect(cx,cy+21,44,3);X.fillRect(cx+44,cy,3,24);X.fillRect(cx,cy,47,3);
+  X.fillRect(cx+12,cy,3,24);X.fillRect(cx+28,cy,3,24);X.fillRect(cx,cy+10,47,2);
+  X.fillRect(cx+6,cy+28,6,6);X.fillRect(cx+34,cy+28,6,6);
+  // ödeme düğmesi
+  box(x+14,y+118,62,18,PINK,INK,2); X.fillStyle=WHITE;X.fillRect(x+24,y+126,42,2);
+}
+/* mağaza: x 10..110 */
+function store(x,y,dim){
+  box(x,y,100,130,dim?'#E6E2D6':WHITE,INK,2);
+  X.fillStyle=INK;X.fillRect(x,y+20,100,2);
+  for(let i=0;i<5;i++){X.fillStyle=i%2?WHITE:PINK;X.fillRect(x+2+i*19.2,y+22,19.2,12);}
+  X.fillStyle=INK;X.fillRect(x,y+34,100,2);
+  txt('MAĞAZA',x+50,y+7,1,INK,'center');
+  // kapı
+  box(x+36,y+60,30,70,'#BFE6F0'===null?WHITE:SHADE,INK,2); X.fillStyle=INK;X.fillRect(x+58,y+92,3,6);
+  // vitrin
+  box(x+6,y+46,24,30,SHADE,INK,2); box(x+72,y+46,22,30,SHADE,INK,2);
+}
+/* küçük piksel insan */
+function person(x,y,col,fr){X.fillStyle=INK;X.fillRect(x+2,y,4,4);X.fillStyle=col;X.fillRect(x+1,y+5,6,7);X.fillStyle=INK;
+  if(fr){X.fillRect(x+1,y+12,2,4);X.fillRect(x+5,y+12,2,4);} else {X.fillRect(x+2,y+12,2,4);X.fillRect(x+4,y+12,2,4);}}
+function fmt(v){const s=v.toFixed(1).replace('.',','); return s;}
+function dialog(L,col,y=362){
+  box(8,y,254,14+L.length*24,WHITE,INK,3);
+  L.forEach((l,i)=>txt(l,135,y+10+i*24,2,(col&&col[i])?col[i]:INK,'center'));
+}
+function title(){
+  txt('BLACK FRIDAY',135,24,3,INK,'center');
+  txt('İNTERNET REKORU',135,56,2,PINK,'center',INK);
+}
+const coins=[]; for(let i=0;i<14;i++) coins.push({x:182+((i*37)%62), off:(i*0.37)%1.4, ph:i});
+window.render=function(t){
+  X.imageSmoothingEnabled=false;
+  X.fillStyle=CREAM;X.fillRect(0,0,270,480);
+  if(COVER){ renderCover(); return blit(); }
+  title();
+  X.fillStyle=SHADE;X.fillRect(0,350,270,4);
+  const fr=Math.floor(t*4)%2;
+  // sahne öğeleri (her zaman)
+  const beat2=t>=3.4&&t<6.4;
+  store(4,220,beat2);
+  phone(170,186,t<3.4?clamp(1-(t-2.9)/0.5)*(t>2.9?1:0):0);
+  // para yağmuru (0 → 3.4 sn yoğun, sonra seyrek)
+  coins.forEach((c,i)=>{const sp=1.4; const rate=t<3.4?1:(t<6.4?0.0:0.45);
+    if(rate===0) return;
+    const yy=114+(((t+c.off)%sp)/sp)*80; if(i/coins.length>rate) return;
+    coin(c.x,yy,(t*8+c.ph));});
+  // telefon üstünde sayaç
+  const v=13.1*ease(clamp(t/2.9));
+  box(156,82,110,30,INK,INK,2);
+  txt(fmt(v),211,88,2,LIME,'center');
+  txt('MİLYAR DOLAR',211,103,1,WHITE,'center');
+  // mağaza üstünde ziyaretçi sayacı (2. vuruş)
+  if(t>=3.4){const lt=t-3.4, s=pop(t,3.9);
+    if(s>0){X.save();X.translate(54,200);X.scale(s,s);box(-34,-14,68,26,PINK,INK,2);txt('-%2,9',0,-8,2,WHITE,'center');X.restore();}
+  }
+  // insanlar: mağazaya giren az
+  if(t>=3.4&&t<6.4){const lt=t-3.4; const px=8+Math.min(lt*14,34); person(Math.round(px),330,PINK,fr);}
+  // Kare
+  let face='wow', kx=92, ky=262+Math.round(Math.sin(t*5)*1.5), arm=false, armL=false;
+  if(t<3.4){face=t<2.9?'wow':'happy'; arm=t>=2.9;}
+  else if(t<6.4){face='happy'; armL=true;}
+  else {const lt=t-6.4; face=t>=8.6?'wink':'happy'; arm=t>=8.6; ky=262-Math.round(Math.sin(clamp(lt/0.4)*Math.PI)*10)+Math.round(Math.sin(t*5)*1.5);}
+  X.fillStyle=SHADE;X.fillRect(kx+6,ky+90,74,4);
+  kare(kx,ky,fr,face,5,arm,armL);
+  let L,c=null;
+  if(t<3.4){L=["ABD'DE BİR GÜNDE","İNTERNETTEN","13,1 MİLYAR DOLAR","HARCANDI."];c=[0,0,PINK,0];}
+  else if(t<6.4){L=['MAĞAZAYA GİDENLER','İSE %2,9 AZALDI.'];c=[0,PINK];}
+  else {L=['SEN NEREDEN ALDIN?','İNTERNETTEN Mİ,','MAĞAZADAN MI?','YORUMA YAZ!'];c=[0,0,0,PINK];}
+  dialog(L,c);
+  blit();
+};
+function renderCover(){
+  txt('BLACK FRIDAY',135,80,3,INK,'center');
+  txt('13,1',135,112,7,PINK,'center',INK);
+  txt('MİLYAR DOLAR',135,184,3,INK,'center');
+  X.fillStyle=SHADE;X.fillRect(0,388,270,4);
+  store(6,258,false);
+  phone(166,220,0.6);
+  [[184,211,0],[230,211,2]].forEach(([x,y,p])=>coin(x,y,p));
+  X.fillStyle=SHADE;X.fillRect(98,386,64,4);
+  kare(96,314,0,'wow',4,true,false);
+}
+function blit(){OUT.imageSmoothingEnabled=false;OUT.drawImage(S,0,0,270,480,0,0,1080,1920);}
+window.render(0);
+</script></body></html>
