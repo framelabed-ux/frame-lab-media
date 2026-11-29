@@ -19,6 +19,7 @@ def from_html(path):
     # 2) script içindeki tırnaklı metinler (canvas'a çizilen yazılar)
     s = " ".join(re.findall(r"(?is)<script\b[^>]*>(.*?)</script>", raw))
     s = re.sub(r"/\*.*?\*/", "", s, flags=re.S)            # yorumlar
+    s = re.sub(r"const FS\s*=\s*\".*?\";", "", s, flags=re.S)   # 3D sahnelerdeki GLSL gölgelendirici metni (regex takılıyordu)
     s = re.sub(r"(?m)//[^\n]*$", "", s)
     for q, body in re.findall(r"(['\"`])((?:\\.|(?!\1).)*?)\1", s):
         t = body.replace("\\n", " / ").strip()
