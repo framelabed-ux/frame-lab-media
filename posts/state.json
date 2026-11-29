@@ -1262,6 +1262,20 @@
       "topic_area": "psikoloji",
       "sources": [],
       "media_id": "18060116885578671"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "2026-11-29-story",
+      "file": "posts/2026-11-29-story/story.jpg",
+      "about": "Biliyor muydun? 'Göz önce yüze gider.' Bir görselde yüz ya da göz varsa çoğu insan önce oraya bakar; çizgi film gözleri bile işe yarar. 'Kapağına izleyiciye bakan bir karakter koy.' CTA: 'Senin kapağında yüz var mı? DM'den yaz.' (3D Kare, koyu)",
+      "layout": "3d",
+      "style": "3d",
+      "topic_area": "psikoloji",
+      "sources": [
+        "https://www.eurekalert.org/news-releases/1092222",
+        "https://www.livescience.com/44621-why-characters-on-cereal-boxes-stare-at-you.html"
+      ],
+      "media_id": "18016065432000889"
     }
   ],
   "replied_comments": [
