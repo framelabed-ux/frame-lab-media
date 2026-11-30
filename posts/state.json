@@ -1007,6 +1007,28 @@
       "caption": "Bir yıl, aslında binlerce kareden oluşur. Yeni yılın her karesi güzel olsun.\n\nBu videonun her sahnesini yapay zekâyla ürettik; senaryo, kurgu ve müzik de bizden. Markan için de böyle bir video ister misin? DM'den yaz.\n\n#yeniyıl #yılbaşı #yapayzeka #aivideo #reklamfilmi #markailetişimi #framelab",
       "sources": [],
       "note": "Yılbaşı hipergerçekçi video; sahneler Ece'nin ChatGPT'de ürettiği görsellerden, kurgu/renk/metin/müzik Claude. Yatay ana sürüm yilbasi-yatay.mp4 (portfolyo). Yumuşak hizmet tanıtımı. Ece seslendirme gönderirse sese göre yeniden hizala. Akşam 19:10."
+    },
+    {
+      "slug": "2026-11-30-logo-kucuk-test",
+      "kind": "reel",
+      "style": "3d",
+      "publish_date": "2026-11-30",
+      "cover_type": "gorsel",
+      "topic_area": "marka",
+      "files": [
+        "posts/2026-11-30-logo-kucuk-test/reel.mp4"
+      ],
+      "cover": "posts/2026-11-30-logo-kucuk-test/cover.jpg",
+      "cover_tone": "dark",
+      "music": "minimal",
+      "caption": "Logon büyük afişte güzel duruyor, peki profil fotoğrafında okunuyor mu?\n\nLogon en çok küçücük yerlerde görünür: profil fotoğrafı, tarayıcı sekmesi, uygulama simgesi.\n\nBasit bir test:\n1. Logonu parmak ucu boyutuna küçült.\n2. Telefonu kol boyu uzakta tut ve bak.\n3. İnce çizgiler kayboluyor, yazı okunmuyorsa küçük boyut için sade bir versiyon hazırla: tek harf ya da basit bir simge.\n\nBüyük markalar da böyle yapıyor. Visa yeni kimliğinde logosunu değiştirmedi; küçük dijital alanlar için tek başına kullanılan bir \"V\" simgesi ekledi.\n\nVideodaki \"Kahve Durağı\" uydurma bir marka.\n\nSenin logon bu testi geçer mi? Yorumlara yaz, logosu olan arkadaşına da gönder.\n\nHer akşam dijital dünyadan bir şeyi 30 saniyede çözüyoruz. Yarınki: Bir Reel'i 30 saniyeye nasıl sığdırıyoruz?\n\n#logo #logotasarımı #marka #markakimliği #grafiktasarım #tasarım #girişimcilik",
+      "sources": [
+        "genel tavsiye; istatistik yok",
+        "https://www.contentgrip.com/visa-visual-identity-refresh/",
+        "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+        "https://www.designweek.co.uk/base-design-refreshes-global-visual-identity-for-visa/"
+      ],
+      "note": "Planda arayüz tarzıydı; ses dosyası olmadığı için (Veri dersleri 8: sessiz Reel arayüzle açılmaz) ve sabah Reel'i oyun tarzında çıktığı için 3D üretildi. Açık zemin, 0. karede büyük 3D Kare + tam cümle kanca."
     }
   ],
   "stories": [
@@ -1319,6 +1341,19 @@
         "https://www.livescience.com/44621-why-characters-on-cereal-boxes-stare-at-you.html"
       ],
       "media_id": "18016065432000889"
+    },
+    {
+      "date": "2026-11-30",
+      "slug": "2026-11-30-story",
+      "file": "posts/2026-11-30-story/story.jpg",
+      "about": "Günün prompt'u (rehberden 4. prompt, Biyografi kısaltıcı): 'Biyografin çok mu uzun? Instagram biyografisi en fazla 150 karakter.' Prompt: 'Bu metni anlamını kaybetmeden 150 karakterin altına indir ve 3 farklı alternatif sun. [biyografin]' 'Rehberde 20 hazır prompt var. Linki profilde.' (3D Kare, koyu)",
+      "layout": "3d",
+      "style": "3d",
+      "topic_area": "ai",
+      "sources": [
+        "https://framelabed-ux.github.io/frame-lab-media/rehber/"
+      ],
+      "media_id": "18113224040189023"
     }
   ],
   "replied_comments": [
@@ -1364,7 +1399,8 @@
     "instagram-algoritmasi-nedir",
     "black-friday-2026-online-rekor",
     "sunum-ucuz-gorunuyor",
-    "youtube-shorts-ozel-kapak-herkese"
+    "youtube-shorts-ozel-kapak-herkese",
+    "logo-kucuk-boyut-testi"
   ],
   "hot_pending": [
     {
@@ -1470,7 +1506,7 @@
       "topic": "Visa, Base Design ile marka kimliğini yeniledi ('yeni nesil için')",
       "found": "2026-11-28",
       "big": false,
-      "note": "29 Kasım: doğrulandı (It's Nice That 24 Kasım, Design Week). Kelime logo aynı; yeni: kanat ucunu koruyan tek başına 'V' simgesi (uygulama simgesi, hareket, bazı kartlar), Displaay ile yapılan özel yazı tipi Visa Sans (6 ağırlık + italik, 115 dil, logodaki 12° eğim), mavi-sarıya eklenen yeni renkler, yatay 'ilerleme çubuğu' öğesi, yeni işlem sesi. Resmî görsel bulut ortamında alınamadığı için feed'de işlenmedi; 30 Kasım 'Logon küçükken okunuyor mu?' Reel'ine örnek olarak caption'da anılabilir (logo gösterilmeden).",
+      "note": "29 Kasım: doğrulandı (It's Nice That 24 Kasım, Design Week). Kelime logo aynı; yeni: kanat ucunu koruyan tek başına 'V' simgesi (uygulama simgesi, hareket, bazı kartlar), Displaay ile yapılan özel yazı tipi Visa Sans (6 ağırlık + italik, 115 dil, logodaki 12° eğim), mavi-sarıya eklenen yeni renkler, yatay 'ilerleme çubuğu' öğesi, yeni işlem sesi. Resmî görsel bulut ortamında alınamadığı için feed'de işlenmedi; 30 Kasım 'Logon küçükken okunuyor mu?' Reel'ine örnek olarak caption'da anılabilir (logo gösterilmeden). 30 Kasım: 'Logon küçükken okunuyor mu?' Reel'inde (ekran yazısı + caption) logo gösterilmeden örnek olarak anıldı; ayrı feed içeriği yapılmayacak.",
       "sources": [
         "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
         "https://www.designweek.co.uk/base-design-refreshes-global-visual-identity-for-visa/",
@@ -1992,6 +2028,40 @@
       },
       "note": "doksan-dokuz 219 (skip %50, 7,6 sn). youtube-tv-izlenme 1.203 (skip %41, 15,4 sn). Son 7 günde test havuzunu geçen yeni Reel yok. Takipçi 9 → 9.",
       "lesson": "Oyun tarzı sabah Reel'i şimdiye kadarki en iyi sabah skip'i (%46) ama 0 paylaşım; 3D akşam Reel'i (büyük Kare + 'tek algoritma yok') %74 skip, 3,5 sn: konuşan 3D Kare + üstte iki satır yazı açılışı tutmadı. Sessiz açılışta oyun sahneleri en iyisi (YouTube TV %41, Tidal %46, Doksan dokuz %50). Bugün sabah oyun tarzında, 0. karede hareket (para yağmuru + sayaç) ve herkesin bildiği Black Friday ile açıldı; akşam 3D Reel'i konuşan Kare yerine ilk karede dağınık bir slaytın titrediği ve Kare'nin şaşırdığı bir 'sorun' sahnesiyle açılıyor."
+    },
+    {
+      "date": "2026-11-30",
+      "followers": 9,
+      "yesterday_morning": {
+        "media_id": "17867159262696566",
+        "slug": "2026-11-29-black-friday-rekor",
+        "kind": "short-reel",
+        "style": "oyun",
+        "reach": 219,
+        "views": 236,
+        "skip_rate": 0.709,
+        "avg_watch_s": 3.0,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "yesterday_evening": {
+        "media_id": "18147391360610954",
+        "slug": "2026-11-29-sunum-ucuz-gorunuyor",
+        "kind": "reel",
+        "style": "3d (seslendirmesiz)",
+        "reach": 99,
+        "views": 113,
+        "skip_rate": 0.822,
+        "avg_watch_s": 2.6,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "note": "Yayından ~15 saat sonra ölçüldü"
+      },
+      "note": "algoritma-nedir 2. günde 100 (skip %74, 3,5 sn). doksan-dokuz 219, sesli-mi-sessiz-mi 513. Son 7 günde 1.000'i aşan yeni Reel yok. Takipçi 9 → 9.",
+      "lesson": "Black Friday sabah Reel'i skip'i kötü olsa da (%71, 3,0 sn) en yüksek erişimi aldı (219): herkesin bildiği konu test havuzunu biraz aşıyor, ama 0. karede 4 satırlık yazı + başlık açılışı tutmadı. Koyu zeminli 3D akşam Reel'leri iki gündür en kötü açılışlar (%74, %82); açık zeminde ekranı dolduran izleyiciye bakan 3D Kare (WhatsApp %54) daha iyiydi. Bugün sabah Reel'i 0. karede tek bir büyük cümle + büyük Kare + kısa espri (oyun), akşam Reel'i açık zeminde büyük 3D Kare + tam cümle soru kancası ile açılıyor; alt yazı yükü azaltıldı."
     }
   ],
   "planned_reels": [
@@ -2154,7 +2224,9 @@
       "visual_note": "Gerçekçi arayüz: uydurma bir kahve markasının logosu telefonda profil fotoğrafına, tarayıcı sekmesine ve uygulama simgesine küçülür; ince yazı bulanıklaşır; sonra tek harflik sade versiyon net görünür. Gerçek marka logosu kullanılmaz.",
       "sources": [
         "genel tavsiye; istatistik yok"
-      ]
+      ],
+      "produced": true,
+      "style_note": "Planda arayüzdü; ses gelmediği ve sabah oyun tarzı çıktığı için 3D üretildi."
     },
     {
       "date": "2026-12-01",
