@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#F4F1E8;overflow:hidden}canvas{display:block;image-rendering:pixelated}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/* Frame Lab sabah kısa Reel'i 30 Kasım (oyun tarzı): YouTube Shorts'a kendi kapağını yükle.
+   Mini hikâye: otomatik kapak Kare'yi gözleri kapalı yakalamış (sorun) → görev: YouTube Studio'dan kendi kapağını yükle (çözüm)
+   → telefonda temiz kapak; tek şart: doğrulanmış hesap (kapanış).
+   Kaynak: YouTube Yardım, "Add custom thumbnails" (support.google.com/youtube/answer/72431). */
+const COVER=(location.hash==='#cover');
+const OUT=document.getElementById('c').getContext('2d');
+const S=document.createElement('canvas'); S.width=270; S.height=480; const X=S.getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', CREAM='#F4F1E8', WHITE='#FFFFFF', SHADE='#D9D5C8', GREY='#8A8880';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const G={
+A:[14,17,17,31,17,17,17],B:[30,17,17,30,17,17,30],C:[14,17,16,16,16,17,14],D:[30,17,17,17,17,17,30],E:[31,16,16,30,16,16,31],
+F:[31,16,16,30,16,16,16],G:[14,17,16,23,17,17,15],H:[17,17,17,31,17,17,17],I:[14,4,4,4,4,4,14],J:[7,2,2,2,2,18,12],
+K:[17,18,20,24,20,18,17],L:[16,16,16,16,16,16,31],M:[17,27,21,21,17,17,17],N:[17,17,25,21,19,17,17],O:[14,17,17,17,17,17,14],
+P:[30,17,17,30,16,16,16],R:[30,17,17,30,20,18,17],S:[15,16,16,14,1,1,30],T:[31,4,4,4,4,4,4],U:[17,17,17,17,17,17,14],
+V:[17,17,17,17,17,10,4],Y:[17,17,10,4,4,4,4],Z:[31,1,2,4,8,16,31],W:[17,17,17,21,21,21,10],X:[17,17,10,4,10,17,17],Q:[14,17,17,17,21,18,13],
+'0':[14,17,19,21,25,17,14],'1':[4,12,4,4,4,4,14],'2':[14,17,1,2,4,8,31],'3':[30,1,1,14,1,1,30],'4':[2,6,10,18,31,2,2],
+'5':[31,16,30,1,1,17,14],'6':[6,8,16,30,17,17,14],'7':[31,1,2,4,8,8,8],'8':[14,17,17,14,17,17,14],'9':[14,17,17,15,1,2,12],
+',':[0,0,0,0,0,4,8],'.':[0,0,0,0,0,0,4],'!':[4,4,4,4,4,0,4],':':[0,4,0,0,0,4,0],'?':[14,17,1,2,4,0,4],'-':[0,0,0,31,0,0,0],
+' ':[0,0,0,0,0,0,0],'%':[24,25,2,4,8,19,3],"'":[4,4,8,0,0,0,0],'/':[1,1,2,4,8,16,16],'$':[4,15,20,14,5,30,4],'>':[16,8,4,2,4,8,16]};
+const ACC={'Ç':['C','ced'],'Ğ':['G','breve'],'İ':['I','dot'],'Ö':['O','uml'],'Ş':['S','ced'],'Ü':['U','uml'],'Â':['A','circ']};
+function glyph(ch,x,y,sz,col){
+  let base=ch, acc=null; if(ACC[ch]){base=ACC[ch][0];acc=ACC[ch][1];}
+  const g=G[base]||G['?']; X.fillStyle=col;
+  for(let r=0;r<7;r++)for(let c=0;c<5;c++) if(g[r]&(16>>c)) X.fillRect(x+c*sz,y+r*sz,sz,sz);
+  if(acc==='dot') X.fillRect(x+2*sz,y-2*sz,sz,sz);
+  if(acc==='uml'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);}
+  if(acc==='breve'){X.fillRect(x+1*sz,y-3*sz,sz,sz);X.fillRect(x+3*sz,y-3*sz,sz,sz);X.fillRect(x+2*sz,y-2*sz,sz,sz);}
+  if(acc==='circ'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);X.fillRect(x+2*sz,y-3*sz,sz,sz);}
+  if(acc==='ced'){X.fillRect(x+2*sz,y+7*sz,sz,sz);X.fillRect(x+1*sz,y+8*sz,sz,sz);}
+}
+function txt(s,x,y,sz=1,col=INK,align='left',shadow=null){
+  s=s.toLocaleUpperCase('tr-TR'); const w=s.length*6*sz-sz; let x0=align==='center'?Math.round(x-w/2):align==='right'?x-w:x;
+  if(shadow){for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz+sz,y+sz,sz,shadow);}
+  for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz,y,sz,col);
+  return w;
+}
+
+function box(x,y,w,h,fill,border=INK,b=2){X.fillStyle=border;X.fillRect(x,y,w,h);X.fillStyle=fill;X.fillRect(x+b,y+b,w-2*b,h-2*b);}
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const pop=(t,t0)=>{const d=t-t0; if(d<0) return 0; if(d<0.12) return d/0.12*1.25; if(d<0.22) return 1.25-(d-0.12)/0.1*0.25; return 1;};
+window.DUR=9.8;
+const B2=3.4, B3=7.0;
+const STEPS=['STUDIO > İÇERİK','> SHORTS > KALEM','> KÜÇÜK RESİM','> DOSYA YÜKLE'];
+const STEP_T=[B2+0.5,B2+1.25,B2+2.0,B2+2.6];
+window.SFX=[[0.05,'pop2'],[0.5,'pop'],[B2,'whoosh']].concat(STEP_T.map(x=>[x,'tick'])).concat([[B2+3.15,'ding'],[B3,'whoosh'],[B3+0.5,'pop'],[B3+1.6,'pop2']]);
+/* Kare sprite 17x18, izleyiciye bakar; face: happy | wow | wink | shut */
+function kare(x0,y0,frame,face,k,armUp,armLeft){
+  X.save();X.translate(Math.round(x0),Math.round(y0));X.scale(k,k);
+  X.fillStyle=PINK;X.fillRect(7,-4,3,3);X.fillStyle=INK;X.fillRect(8,-1,1,2);
+  box(0,1,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,3,13,9);
+  X.fillStyle=WHITE;
+  if(face==='wow'){X.fillRect(4,5,3,3);X.fillRect(10,5,3,3);X.fillStyle=PINK;X.fillRect(7,9,3,2);}
+  else if(face==='wink'){X.fillRect(4,6,3,1);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  else if(face==='shut'){X.fillRect(4,6,3,1);X.fillRect(10,6,3,1);X.fillRect(7,9,3,2);X.fillStyle=INK;X.fillRect(8,9,1,1);}
+  else{X.fillRect(4,5,2,3);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  X.fillStyle=INK;
+  if(frame===0){X.fillRect(4,14,2,3);X.fillRect(11,14,2,3);X.fillRect(3,17,4,1);X.fillRect(10,17,4,1);}
+  else{X.fillRect(4,14,2,3);X.fillRect(11,14,2,2);X.fillRect(3,17,4,1);X.fillRect(11,16,4,1);}
+  if(armLeft){X.fillRect(-2,6,2,1);X.fillRect(-3,4,1,2);X.fillRect(-4,2,1,2);} else X.fillRect(-2,7,2,1);
+  if(armUp){X.fillRect(17,6,2,1);X.fillRect(19,4,1,2);X.fillRect(20,2,1,2);} else X.fillRect(17,7,2,1);
+  X.restore();
+}
+/* telefon 86x170; ekranda kapak: bad=otomatik (gözler kapalı, bulanık), good=senin kapağın */
+function phone(x,y,mode,flash){
+  box(x,y,86,170,INK,INK,2);
+  const sx=x+6, sy=y+14, sw=74, sh=142;
+  X.fillStyle=INK;X.fillRect(x+34,y+6,18,3);X.fillRect(x+36,y+160,14,4);
+  if(mode==='bad'){
+    X.fillStyle='#B9B5AA';X.fillRect(sx,sy,sw,sh);
+    for(let i=0;i<sh;i+=6){X.fillStyle=i%12?'#C4C0B5':'#ADA99E';X.fillRect(sx,sy+i,sw,3);}
+    // yamuk, gözleri kapalı Kare yüzü (bulanık çift görüntü)
+    X.globalAlpha=0.35; drawFace(sx+12,sy+44,'shut',3.4); X.globalAlpha=1;
+    drawFace(sx+8,sy+42,'shut',3.4);
+  } else {
+    X.fillStyle=LIME;X.fillRect(sx,sy,sw,sh);
+    drawFace(sx+14,sy+26,'happy',2.7);
+    box(sx+5,sy+84,sw-10,50,INK,INK,1);
+    txt('3',sx+sw/2,sy+90,3,LIME,'center');
+    txt('İPUCU',sx+sw/2,sy+116,2,WHITE,'center');
+  }
+  if(flash>0){X.fillStyle='rgba(255,255,255,'+flash+')';X.fillRect(sx,sy,sw,sh);}
+}
+function drawFace(x,y,face,k){
+  X.save();X.translate(Math.round(x),Math.round(y));X.scale(k,k);
+  box(0,0,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,2,13,9);X.fillStyle=WHITE;
+  if(face==='shut'){X.fillRect(4,5,3,1);X.fillRect(10,5,3,1);X.fillRect(7,8,3,2);X.fillStyle=INK;X.fillRect(8,8,1,1);}
+  else{X.fillRect(4,4,2,3);X.fillRect(11,4,2,3);X.fillRect(6,9,5,1);X.fillRect(5,8,1,1);X.fillRect(11,8,1,1);}
+  X.restore();
+}
+function tag(s,cx,y,fill,col){const w=s.length*6+10; box(Math.round(cx-w/2),y,w,15,fill,INK,2); txt(s,cx,y+4,1,col,'center');}
+function dialog(L,col,y=338){
+  box(8,y,254,14+L.length*24,WHITE,INK,3);
+  L.forEach((l,i)=>txt(l,135,y+10+i*24,2,(col&&col[i])?col[i]:INK,'center'));
+}
+function title(y=26){
+  txt('SHORTS KAPAĞINI',135,y,2,INK,'center');
+  txt('SEN SEÇ!',135,y+24,5,PINK,'center',INK);
+}
+function drops(x,y,t){X.fillStyle='#7FC8E8';for(let i=0;i<3;i++){const k=((t*1.6+i/3)%1);X.globalAlpha=1-k;X.fillRect(Math.round(x+(i-1)*12+(i-1)*k*10),Math.round(y-k*16),3,4);}X.globalAlpha=1;}
+function star(x,y,s){X.fillStyle=LIME;X.fillRect(x-s,y,2*s+1,1);X.fillRect(x,y-s,1,2*s+1);X.fillStyle=INK;X.fillRect(x,y,1,1);}
+window.render=function(t){
+  X.imageSmoothingEnabled=false;
+  X.fillStyle=CREAM;X.fillRect(0,0,270,480);
+  if(COVER){ renderCover(); return blit(); }
+  title();
+  X.fillStyle=SHADE;X.fillRect(0,318,270,4);
+  const fr=Math.floor(t*4)%2;
+  // telefon
+  const good=t>=B2+3.15;
+  const fl=good?clamp(1-(t-(B2+3.15))/0.35):0;
+  phone(166,132,good?'good':'bad',fl);
+  if(!good) tag('OTOMATİK KAPAK',209,112,SHADE,INK);
+  else {const s=pop(t,B2+3.15); X.save();X.translate(209,119);X.scale(s,s);X.translate(-209,-119);tag('SENİN KAPAĞIN',209,112,LIME,INK);X.restore();
+    if(t<B2+4.2){const k=clamp((t-(B2+3.15))/0.6);star(158,150-Math.round(k*10),2+Math.round(k*2));star(258,200-Math.round(k*8),2);star(160,290-Math.round(k*6),2);}}
+  // Kare
+  let face='wow', kx=30, ky=210, arm=false, armL=false;
+  if(t<B2){ ky=210-Math.round(Math.abs(Math.sin(t*6))*12); face='wow'; arm=true; drops(kx+51,ky-14,t); }
+  else if(t<B3){ face=good?'happy':'happy'; arm=good; ky=210+Math.round(Math.sin(t*5)*1.5); if(good&&t<B2+3.6) ky=210-Math.round(Math.sin(clamp((t-(B2+3.15))/0.45)*Math.PI)*14); }
+  else { face=t>=B3+1.6?'wink':'happy'; arm=t>=B3+1.6; ky=210+Math.round(Math.sin(t*5)*1.5); }
+  X.fillStyle=SHADE;X.fillRect(kx+4,318,96,4);
+  kare(kx,ky,fr,face,6,arm,armL);
+  // alt metin
+  if(t<B2){
+    if(t>=0.5){const s=pop(t,0.5); X.save();X.translate(135,360);X.scale(1,Math.max(s,0.01));X.translate(-135,-360);
+      dialog(['OTOMATİK KAPAKTA','GÖZLERİM KAPALI!'],[0,PINK]);X.restore();}
+  } else if(t<B3){
+    box(8,334,254,128,WHITE,INK,3);
+    X.fillStyle=INK;X.fillRect(8,334,254,20);
+    txt('GÖREV: KENDİN YÜKLE',135,341,1,LIME,'center');
+    STEPS.forEach((l,i)=>{ if(t>=STEP_T[i]){ txt(l,20,362+i*24,2,i===3?PINK:INK,'left'); } });
+  } else {
+    dialog(['TEK ŞART:','HESABIN DOĞRULANMIŞ','OLSUN.'],[0,0,0]);
+    if(t>=B3+1.6){const s=pop(t,B3+1.6); X.save();X.translate(135,430);X.scale(s,s);X.translate(-135,-430);
+      tag('SHORTS ÇEKEN ARKADAŞINA GÖNDER',135,423,PINK,WHITE);X.restore();}
+  }
+  blit();
+};
+function renderCover(){
+  title(78);
+  X.fillStyle=SHADE;X.fillRect(0,352,270,4);
+  phone(168,176,'good',0);
+  tag('SENİN KAPAĞIN',211,156,LIME,INK);
+  X.fillStyle=SHADE;X.fillRect(40,352,110,4);
+  kare(39,244,0,'happy',6,true,false);
+
+}
+function blit(){OUT.imageSmoothingEnabled=false;OUT.drawImage(S,0,0,270,480,0,0,1080,1920);}
+window.render(0);
+</script></body></html>
