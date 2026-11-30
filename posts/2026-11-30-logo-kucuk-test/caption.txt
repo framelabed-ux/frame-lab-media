@@ -5,7 +5,7 @@ Logon en çok küçücük yerlerde görünür: profil fotoğrafı, tarayıcı se
 Basit bir test:
 1. Logonu parmak ucu boyutuna küçült.
 2. Telefonu kol boyu uzakta tut ve bak.
-3. İnce çizgiler kayboluyor, yazı okunmuyorsa küçük boyut için sade bir versiyon hazırla: tek harf ya da basit bir simge.
+3. İnce çizgiler kayboluyorsa ya da yazı okunmuyorsa küçük boyut için sade bir versiyon hazırla: tek harf ya da basit bir simge.
 
 Büyük markalar da böyle yapıyor. Visa yeni kimliğinde logosunu değiştirmedi; küçük dijital alanlar için tek başına kullanılan bir "V" simgesi ekledi.
 
