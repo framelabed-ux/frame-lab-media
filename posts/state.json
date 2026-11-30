@@ -968,6 +968,27 @@
       ],
       "media_id": "18147391360610954",
       "published_at": "2026-11-29T19:13+03:00"
+    },
+    {
+      "slug": "2026-11-30-shorts-kapak",
+      "kind": "short-reel",
+      "style": "oyun",
+      "media_id": "18117710228195749",
+      "publish_date": "2026-11-30",
+      "published_at": "2026-11-30T05:53:39Z",
+      "cover_type": "kare",
+      "cover_tone": "light",
+      "topic_area": "platform",
+      "music": "house",
+      "files": [
+        "posts/2026-11-30-shorts-kapak/reel.mp4"
+      ],
+      "cover": "posts/2026-11-30-shorts-kapak/cover.jpg",
+      "caption": "YouTube Shorts'una otomatik kapak yerine kendi kapağını yükleyebilirsin.\n\nOtomatik kapak bazen hiç istemediğin bir kareyi seçer: gözlerin kapalı, yüzün bulanık. Kapağı sen seç.\n\nNasıl yapılır (bilgisayarda):\n1. YouTube Studio'da İçerik'e, sonra üstteki Shorts sekmesine gir.\n2. Short'u aç, kalem (düzenle) simgesine tıkla.\n3. Küçük resim bölümünde Dosya yükle'yi seç ve kaydet.\n\nTek şart: hesabın doğrulanmış olmalı (youtube.com/verify).\nİpucu: Kapağı dikey (9:16) hazırla; JPG ya da PNG olabilir.\n\nKaydet, bir sonraki Short'unda lazım olur. Shorts çeken arkadaşına da gönder.\n\n#youtubeshorts #youtube #içeriküretici #kapaktasarımı #shorts #sosyalmedya #videoipuçları",
+      "sources": [
+        "https://support.google.com/youtube/answer/72431",
+        "https://www.tubefilter.com/2026/11/25/youtube-shorts-thumbnails-all-creators/"
+      ]
     }
   ],
   "queue": [
@@ -1342,7 +1363,8 @@
     "tidal-yapay-zeka-muzik-yasagi",
     "instagram-algoritmasi-nedir",
     "black-friday-2026-online-rekor",
-    "sunum-ucuz-gorunuyor"
+    "sunum-ucuz-gorunuyor",
+    "youtube-shorts-ozel-kapak-herkese"
   ],
   "hot_pending": [
     {
@@ -1409,17 +1431,6 @@
       "sources": [
         "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
         "https://9to5google.com/2026/11/21/gemini-camera-redesign/"
-      ]
-    },
-    {
-      "key": "youtube-shorts-ozel-kapak-herkese",
-      "topic": "YouTube Shorts'ta özel kapak (thumbnail) yükleme artık tüm içerik üreticilerine açık (Temmuz'da yalnızca YPP üyelerineydi); YouTube Studio'da Short'un kalem simgesi, masaüstü ve mobil",
-      "found": "2026-11-25",
-      "big": false,
-      "note": "Neal Mohan 23 Kasım'da X'te duyurdu, Tubefilter 25 Kasım'da yazdı. Mevcut özelliğin genişlemesi, büyük gelişme ölçütüne girmedi; YouTube 23 Kasım'da işlendi (co-views). Kapak/thumbnail ipucu içeriğine (story ya da 'Mutfaktan') bağlanabilir.",
-      "sources": [
-        "https://www.tubefilter.com/2026/11/25/youtube-shorts-thumbnails-all-creators/",
-        "https://x.com/nealmohan/status/2124992445608075268"
       ]
     },
     {
