@@ -1036,9 +1036,7 @@
         "https://www.selfemployed.com/news/disney-plus-tiktok-creator-videos-december-2026/"
       ],
       "note": "0. karede izleyiciye bakan şaşkın piksel Kare + telefondan TV'ye uçan dikey video kartı; başlık tek cümle, 3 satır."
-    }
-  ],
-  "queue": [
+    },
     {
       "slug": "2026-12-01-otuz-saniye-kurgu",
       "kind": "reel",
@@ -1056,8 +1054,12 @@
       "sources": [
         "kendi kurgu kurallarımız; istatistik yok (videodaki süreler örnek)"
       ],
-      "note": "Planlanan konu (planned_reels 1 Aralık), seslendirme dosyası yok, müzikle. Açık zemin, 0. karede şaşkın 3D Kare + akan film şeridi + tam cümle soru kancası ('Videon 30 saniyeye sığmıyor mu?'); kanca izleyicinin işinden açılıyor (Veri dersleri 9). Ekranda aynı anda en fazla başlık + bir alt satır."
-    },
+      "note": "Planlanan konu (planned_reels 1 Aralık), seslendirme dosyası yok, müzikle. Açık zemin, 0. karede şaşkın 3D Kare + akan film şeridi + tam cümle soru kancası ('Videon 30 saniyeye sığmıyor mu?'); kanca izleyicinin işinden açılıyor (Veri dersleri 9). Ekranda aynı anda en fazla başlık + bir alt satır.",
+      "media_id": "18140117581570500",
+      "published_at": "2026-12-01T16:16:00Z"
+    }
+  ],
+  "queue": [
     {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
