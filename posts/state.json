@@ -1040,6 +1040,25 @@
   ],
   "queue": [
     {
+      "slug": "2026-12-01-otuz-saniye-kurgu",
+      "kind": "reel",
+      "style": "3d",
+      "publish_date": "2026-12-01",
+      "cover_type": "kare",
+      "topic_area": "perde-arkasi",
+      "files": [
+        "posts/2026-12-01-otuz-saniye-kurgu/reel.mp4"
+      ],
+      "cover": "posts/2026-12-01-otuz-saniye-kurgu/cover.jpg",
+      "cover_tone": "dark",
+      "music": "pop",
+      "caption": "Videon 30 saniyeye sığmıyor mu? Biz her Reel'i şu üç kuralla kesiyoruz.\n\n1. İlk cümle sonucu söyler. \"Selam\" ya da \"bugün size…\" gibi girişler yok; izleyici çoğu zaman ilk saniyelerde karar veriyor.\n2. Her cümle tek fikir taşır. İkinci bir fikir gelirse yeni sahne açarız.\n3. Bir cümleyi çıkarıp videoyu baştan izleriz. Video hâlâ anlaşılıyorsa o cümle zaten fazlaymış.\n\nBu videoyu da bu kurallarla kestik. Videodaki süreler örnek.\n\nKaydet, bir sonraki videonu kurgularken lazım olur. Sen videolarını kaç saniyede tutuyorsun? Yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi 30 saniyede çözüyoruz. Yarınki: Biri fiyatını sorunca ilk ne demelisin?\n\n#reels #videokurgu #içeriküretici #reelsipuçları #sosyalmedya #kurgu #içerikstratejisi",
+      "sources": [
+        "kendi kurgu kurallarımız; istatistik yok (videodaki süreler örnek)"
+      ],
+      "note": "Planlanan konu (planned_reels 1 Aralık), seslendirme dosyası yok, müzikle. Açık zemin, 0. karede şaşkın 3D Kare + akan film şeridi + tam cümle soru kancası ('Videon 30 saniyeye sığmıyor mu?'); kanca izleyicinin işinden açılıyor (Veri dersleri 9). Ekranda aynı anda en fazla başlık + bir alt satır."
+    },
+    {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
       "style": "hipergerçekçi",
@@ -1439,7 +1458,8 @@
     "sunum-ucuz-gorunuyor",
     "youtube-shorts-ozel-kapak-herkese",
     "logo-kucuk-boyut-testi",
-    "disney-plus-tiktok-uretici-videolari"
+    "disney-plus-tiktok-uretici-videolari",
+    "reel-30-saniye-kesme-kurallari"
   ],
   "hot_pending": [
     {
@@ -2311,7 +2331,8 @@
       "visual_note": "3D: Kare bir film şeridini makasla keser; her kuralda şeritten bir parça düşer ve kronometre kısalır; sonunda şerit tek ve kısa kalır.",
       "sources": [
         "kendi kurgu kurallarımız; istatistik yok"
-      ]
+      ],
+      "produced": true
     },
     {
       "date": "2026-12-02",

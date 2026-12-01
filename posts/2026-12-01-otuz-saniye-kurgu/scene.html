@@ -1,0 +1,153 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#F5F4F0;overflow:hidden}#g{position:absolute;left:0;top:0;width:1080px;height:1920px}#o{position:absolute;left:0;top:0}</style></head>
+<body><canvas id="g" width="600" height="1067"></canvas><canvas id="o" width="1080" height="1920"></canvas>
+<script>
+/* Frame Lab akşam Reel'i 1 Aralık (3D, perde arkası): Bir Reel'i 30 saniyeye nasıl sığdırıyoruz? Üç kesme kuralı.
+   Mini hikâye: 3D Kare'nin önünden uzun bir film şeridi akıyor, kronometre 58 sn (sorun) → kural 1: giriş kareleri kesilip düşer →
+   kural 2: iki fikirli kare ikiye ayrılır → kural 3: ek açıklama çıkarılır, video yine anlaşılır, kronometre kısalır →
+   kapanış: kısa şerit oynar, izleyiciye soru. Süreler örnek; kaynak: kendi kurgu kurallarımız, istatistik yok. */
+const FS="#version 300 es\nprecision highp float;\nuniform vec2 R; uniform int SC; uniform float T; uniform int FACE;\nuniform vec3 BG0, BG1, RIMA, RIMB, OBJ; uniform vec2 GC; uniform float GR; uniform float YAW, PITCH, ZOOM, OY, OX;\nout vec4 o;\nint M; vec3 LP;\nmat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}\nfloat sdRB(vec3 p, vec3 b, float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}\nfloat sdCap(vec3 p, vec3 a, vec3 b, float r){vec3 pa=p-a,ba=b-a;float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);return length(pa-ba*h)-r;}\nfloat sdRCyl(vec3 p, float ra, float rb, float h){vec2 d=vec2(length(p.xz)-ra+rb,abs(p.y)-h+rb);return min(max(d.x,d.y),0.)+length(max(d,0.))-rb;}\nfloat sdTorus(vec3 p, vec2 t){vec2 q=vec2(length(p.xy)-t.x,p.z);return length(q)-t.y;}\nfloat sdTri(vec2 p, float r){const float k=1.7320508;p.x=abs(p.x)-r;p.y=p.y+r/k;if(p.x+k*p.y>0.)p=vec2(p.x-k*p.y,-k*p.x-p.y)/2.;p.x-=clamp(p.x,-2.*r,0.);return -length(p)*sign(p.y);}\nfloat sdBox2(vec2 p, vec2 b, float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}\nfloat sdGear(vec3 p, float R, float N, float th, float ang){\n  float r=length(p.xy); float a=atan(p.y,p.x)+ang;\n  float tooth=smoothstep(-.3,.3,cos(N*a))*.075;\n  float d2=(r-(R+tooth))*.7;\n  d2=max(d2,R*.34-r);\n  vec2 w=vec2(d2,abs(p.z)-th);\n  return min(max(w.x,w.y),0.)+length(max(w,0.))-.02;\n}\nvoid U(float d, int m, inout float D){if(d<D){D=d;M=m;}}\nfloat GY;\nfloat map(vec3 p){\n  float D=1e9; M=0;\n  U(p.y-GY, 5, D);\n  vec3 q=p; q.y-=OY; q.x-=OX; q.y-=0.03*sin(T*2.0); q.xz*=rot(YAW+0.12*sin(T*1.3)); q.yz*=rot(PITCH);\n  if(SC==0){ // Kare\n    float head=sdRB(q-vec3(0.,.15,0.), vec3(.62,.5,.34), .17);\n    float cut=sdRB(q-vec3(0.,.15,.36), vec3(.49,.37,.05), .11);\n    head=max(head,-cut);\n    U(head,1,D);\n    float scr=sdRB(q-vec3(0.,.15,.29), vec3(.485,.365,.03), .10);\n    if(scr<D){D=scr;M=2;LP=q;}\n    U(sdCap(q,vec3(0.,.62,0.),vec3(0.,.93,0.),.028),1,D);\n    U(length(q-vec3(0.,1.0,0.))-.095,3,D);\n    U(sdRCyl(q-vec3(0.,-.42,0.),.10,.02,.10),1,D);\n    U(sdRB(q-vec3(0.,-.56,0.), vec3(.40,.05,.17), .05),4,D);\n  } else if(SC==1){ // oynat d\u00fc\u011fmesi\n    vec2 t2=vec2(q.y,q.x+.08);\n    float d2=sdTri(t2,.40)-.20;\n    vec2 w=vec2(d2,abs(q.z)-.13);\n    U(min(max(w.x,w.y),0.)+length(max(w,0.))-.09,1,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(.98,.62,-.3))-.15,6,D);\n    U(length(s-vec3(-.9,-.55,.35))-.09,7,D);\n    U(length(s-vec3(-.82,.78,-.5))-.11,3,D);\n  } else if(SC==2){ // madeni paralar\n    for(int i=0;i<4;i++){\n      float fi=float(i);\n      vec3 c=q-vec3(.05*sin(fi*2.1)-.15,-.48+fi*.15,.04*cos(fi*1.7));\n      float d=sdRCyl(c,.50,.035,.068);\n      if(i==3){ float g=abs(sdBox2(c.xz,vec2(.22),.07))-.022; d=max(d,-max(g,.045-c.y)); }\n      U(d,1,D);\n    }\n    vec3 c=q-vec3(.72,-.20,.12); c.xy*=rot(-1.18);\n    float d=sdRCyl(c,.50,.035,.068);\n    float g=abs(sdBox2(c.xz,vec2(.22),.07))-.022; d=max(d,-max(g,.045-c.y));\n    U(d,1,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(-.95,.55,-.2))-.12,6,D);\n    U(length(s-vec3(1.05,.75,-.5))-.08,3,D);\n  } else if(SC==4){ // saatli mesaj balonu\n    float bb=sdRB(q, vec3(.70,.52,.13), .26);\n    vec3 tq=q-vec3(-.42,-.58,0.); tq.xy*=rot(.65);\n    bb=min(bb, sdRB(tq, vec3(.13,.17,.10), .07));\n    U(bb,1,D);\n    vec3 cq=q-vec3(0.,0.,.14);\n    U(sdRCyl(cq.xzy, .36, .03, .035),7,D);\n    U(sdTorus(cq,vec2(.36,.035)),4,D);\n    float ah=-T*2.4, am=-T*9.0;\n    U(sdCap(cq,vec3(0.,0.,.04),vec3(.20*sin(ah),.20*cos(ah),.04),.028),4,D);\n    U(sdCap(cq,vec3(0.,0.,.06),vec3(.29*sin(am),.29*cos(am),.06),.022),6,D);\n    U(length(cq-vec3(0.,0.,.07))-.045,6,D);\n    vec3 s=p; s.y-=OY;\n    U(length(s-vec3(1.0,.70,-.3))-.12,6,D);\n    U(length(s-vec3(-1.0,.62,-.4))-.08,3,D);\n  } else if(SC==5){ // dört çark: akış, hikâyeler, keşfet, Reels\n    for(int i=0;i<4;i++){\n      float fi=float(i);\n      vec2 c=vec2(mod(fi,2.)<.5?-.46:.46, fi<1.5?.46:-.46);\n      float sp=(i==0?.5:(i==1?-.9:(i==2?1.4:-2.2)));\n      U(sdGear(q-vec3(c,0.),.34,10.,.09,T*sp+fi), i==3?6:1, D);\n    }\n  } else if(SC==6){ // büyük Reels çarkı + oynat simgesi\n    U(sdGear(q,.78,16.,.12,T*.7),6,D);\n    vec2 t2=vec2(q.y,q.x+.03);\n    float d2=sdTri(t2,.14)-.04;\n    vec2 w=vec2(d2,abs(q.z)-.10);\n    U(min(max(w.x,w.y),0.)+length(max(w,0.))-.03,7,D);\n  } else if(SC==3){ // yüzde etiketi\n    float tg=sdRB(q, vec3(.44,.64,.05), .12);\n    tg=max(tg,-(length(q.xy-vec2(0.,.42))-.085));\n    U(tg,6,D);\n    U(sdTorus(q-vec3(0.,.42,0.),vec2(.10,.022)),4,D);\n    U(sdCap(q,vec3(0.,.52,0.),vec3(-.05,1.1,-.1),.012),4,D);\n    U(length(q-vec3(-.17,.02,.06))-.085,1,D);\n    U(length(q-vec3(.17,-.40,.06))-.085,1,D);\n    U(sdCap(q,vec3(.19,.08,.06),vec3(-.19,-.46,.06),.04),1,D);\n  }\n  if(SC==7){ // 3D uygulama simgesi: kabarık K harfi\n    U(sdRB(q, vec3(.62,.62,.13), .22),1,D);\n    vec3 k=q-vec3(.02,0.,.17);\n    U(sdCap(k,vec3(-.20,-.32,0.),vec3(-.20,.32,0.),.075),4,D);\n    U(sdCap(k,vec3(-.14,-.02,0.),vec3(.22,.32,0.),.07),4,D);\n    U(sdCap(k,vec3(-.06,.06,0.),vec3(.24,-.32,0.),.07),4,D);\n  }\n  return D;\n}\nvec3 nrm(vec3 p){vec2 e=vec2(.0012,0.);int m=M;vec3 n=normalize(vec3(map(p+e.xyy)-map(p-e.xyy),map(p+e.yxy)-map(p-e.yxy),map(p+e.yyx)-map(p-e.yyx)));M=m;return n;}\nfloat shadow(vec3 ro, vec3 rd){float r=1.,t=.03;for(int i=0;i<48;i++){float h=map(ro+rd*t);r=min(r,9.*h/t);t+=clamp(h,.02,.25);if(r<.01||t>6.)break;}return clamp(r,0.,1.);}\nfloat ao(vec3 p, vec3 n){float a=0.,s=1.;for(int i=1;i<=5;i++){float h=.05*float(i);a+=(h-map(p+n*h))*s;s*=.72;}return clamp(1.-2.2*a,0.,1.);}\nvec3 lin(vec3 c){return pow(c,vec3(2.2));}\nvec3 bg(vec2 uv){float d=length((uv-GC)*vec2(1.,.85))/GR;return mix(lin(BG0),lin(BG1),smoothstep(0.,1.,d));}\nvec3 env(vec3 d){float t=smoothstep(.35,.95,d.y);float box=smoothstep(.55,.75,d.y)*smoothstep(.9,.2,abs(d.x));return vec3(.10)+vec3(1.4)*box+vec3(.25)*t;}\nvec3 face(vec3 q){\n  vec2 p=q.xy-vec2(0.,.15); vec3 c=vec3(0.);\n  float aa=.006;\n  vec2 e=vec2(abs(p.x)-.19,p.y-.05);\n  float eye;\n  if(FACE==2){ eye=abs(length(e-vec2(0.,-.03))-.075)-.02; eye=max(eye,-(e.y+.03)); }\n  else if(FACE==3){ eye=sdBox2(e-vec2(0.,-.02),vec2(.08,.018),.018); }\n  else eye=length(e)-.075;\n  c+=vec3(1.)*smoothstep(aa,-aa,eye);\n  if(FACE==1){ c*=smoothstep(-aa,aa,length(e-vec2(-.02*sign(p.x)+.0,-.015))-.032); c+=vec3(1.)*smoothstep(aa,-aa,abs(length(p-vec2(0.,-.15))-.04)-.014); }\n  else if(FACE==3){ c+=vec3(1.)*smoothstep(aa,-aa,abs(length(p-vec2(0.,-.15))-.03)-.012); }\n  else { float m=abs(length(p-vec2(0.,-.08))-.11)-.018; m=max(m,p.y+.11); c+=vec3(1.)*smoothstep(aa,-aa,m); }\n  vec2 k=abs(p)-vec2(.40,.28);\n  float tick=min(max(abs(k.x)-.008,abs(k.y+.035)-.04),max(abs(k.y)-.008,abs(k.x+.035)-.04));\n  c+=lin(vec3(.776,.949,.306))*.9*smoothstep(aa,-aa,tick);\n  return c;\n}\nvec3 shade(vec2 uv){\n  vec3 ro=vec3(0.,.25,ZOOM), ta=vec3(0.,.12,0.);\n  if(SC==2){ro=vec3(0.,1.25,ZOOM);ta=vec3(0.,-.1,0.);}\n  vec3 f=normalize(ta-ro), r=normalize(cross(f,vec3(0.,1.,0.))), u=cross(r,f);\n  vec3 rd=normalize(f*3.6+r*uv.x+u*uv.y);\n  float t=0.; int m=0; bool hit=false;\n  for(int i=0;i<140;i++){float h=map(ro+rd*t); if(h<.0008){hit=true;break;} t+=h; if(t>14.)break;}\n  vec3 B=bg(uv);\n  if(!hit) return B;\n  m=M; vec3 lp=LP; vec3 p=ro+rd*t; vec3 n=nrm(p);\n  vec3 L=normalize(vec3(-.45,.9,.55));\n  float sh=shadow(p+n*.004,L), a=ao(p,n);\n  if(m==5){ float k=mix(.42,1.,sh)*mix(.6,1.,a); return B*k; }\n  vec3 alb; float rough=.35; vec3 em=vec3(0.);\n  if(m==1) alb=lin(OBJ);\n  else if(m==2){ alb=vec3(.012); rough=.08; em=face(lp)*1.25; }\n  else if(m==3) alb=lin(vec3(1.,.18,.56));\n  else if(m==4){ alb=vec3(.02); rough=.25; }\n  else if(m==6) alb=lin(vec3(1.,.18,.56));\n  else if(m==7){ alb=vec3(.92); rough=.5; }\n  else if(m==9){ alb=lin(OBJ)*mix(.42,1.,smoothstep(.25,.45,abs(fract(lp.y*11.)-.5)*2.)); rough=.3; }\n  else alb=vec3(.9);\n  float nl=max(dot(n,L),0.), nv=max(dot(n,-rd),0.);\n  vec3 col=alb*(nl*sh*1.15+ (0.22+.20*n.y)*a);\n  col+=alb*.35*lin(RIMA)*max(dot(n,normalize(vec3(.9,.1,-.3))),0.)*a;\n  col+=alb*.35*lin(RIMB)*max(dot(n,normalize(vec3(-.9,.2,-.2))),0.)*a;\n  float fr=.04+.96*pow(1.-nv,5.);\n  vec3 h=normalize(L-rd);\n  col+=pow(max(dot(n,h),0.),mix(220.,40.,rough))*sh*(1.-rough)*1.2;\n  col+=env(reflect(rd,n))*fr*a*(1.-rough*.5);\n  col+=pow(1.-nv,2.5)*(lin(RIMA)*smoothstep(-.2,.9,n.x)+lin(RIMB)*smoothstep(-.2,.9,-n.x))*.55;\n  if(m==4||m==2) return col*.0+alb*(nl*sh+.2*a)+env(reflect(rd,n))*fr*a+pow(max(dot(n,h),0.),200.)*sh+em;\n  return col+em;\n}\nfloat hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}\nvoid main(){\n  GY=(SC==7?-.92:(SC==5?-1.05:(SC==6?-1.02:(SC==0?-.78:(SC==1?-1.05:(SC==3?-.71:(SC==4?-.92:-.55)))))))+OY;\n  vec3 c=vec3(0.);\n  c=shade((2.*gl_FragCoord.xy-R)/R.y);\n  c=c*(2.51*c+.03)/(c*(2.43*c+.59)+.14);\n  c=pow(clamp(c,0.,1.),vec3(1./2.2));\n  c+=(hash(gl_FragCoord.xy)-.5)/255.*2.;\n  o=vec4(c,1.);\n}";
+const g=document.getElementById('g').getContext('webgl2',{preserveDrawingBuffer:true});
+const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw g.getShaderInfoLog(x);return x};
+const P=g.createProgram();g.attachShader(P,sh(g.VERTEX_SHADER,'#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));g.attachShader(P,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(P);g.useProgram(P);
+const B=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,B);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
+const L=g.getAttribLocation(P,'a');g.enableVertexAttribArray(L);g.vertexAttribPointer(L,2,g.FLOAT,false,0,0);g.viewport(0,0,600,1067);
+const hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);
+function U(k,v){const u=g.getUniformLocation(P,k);if(k=='SC'||k=='FACE')g.uniform1i(u,v);else if(Array.isArray(v)&&v.length==3)g.uniform3fv(u,v);else if(Array.isArray(v))g.uniform2fv(u,v);else g.uniform1f(u,v);}
+const O=document.getElementById('o').getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', WHITE='#FFFFFF', CREAM='#F3EBDD', GREY='#8A8880';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), sm=x=>{x=clamp(x);return x*x*(3-2*x)};
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const COVER=(location.hash==='#cover');
+function big(txt,x,y,size,fill,lh=1.0){O.font=`900 ${size}px "Inter Display"`;O.letterSpacing=(-Math.round(size*0.035))+'px';O.textAlign='center';O.textBaseline='alphabetic';
+  txt.split('\n').forEach((l,i)=>{const f=Array.isArray(fill)?fill[i]:fill;O.fillStyle=f;O.fillText(l,x,y+i*size*lh);});O.letterSpacing='0px';}
+function sub(txt,x,y,size,fill,a=1){if(a<=0)return;O.globalAlpha=a;O.font=`600 ${size}px "Inter"`;O.textAlign='center';O.textBaseline='alphabetic';O.fillStyle=fill;
+  txt.split('\n').forEach((l,i)=>O.fillText(l,x,y+i*size*1.3));O.globalAlpha=1;}
+function pill(txt,x,y,size,bg,fg,a=1,sc=1,border=null){if(sc<=0.01||a<=0)return;O.save();O.globalAlpha=a;O.translate(x,y);O.scale(sc,sc);O.font=`800 ${size}px "Inter"`;const w=O.measureText(txt).width+size*1.6,h=size*2;
+  O.beginPath();O.roundRect(-w/2,-h/2,w,h,h/2);O.fillStyle=bg;O.fill();if(border){O.lineWidth=4;O.strokeStyle=border;O.stroke();}O.fillStyle=fg;O.textAlign='center';O.textBaseline='middle';O.fillText(txt,0,size*.06);O.restore();}
+const SILVER='#D8D8DE', DARKF='#1D1D22';
+function fitBig(txt,x,y,size,fill,maxW=960,lh=1.02){O.font=`900 ${size}px "Inter Display"`;O.letterSpacing=(-Math.round(size*0.035))+'px';
+  let w=Math.max(...txt.split('\n').map(l=>O.measureText(l).width)); O.letterSpacing='0px'; const s=w>maxW?size*maxW/w:size; big(txt,x,y,s,fill,lh);}
+/* film şeridi: frames = [{label, x(merkez), y(ofset), rot, a, w, hot}] ; şerit bandı x0..x1 */
+function band(x0,x1,y){ if(x1<=x0) return; O.save();O.shadowColor='rgba(0,0,0,.25)';O.shadowBlur=30;O.shadowOffsetY=14;
+  O.beginPath();O.roundRect(x0,y-150,x1-x0,300,18);O.fillStyle=DARKF;O.fill();O.restore();
+  O.fillStyle='#F3EBDD';for(let x=x0+22;x<x1-30;x+=54){O.beginPath();O.roundRect(x,y-134,28,22,6);O.fill();O.beginPath();O.roundRect(x,y+112,28,22,6);O.fill();}
+  const gr=O.createLinearGradient(0,y-150,0,y+150);gr.addColorStop(0,'rgba(255,255,255,.10)');gr.addColorStop(.5,'rgba(255,255,255,0)');gr.addColorStop(1,'rgba(0,0,0,.18)');
+  O.fillStyle=gr;O.beginPath();O.roundRect(x0,y-150,x1-x0,300,18);O.fill();}
+function frame(f,y){ if(f.a<=0) return; const w=f.w||200,h=196; O.save();O.globalAlpha=f.a;O.translate(f.x,y+(f.y||0));O.rotate(f.rot||0);
+  if(f.loose){O.fillStyle=DARKF;O.beginPath();O.roundRect(-w/2-12,-150,w+24,300,14);O.fill();
+    O.fillStyle='#F3EBDD';for(let x=-w/2+4;x<w/2-20;x+=54){O.beginPath();O.roundRect(x,-134,28,22,6);O.fill();O.beginPath();O.roundRect(x,112,28,22,6);O.fill();}}
+  O.beginPath();O.roundRect(-w/2,-h/2,w,h,14);O.fillStyle=f.hot?LIME:(f.dim?'#BDB9AE':WHITE);O.fill();
+  if(f.cross){O.strokeStyle=PINK;O.lineWidth=10;O.beginPath();O.moveTo(-w/2+26,-h/2+26);O.lineTo(w/2-26,h/2-26);O.moveTo(w/2-26,-h/2+26);O.lineTo(-w/2+26,h/2-26);O.stroke();}
+  O.fillStyle=INK;O.font=`800 36px "Inter"`;O.textAlign='center';O.textBaseline='middle';
+  const L=f.label.split('\n');L.forEach((l,i)=>O.fillText(l,0,(i-(L.length-1)/2)*42));O.restore();}
+/* makas: (cx,cy) kesim noktası, open 0..1 */
+function scissors(cx,cy,open,a){ if(a<=0) return; O.save();O.globalAlpha=a;O.translate(cx,cy);O.rotate(Math.PI/2);
+  const ang=0.08+0.32*open;
+  for(const s of [-1,1]){ O.save();O.rotate(s*ang);
+    const g=O.createLinearGradient(0,-14,0,14);g.addColorStop(0,'#FFFFFF');g.addColorStop(1,'#9EA0A8');
+    O.beginPath();O.moveTo(-30,-12*s);O.lineTo(150,-2*s);O.lineTo(150,2*s);O.lineTo(-30,10*s);O.closePath();O.fillStyle=g;O.fill();O.lineWidth=4;O.strokeStyle=INK;O.stroke();
+    O.beginPath();O.ellipse(-92,26*s,46,34,0,0,7);O.lineWidth=20;O.strokeStyle=PINK;O.stroke();O.lineWidth=4;O.strokeStyle=INK;O.stroke();
+    O.beginPath();O.moveTo(-30,0);O.lineTo(-60,18*s);O.lineWidth=18;O.strokeStyle=PINK;O.stroke();
+    O.restore(); }
+  O.beginPath();O.arc(0,0,9,0,7);O.fillStyle=INK;O.fill();O.restore();}
+/* kronometre hapı */
+function timer(sec,x,y,sc=1,hot=false){ O.save();O.translate(x,y);O.scale(sc,sc);
+  O.beginPath();O.roundRect(-150,-50,300,100,50);O.fillStyle=hot?LIME:INK;O.fill();
+  O.beginPath();O.arc(-92,4,28,0,7);O.lineWidth=7;O.strokeStyle=hot?INK:WHITE;O.stroke();O.fillStyle=hot?INK:WHITE;O.fillRect(-98,-38,12,10);
+  O.beginPath();O.moveTo(-92,4);const an=-Math.PI/2+sec/60*Math.PI*2;O.lineTo(-92+20*Math.cos(an),4+20*Math.sin(an));O.lineWidth=6;O.stroke();
+  O.font=`900 58px "Inter Display"`;O.textAlign='center';O.textBaseline='middle';O.fillText(Math.round(sec)+' sn',28,4);O.restore();}
+const T1=3.6, T2=9.6, T3=15.2, T4=21.0;
+window.DUR=27.6;
+const SY=1430; // şerit merkezi
+window.SFX=[[0.05,'whoosh'],[0.9,'pop2'],[T1,'whoosh'],[T1+0.5,'pop'],[T1+1.9,'pop2'],[T2,'whoosh'],[T2+0.5,'pop'],[T2+2.0,'pop2'],[T3,'whoosh'],[T3+0.5,'pop'],[T3+2.0,'pop2'],[T3+3.4,'ding'],[T4,'whoosh'],[T4+3.0,'pop'],[T4+3.8,'pop2']];
+const FW=210, GAP=16, STEP=FW+GAP;
+function row(labels,cx,extra={}){ const n=labels.length, x0=cx-(n-1)*STEP/2; return labels.map((l,i)=>Object.assign({label:l,x:x0+i*STEP,a:1,w:FW},extra[i]||{})); }
+function drawRow(fr){ const vis=fr.filter(f=>f.a>0&&!f.loose); if(vis.length){const x0=Math.min(...vis.map(f=>f.x-(f.w||FW)/2))-14, x1=Math.max(...vis.map(f=>f.x+(f.w||FW)/2))+14; band(x0,x1,SY);} fr.forEach(f=>frame(f,SY)); }
+window.render=function(t){
+  if(COVER){ renderCover(); return; }
+  let p={SC:0,FACE:0,T:t,BG0:'#FFFFFF',BG1:'#E4E2D9',RIMA:'#C6F24E',RIMB:'#FF2E93',OBJ:'#C6F24E',GC:[0,0.15],GR:1.2,YAW:-0.2,PITCH:0.06,ZOOM:8.6,OY:0.30,OX:0};
+  if(t<T1){ const e=ease(t/0.8); p.ZOOM=8.9-0.6*e; p.YAW=-0.45*(1-e)+0.04*Math.sin(t*3); p.FACE=1; p.OY=0.36; }
+  else if(t<T2){ const lt=t-T1, e=ease(lt/0.7); p.ZOOM=11.4; p.OY=0.42; p.OX=-0.05; p.YAW=0.7*(1-e)+0.25+0.04*Math.sin(lt*2); p.PITCH=0.16; p.FACE=lt<2.0?0:2; }
+  else if(t<T3){ const lt=t-T2, e=ease(lt/0.7); p.ZOOM=11.4; p.OY=0.42; p.YAW=-0.7*(1-e)-0.15+0.04*Math.sin(lt*2); p.PITCH=0.16; p.FACE=lt<2.1?3:0; }
+  else if(t<T4){ const lt=t-T3, e=ease(lt/0.7); p.ZOOM=11.4; p.OY=0.42; p.YAW=0.6*(1-e)+0.1+0.04*Math.sin(lt*2); p.PITCH=0.16; p.FACE=lt<3.4?3:2; }
+  else { const lt=t-T4, e=ease(lt/0.7); p.ZOOM=9.4-0.8*e; p.OY=0.36; p.YAW=1.2*(1-e)-0.05+0.05*Math.sin(lt*2.5); p.FACE=lt<3.0?0:2; p.PITCH=0.06; }
+  for(const k of ['BG0','BG1','RIMA','RIMB','OBJ']) p[k]=hx(p[k]);
+  U('R',[600,1067]); for(const k in p) U(k,p[k]); g.drawArrays(g.TRIANGLES,0,3);
+  O.clearRect(0,0,1080,1920);
+  if(t<T1){
+    fitBig('Videon 30 saniyeye\nsığmıyor mu?',540,300,104,[INK,PINK]);
+    // uzun şerit akıyor (0. karede hareket)
+    const L=['Selam!','Bugün\nsize…','Sonuç','Fikir\n1 + 2','Ek\naçıklama','Kapanış','Tekrar\nselam!','Bir şey\ndaha…'];
+    const off=-((t*150)%(STEP*8));
+    const fr=[]; for(let k=0;k<16;k++){ fr.push({label:L[k%8],x:120+k*STEP+off,a:1,w:FW}); }
+    band(-40,1120,SY); fr.forEach(f=>{ if(f.x>-150&&f.x<1230) frame(f,SY); });
+    timer(58,540,1680,1,false);
+    sub('3 kesme kuralımız var.',540,1820,48,INK,clamp((t-0.9)/0.3));
+  } else if(t<T2){
+    const lt=t-T1;
+    fitBig('1. İlk cümle\nsonucu söyler.',540,270,100,[INK,PINK]);
+    sub('Giriş yok, selam yok.',540,480,48,INK,clamp((lt-0.9)/0.3));
+    const fall=clamp((lt-2.0)/0.8), close=ease((lt-2.6)/0.6);
+    const fr=row(['Selam!','Bugün\nsize…','Sonuç','Fikir\n1 + 2','Ek\naçıklama','Kapanış'],540+STEP/2);
+    fr[0].loose=fr[1].loose=lt>=2.0; 
+    if(lt>=2.0){ fr[0].y=fall*fall*700; fr[1].y=fall*fall*640; fr[0].rot=-fall*0.6; fr[1].rot=fall*0.4; fr[0].a=fr[1].a=1-clamp((lt-2.5)/0.3); fr[0].x-=fall*40; }
+    if(lt<2.0) fr[0].cross=fr[1].cross=lt>=1.2;
+    for(let i=2;i<6;i++) fr[i].x-=close*1.5*STEP;
+    drawRow(fr);
+    const sx=fr[2].x-FW/2-GAP/2+(lt>=2.0?0:0), open=lt<2.0?0.5+0.5*Math.sin(lt*10):0;
+    scissors(fr[1].x+FW/2+GAP/2,SY-250+(1-ease((lt-0.4)/0.5))*-200,lt<1.9?0.6+0.4*Math.abs(Math.sin(lt*8)):0,clamp((lt-0.4)/0.3)*(1-clamp((lt-2.7)/0.3)));
+    timer(58-14*ease((lt-2.0)/0.8),540,1680,1,false);
+  } else if(t<T3){
+    const lt=t-T2;
+    fitBig('2. Her cümle\ntek fikir taşır.',540,270,100,[INK,PINK]);
+    sub('İkinci fikir gelirse yeni sahne aç.',540,480,48,INK,clamp((lt-0.9)/0.3));
+    const sp=ease((lt-2.0)/0.6);
+    const fr=row(['Sonuç','Fikir\n1 + 2','Ek\naçıklama','Kapanış'],540);
+    const extra=[];
+    if(lt<2.0){ fr[1].w=FW+0; fr[1].hot=lt>=1.0; }
+    else { // ikiye ayrılır
+      const base=fr[1].x; fr.splice(1,1,{label:'Fikir 1',x:base-sp*STEP/2,a:1,w:FW,hot:true},{label:'Fikir 2',x:base+sp*STEP/2,a:1,w:FW,hot:true});
+      fr[0].x-=sp*STEP/2; fr[3].x+=sp*STEP/2; fr[4].x+=sp*STEP/2; }
+    drawRow(fr);
+    scissors(540,SY-250,lt<1.9?0.6+0.4*Math.abs(Math.sin(lt*8)):0,clamp((lt-0.4)/0.3)*(1-clamp((lt-2.5)/0.3)));
+    timer(44,540,1680,1,false);
+  } else if(t<T4){
+    const lt=t-T3;
+    fitBig('3. Bir cümleyi\nçıkar ve izle.',540,270,100,[INK,PINK]);
+    sub('Video bozulmuyorsa o cümle fazlaydı.',540,480,48,INK,clamp((lt-0.9)/0.3));
+    const up=ease((lt-2.0)/0.7), close=ease((lt-2.6)/0.6);
+    const fr=row(['Sonuç','Fikir 1','Fikir 2','Ek\naçıklama','Kapanış'],540,{0:{hot:true},1:{hot:true},2:{hot:true}});
+    if(lt>=2.0){ fr[3].loose=true; fr[3].y=-up*520; fr[3].rot=up*0.25; fr[3].a=1-clamp((lt-2.5)/0.4); }
+    else fr[3].cross=lt>=1.2;
+    fr[4].x-=close*STEP; for(let i=0;i<5;i++) fr[i].x+=close*STEP/2;
+    drawRow(fr);
+    scissors(fr[3].x,SY-250,lt<1.9?0.6+0.4*Math.abs(Math.sin(lt*8)):0,clamp((lt-0.4)/0.3)*(1-clamp((lt-2.2)/0.3)));
+    const ok=lt>=3.4; timer(44-14*ease((lt-2.6)/0.8),540,1680,ok?1+0.08*Math.max(0,1-(lt-3.4)/0.3):1,ok);
+    pill('Hâlâ anlaşılıyor ✓',540,1810,40,WHITE,INK,clamp((lt-3.4)/0.3),back((lt-3.4)/0.4),INK);
+  } else {
+    const lt=t-T4;
+    if(lt<3.0){ fitBig('Bu videoyu da\nböyle kestik.',540,280,104,[INK,PINK]); }
+    else { O.globalAlpha=clamp((lt-3.0)/0.3); fitBig('Sen videolarını kaç\nsaniyede tutuyorsun?',540,280,96,[INK,PINK]); O.globalAlpha=1; }
+    const fr=row(['Sonuç','Fikir 1','Fikir 2','Kapanış'],540,{0:{hot:true},1:{hot:true},2:{hot:true},3:{hot:true}});
+    drawRow(fr);
+    // oynatma çizgisi şeritte ilerler
+    const x0=fr[0].x-FW/2, x1=fr[3].x+FW/2, ph=x0+(x1-x0)*((lt*0.45)%1);
+    O.fillStyle=PINK;O.fillRect(ph-5,SY-170,10,340);O.beginPath();O.moveTo(ph-22,SY-190);O.lineTo(ph+22,SY-190);O.lineTo(ph,SY-162);O.fill();
+    timer(30,540,1680,1,true);
+    pill('Yorumlara yaz',540,1810,44,PINK,WHITE,1,back((lt-3.8)/0.5));
+  }
+};
+function renderCover(){
+  let p={SC:0,FACE:1,T:0.6,BG0:'#2c3a12',BG1:'#0B0B0D',RIMA:'#C6F24E',RIMB:'#FF2E93',OBJ:'#C6F24E',GC:[0,0.0],GR:1.2,YAW:-0.25,PITCH:0.06,ZOOM:8.4,OY:-0.02,OX:0};
+  for(const k of ['BG0','BG1','RIMA','RIMB','OBJ']) p[k]=hx(p[k]);
+  U('R',[600,1067]); for(const k in p) U(k,p[k]); g.drawArrays(g.TRIANGLES,0,3);
+  O.clearRect(0,0,1080,1920);
+  fitBig('Videon 30 saniyeye\nsığmıyor mu?',540,400,100,[WHITE,LIME],940);
+  const fr=row(['Selam!','Sonuç','Ek\naçıklama','Kapanış'],540,{1:{hot:true}});
+  fr[0].cross=true; fr[2].cross=true;
+  band(fr[0].x-FW/2-14,fr[3].x+FW/2+14,1430); fr.forEach(f=>frame(f,1430));
+  scissors(fr[0].x+FW/2+GAP/2,1180,0.8,1);
+}
+window.render(0);
+</script></body></html>
