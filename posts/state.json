@@ -1379,6 +1379,19 @@
         "https://framelabed-ux.github.io/frame-lab-media/rehber/"
       ],
       "media_id": "18113224040189023"
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "2026-12-01-story",
+      "file": "posts/2026-12-01-story/story.jpg",
+      "about": "Tasarım ipucu: gri tonlama testi. 'Tasarımın okunuyor mu?' Renkli kartta pembe '%50 İNDİRİM' yazısı okunuyor, gri tonlamada kayboluyor (pembe #FF2E93 ve zemin #6A615A gri tonlamada aynı koyulukta). 'Tasarımını gri tonlamaya çevir. Yazı zeminden ayrılmıyorsa kontrast yetersiz demektir.' CTA: 'Dene, sonucu DM'den yaz' (3D Kare, koyu)",
+      "layout": "3d",
+      "style": "3d",
+      "topic_area": "tasarim",
+      "sources": [
+        "genel tasarım ipucu; istatistik yok"
+      ],
+      "media_id": "18078917090474558"
     }
   ],
   "replied_comments": [
