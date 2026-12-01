@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#F4F1E8;overflow:hidden}canvas{display:block;image-rendering:pixelated}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/* Frame Lab sabah kısa Reel'i 1 Aralık (oyun tarzı): Disney+ aralıkta TikTok üreticilerinin videolarını göstermeye başlıyor (önce ABD, davetli üreticiler).
+   Mini hikâye: Kare'nin telefonundan dikey videolar TV'ye uçuyor (konu) → görev: şartları geç (kendi yorumun, alıntı en çok 5 dk, kopyala-yapıştır yok)
+   → ders: kopya değil, yorum kazanır (izleyiciye dönük kapanış).
+   Kaynaklar: Disney basın bülteni 5 Ağustos 2026 (thewaltdisneycompany.com/news/tiktok-content-sharing-deal), Net Influencer 18 Kasım 2026
+   (Disney 4. çeyrek hissedar mektubu: "In December we will begin introducing creator content on Disney+"), Self Employed 19 Kasım 2026.
+   Gerçek logo yok: TikTok ve Disney+ yalnızca yazıyla geçer. */
+const COVER=(location.hash==='#cover');
+const OUT=document.getElementById('c').getContext('2d');
+const S=document.createElement('canvas'); S.width=270; S.height=480; const X=S.getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', CREAM='#F4F1E8', WHITE='#FFFFFF', SHADE='#D9D5C8', GREY='#8A8880';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const G={
+A:[14,17,17,31,17,17,17],B:[30,17,17,30,17,17,30],C:[14,17,16,16,16,17,14],D:[30,17,17,17,17,17,30],E:[31,16,16,30,16,16,31],
+F:[31,16,16,30,16,16,16],G:[14,17,16,23,17,17,15],H:[17,17,17,31,17,17,17],I:[14,4,4,4,4,4,14],J:[7,2,2,2,2,18,12],
+K:[17,18,20,24,20,18,17],L:[16,16,16,16,16,16,31],M:[17,27,21,21,17,17,17],N:[17,17,25,21,19,17,17],O:[14,17,17,17,17,17,14],
+P:[30,17,17,30,16,16,16],R:[30,17,17,30,20,18,17],S:[15,16,16,14,1,1,30],T:[31,4,4,4,4,4,4],U:[17,17,17,17,17,17,14],
+V:[17,17,17,17,17,10,4],Y:[17,17,10,4,4,4,4],Z:[31,1,2,4,8,16,31],W:[17,17,17,21,21,21,10],X:[17,17,10,4,10,17,17],Q:[14,17,17,17,21,18,13],
+'0':[14,17,19,21,25,17,14],'1':[4,12,4,4,4,4,14],'2':[14,17,1,2,4,8,31],'3':[30,1,1,14,1,1,30],'4':[2,6,10,18,31,2,2],
+'5':[31,16,30,1,1,17,14],'6':[6,8,16,30,17,17,14],'7':[31,1,2,4,8,8,8],'8':[14,17,17,14,17,17,14],'9':[14,17,17,15,1,2,12],
+',':[0,0,0,0,0,4,8],'.':[0,0,0,0,0,0,4],'!':[4,4,4,4,4,0,4],':':[0,4,0,0,0,4,0],'?':[14,17,1,2,4,0,4],'-':[0,0,0,31,0,0,0],
+' ':[0,0,0,0,0,0,0],'%':[24,25,2,4,8,19,3],"'":[4,4,8,0,0,0,0],'/':[1,1,2,4,8,16,16],'$':[4,15,20,14,5,30,4],'>':[16,8,4,2,4,8,16],'+':[0,4,4,31,4,4,0]};
+const ACC={'Ç':['C','ced'],'Ğ':['G','breve'],'İ':['I','dot'],'Ö':['O','uml'],'Ş':['S','ced'],'Ü':['U','uml'],'Â':['A','circ']};
+function glyph(ch,x,y,sz,col){
+  let base=ch, acc=null; if(ACC[ch]){base=ACC[ch][0];acc=ACC[ch][1];}
+  const g=G[base]||G['?']; X.fillStyle=col;
+  for(let r=0;r<7;r++)for(let c=0;c<5;c++) if(g[r]&(16>>c)) X.fillRect(x+c*sz,y+r*sz,sz,sz);
+  if(acc==='dot') X.fillRect(x+2*sz,y-2*sz,sz,sz);
+  if(acc==='uml'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);}
+  if(acc==='breve'){X.fillRect(x+1*sz,y-3*sz,sz,sz);X.fillRect(x+3*sz,y-3*sz,sz,sz);X.fillRect(x+2*sz,y-2*sz,sz,sz);}
+  if(acc==='circ'){X.fillRect(x+1*sz,y-2*sz,sz,sz);X.fillRect(x+3*sz,y-2*sz,sz,sz);X.fillRect(x+2*sz,y-3*sz,sz,sz);}
+  if(acc==='ced'){X.fillRect(x+2*sz,y+7*sz,sz,sz);X.fillRect(x+1*sz,y+8*sz,sz,sz);}
+}
+function txt(s,x,y,sz=1,col=INK,align='left',shadow=null){
+  s=s.toLocaleUpperCase('tr-TR'); const w=s.length*6*sz-sz; let x0=align==='center'?Math.round(x-w/2):align==='right'?x-w:x;
+  if(shadow){for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz+sz,y+sz,sz,shadow);}
+  for(let i=0;i<s.length;i++) glyph(s[i],x0+i*6*sz,y,sz,col);
+  return w;
+}
+
+function box(x,y,w,h,fill,border=INK,b=2){X.fillStyle=border;X.fillRect(x,y,w,h);X.fillStyle=fill;X.fillRect(x+b,y+b,w-2*b,h-2*b);}
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const pop=(t,t0)=>{const d=t-t0; if(d<0) return 0; if(d<0.12) return d/0.12*1.25; if(d<0.22) return 1.25-(d-0.12)/0.1*0.25; return 1;};
+window.DUR=9.6;
+const B2=3.3, B3=6.9;
+const RULES=[['ok','KENDİ YORUMUN'],['ok','ALINTI EN ÇOK 5 DK'],['no','KOPYALA-YAPIŞTIR']];
+const RULE_T=[B2+0.55,B2+1.35,B2+2.15];
+window.SFX=[[0.05,'pop2'],[0.6,'pop'],[1.35,'pop'],[2.35,'pop'],[B2,'whoosh']].concat(RULE_T.map(x=>[x,'tick'])).concat([[B3,'whoosh'],[B3+0.4,'pop'],[B3+1.5,'ding']]);
+/* Kare sprite 17x18, izleyiciye bakar; face: happy | wow | wink | shut */
+function kare(x0,y0,frame,face,k,armUp,armLeft){
+  X.save();X.translate(Math.round(x0),Math.round(y0));X.scale(k,k);
+  X.fillStyle=PINK;X.fillRect(7,-4,3,3);X.fillStyle=INK;X.fillRect(8,-1,1,2);
+  box(0,1,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,3,13,9);
+  X.fillStyle=WHITE;
+  if(face==='wow'){X.fillRect(4,5,3,3);X.fillRect(10,5,3,3);X.fillStyle=PINK;X.fillRect(7,9,3,2);}
+  else if(face==='wink'){X.fillRect(4,6,3,1);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  else if(face==='shut'){X.fillRect(4,6,3,1);X.fillRect(10,6,3,1);X.fillRect(7,9,3,2);X.fillStyle=INK;X.fillRect(8,9,1,1);}
+  else{X.fillRect(4,5,2,3);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);}
+  X.fillStyle=INK;
+  if(frame===0){X.fillRect(4,14,2,3);X.fillRect(11,14,2,3);X.fillRect(3,17,4,1);X.fillRect(10,17,4,1);}
+  else{X.fillRect(4,14,2,3);X.fillRect(11,14,2,2);X.fillRect(3,17,4,1);X.fillRect(11,16,4,1);}
+  if(armLeft){X.fillRect(-2,6,2,1);X.fillRect(-3,4,1,2);X.fillRect(-4,2,1,2);} else X.fillRect(-2,7,2,1);
+  if(armUp){X.fillRect(17,6,2,1);X.fillRect(19,4,1,2);X.fillRect(20,2,1,2);} else X.fillRect(17,7,2,1);
+  X.restore();
+}
+
+function phone(x,y,on){ // 24x42 telefon, ekranda dikey video
+  box(x,y,24,42,INK,INK,2);
+  X.fillStyle=on?PINK:'#3A3A40';X.fillRect(x+3,y+5,18,31);
+  // oynat üçgeni
+  X.fillStyle=WHITE;for(let i=0;i<7;i++)X.fillRect(x+10,y+16+i-0,1+Math.min(i,6-i),1);
+  X.fillStyle=INK;X.fillRect(x+9,y+38,6,2);
+}
+function vcard(cx,cy,k,col){ // uçan dikey video kartı (14x24)
+  const w=Math.round(14*k),h=Math.round(24*k); const x=Math.round(cx-w/2),y=Math.round(cy-h/2);
+  box(x,y,w,h,col,INK,Math.max(1,Math.round(k)));
+  X.fillStyle=WHITE;const s=Math.max(1,Math.round(k));for(let i=0;i<5;i++)X.fillRect(x+Math.round(w/2)-s,y+Math.round(h/2)-Math.round(2.5*s)+i*s,(1+Math.min(i,4-i))*s,s);
+}
+function tv(x,y,n,t){ // 108x78 TV, ekranda dikey video akışı
+  box(x,y,108,78,INK,INK,3);
+  X.fillStyle='#24242A';X.fillRect(x+5,y+5,98,68);
+  const cols=[PINK,LIME,WHITE,PINK,LIME];
+  for(let i=0;i<Math.min(n,3);i++){ const cx=x+26+i*28, cy=y+39; vcard(cx,cy,1.9,cols[i]); }
+  X.fillStyle=INK;X.fillRect(x+44,y+78,20,8);X.fillRect(x+30,y+86,48,4);
+}
+function check(x,y,ok){ // 12x12 piksel ikon
+  if(ok){box(x,y,14,14,LIME,INK,2);X.fillStyle=INK;[[3,7],[4,8],[5,9],[6,8],[7,7],[8,6],[9,5],[10,4]].forEach(p=>X.fillRect(x+p[0],y+p[1],2,2));}
+  else {box(x,y,14,14,PINK,INK,2);X.fillStyle=WHITE;for(let i=0;i<7;i++){X.fillRect(x+3+i,y+3+i,2,2);X.fillRect(x+9-i,y+3+i,2,2);}}
+}
+function tag(s,cx,y,fill,col){const w=s.length*6+10; box(Math.round(cx-w/2),y,w,15,fill,INK,2); txt(s,cx,y+4,1,col,'center');}
+function dialog(L,col,y=338){
+  box(8,y,254,14+L.length*24,WHITE,INK,3);
+  L.forEach((l,i)=>txt(l,135,y+10+i*24,2,(col&&col[i])?col[i]:INK,'center'));
+}
+function title(y=24){
+  txt('TIKTOK VİDEOLARI',135,y,2,INK,'center');
+  txt("DISNEY+'A",135,y+24,4,PINK,'center',INK);
+  txt('GELİYOR!',135,y+62,2,INK,'center');
+}
+function star(x,y,s){X.fillStyle=LIME;X.fillRect(x-s,y,2*s+1,1);X.fillRect(x,y-s,1,2*s+1);X.fillStyle=INK;X.fillRect(x,y,1,1);}
+const KX=12, KY=196, PX=128, PY=150, TVX=154, TVY=198;
+const FLY=[0.0,0.85,1.85]; // kart çıkış anları
+window.render=function(t){
+  X.imageSmoothingEnabled=false;
+  X.fillStyle=CREAM;X.fillRect(0,0,270,480);
+  if(COVER){ renderCover(); return blit(); }
+  title();
+  X.fillStyle=SHADE;X.fillRect(0,318,270,4);
+  const fr=Math.floor(t*4)%2;
+  // kaç kart TV'ye ulaştı
+  let landed=0; FLY.forEach(f=>{ if(t>=f+0.75) landed++; });
+  if(t>=B2) landed=3;
+  // TV
+  tag('DISNEY+',TVX+54,TVY-22,LIME,INK);
+  tv(TVX,TVY,landed,t);
+  // Kare + telefon
+  let face='wow', ky=KY, arm=true;
+  if(t<B2){ ky=KY-Math.round(Math.abs(Math.sin(t*6))*10); face=t<0.9?'wow':'happy'; }
+  else if(t<B3){ face='happy'; arm=false; ky=KY+Math.round(Math.sin(t*5)*1.5); }
+  else { face=t>=B3+1.5?'wink':'happy'; arm=t>=B3+1.5; ky=KY+Math.round(Math.sin(t*5)*1.5); }
+  X.fillStyle=SHADE;X.fillRect(KX+4,318,96,4);
+  kare(KX,ky,fr,face,6,arm,false);
+  if(t<B2){
+    tag('TIKTOK',PX+12,ky-62,PINK,WHITE);
+    phone(PX,ky-44,true);
+    // uçan kartlar (0. karede biri havada)
+    FLY.forEach((f,i)=>{ const d=(t-f+0.32)/0.75; if(d>0&&d<1){ const sx=PX+12, sy=ky-24, ex=TVX+26+Math.min(i,2)*28, ey=TVY+39;
+      const x=sx+(ex-sx)*ease(d), y=sy+(ey-sy)*d-Math.sin(d*Math.PI)*46; vcard(x,y,1.2+0.7*d,[PINK,LIME,WHITE][i]); } });
+  }
+  if(t>=B2 && t<B2+0.9){const k=clamp((t-B2)/0.6); star(TVX-6,TVY+10-Math.round(k*8),2); star(TVX+112,TVY+30-Math.round(k*6),2);}
+  // alt metin
+  if(t<B2){
+    if(t>=0.6){const s=pop(t,0.6); X.save();X.translate(135,360);X.scale(1,Math.max(s,0.01));X.translate(-135,-360);
+      dialog(["ARALIKTA BAŞLIYOR,","ÖNCE ABD'DE."],[0,PINK]);X.restore();}
+  } else if(t<B3){
+    box(8,334,254,104,WHITE,INK,3);
+    X.fillStyle=INK;X.fillRect(8,334,254,20);
+    txt("GÖREV: DISNEY+'A GİR",135,341,1,LIME,'center');
+    RULES.forEach((r,i)=>{ if(t>=RULE_T[i]){ const s=pop(t,RULE_T[i]); X.save();X.translate(26,368+i*24);X.scale(s,s);X.translate(-26,-368-i*24);
+      check(19,361+i*24,r[0]==='ok'); X.restore(); txt(r[1],40,364+i*24,2,r[0]==='ok'?INK:PINK,'left'); } });
+  } else {
+    if(t>=B3+0.4){const s=pop(t,B3+0.4); X.save();X.translate(135,362);X.scale(1,Math.max(s,0.01));X.translate(-135,-362);
+      dialog(['KOPYA DEĞİL,','YORUM KAZANIR.'],[0,PINK]);X.restore();}
+    if(t>=B3+1.5){const s=pop(t,B3+1.5); X.save();X.translate(135,410);X.scale(s,s);X.translate(-135,-410);
+      tag('FİLM YORUMLAYAN ARKADAŞINA GÖNDER',135,403,PINK,WHITE);X.restore();}
+  }
+  blit();
+};
+function renderCover(){
+  // ızgara kırpması: y 60–420 (küçük ölçek). İçerik 80–400 arasında, yanlardan en az 15 px içeride.
+  txt('TIKTOK VİDEOLARI',135,96,2,INK,'center');
+  txt("DISNEY+'A",135,120,4,PINK,'center',INK);
+  txt('GELİYOR!',135,158,2,INK,'center');
+  X.fillStyle=SHADE;X.fillRect(16,350,238,4);
+  tag('DISNEY+',196,236,LIME,INK);
+  X.save();X.translate(142,258);X.scale(0.86,0.86);X.translate(-142,-258);tv(142,258,3,0);X.restore();
+  kare(26,252,0,'happy',5.4,true,false);
+  tag('TIKTOK',134,196,PINK,WHITE);
+  X.save();X.translate(122,214);X.scale(0.9,0.9);X.translate(-122,-214);phone(122,214,true);X.restore();
+}
+function blit(){OUT.imageSmoothingEnabled=false;OUT.drawImage(S,0,0,270,480,0,0,1080,1920);}
+window.render(0);
+</script></body></html>
