@@ -1085,6 +1085,25 @@
  ],
  "queue": [
   {
+   "slug": "2026-12-02-fiyatini-sorana",
+   "kind": "reel",
+   "style": "3d",
+   "publish_date": "2026-12-02",
+   "cover_type": "tipografi",
+   "topic_area": "para",
+   "files": [
+    "posts/2026-12-02-fiyatini-sorana/reel.mp4"
+   ],
+   "cover": "posts/2026-12-02-fiyatini-sorana/cover.jpg",
+   "cover_tone": "dark",
+   "music": "lofi",
+   "caption": "Biri fiyatını sorunca hemen rakam verme.\n\nÖnce iki soru sor:\n1. Ne zamana lazım?\n2. Tam olarak ne istiyorsun?\n\nÇünkü kapsam değişince iş de değişir. Sadece logo ile logo + kartvizit + sosyal medya seti aynı fiyat olmaz. Acil bir teslim de takvimini ve fiyatını etkiler.\n\nCevapları aldıktan sonra fiyatı yazılı ver. Teklifte üç şey olsun:\n✅ Fiyat\n✅ İçinde neler var\n✅ Kaç revizyon var\n\nBöylece iki taraf da neyde anlaştığını bilir ve sonradan sürpriz çıkmaz.\n\nBunu yeni başlayan bir arkadaşına gönder.\n\nHer akşam dijital dünyadan bir şeyi 30 saniyede çözüyoruz. Yarınki: Neden hep üç paket sunulur?\n\n#freelance #serbestçalışan #fiyatlandırma #grafiktasarım #içeriküretici #girişimcilik #teklif",
+   "sources": [
+    "genel tavsiye; istatistik yok"
+   ],
+   "note": "Planlanan konu (planned_reels 2 Aralık). Planda tarz oyundu; sabah gönderisi oyun olduğu için (art arda aynı tarz yasağı) 3D yapıldı. Seslendirme dosyası yok, müzikle. Açık zemin, 0. karede şaşkın 3D Kare + sağdan uçarak gelen 'Fiyatın ne kadar?' balonu + tam cümle kanca; ekranda aynı anda başlık + en fazla iki öğe."
+  },
+  {
    "slug": "2026-12-31-yilbasi",
    "kind": "reel",
    "style": "hipergerçekçi",
@@ -1486,7 +1505,8 @@
   "logo-kucuk-boyut-testi",
   "disney-plus-tiktok-uretici-videolari",
   "reel-30-saniye-kesme-kurallari",
-  "youtube-recap-2026"
+  "youtube-recap-2026",
+  "fiyat-sorulunca-ilk-cevap"
  ],
  "hot_pending": [
   {
@@ -2406,7 +2426,9 @@
    "visual_note": "Oyun tarzı: Kare'nin önüne piksel mesaj balonu düşer ('Fiyatın ne kadar?'); Kare'nin elindeki etiket boş kalır, iki soru balonu 'görev' gibi açılır; kapsam kutuları üst üste binince etiket büyür; sonunda 'teklif' parşömeni ve 'revizyon: 2' rozeti. Gerçek uygulama logosu yok.",
    "sources": [
     "genel tavsiye; istatistik yok"
-   ]
+   ],
+   "produced": true,
+   "style_used": "3d"
   },
   {
    "date": "2026-12-03",
