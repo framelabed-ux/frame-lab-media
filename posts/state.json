@@ -2466,6 +2466,42 @@
       "sources": [
         "genel tavsiye; kendi verimiz (seslendirmeli/sessiz Reel karşılaştırması, 24 Kasım Reel'i)"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "slug": "2026-12-05-logo-bulanik",
+      "style": "3d",
+      "topic_area": "tasarim",
+      "title": "Logon büyütünce neden bulanıklaşıyor? (vektör ve piksel)",
+      "script": "Logon büyütünce bulanıklaşıyor mu? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur, büyüttükçe kenarlar bozulur. SVG ya da PDF gibi vektör dosyalar ise çizgilerle tanımlanır; kartvizitte de afişte de keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nBunu logosu bulanık çıkan bir arkadaşına gönder.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Yarınki: Marka ismini seçmeden önce neye bakmalısın?",
+      "visual_note": "3D: Kare elinde küçük bir logo kartı tutar; kart büyüdükçe kenarları piksellenir (sorun); ikinci denemede vektör kart büyür ve keskin kalır; 'PNG' ve 'SVG' etiketleri. Gerçek marka logosu yok.",
+      "sources": [
+        "genel teknik bilgi (raster/vektör); istatistik yok"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "slug": "2026-12-06-marka-ismi-kontrol",
+      "style": "oyun",
+      "topic_area": "marka",
+      "title": "Marka ismini seçmeden önce 3 kontrol",
+      "script": "Marka ismini seçmeden önce üç şeye bak.\n\nBir: Alan adı boşta mı?\n\nİki: Instagram'da aynı kullanıcı adı alınmış mı?\n\nÜç: Türk Patent'in sitesinde aynı ya da çok benzer bir marka tescilli mi?\n\nLogoyu yaptırmadan önce bu üç kontrolü yap. Sonradan isim değiştirmek, logoyu ve her şeyi yeniden yapmak demek.\n\nSen markana isim verirken neye baktın? Yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Yarınki: Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor?",
+      "visual_note": "Oyun tarzı: Kare bir isim tabelasını taşır, üç kontrol kapısından geçer (alan adı, kullanıcı adı, tescil); üçüncü kapıda 'benzer isim var' uyarısı çıkarsa geri dönüp isim değiştirir. Gerçek logo yok.",
+      "sources": [
+        "Doğrulanacak: TÜRKPATENT çevrim içi marka araştırması (turkpatent.gov.tr); üretimden önce açılıp yalnızca doğrulanan ifade kullanılacak, ücret bilgisi yazılmayacak"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "2026-12-07-kisa-yaz-deme",
+      "style": "3d",
+      "topic_area": "ai",
+      "title": "Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor?",
+      "script": "Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor? Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satır soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur, düzeltmekle uğraşmazsın.\n\nBir sonraki promptunda dene, farkı yorumlara yaz.\n\nHer akşam dijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
+      "visual_note": "3D: Kare'nin önünde uzayan bir metin şeridi; 'kısa yaz' yazınca şerit yine uzun kalır, Kare şaşırır; cetvel/ölçü etiketi ('en fazla 3 cümle') gelince şerit tam ölçüye kesilir.",
+      "sources": [
+        "genel prompt tavsiyesi; istatistik yok"
+      ]
     }
   ]
 }
