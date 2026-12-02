@@ -17,6 +17,19 @@ Frame Lab, Ece Duru'nun yüzsüz Türkçe Instagram hesabı: **@frame.labo**. Ko
 - Arada (haftada en fazla 1–2 içerikte) 3D nesne, illüstrasyon ya da animasyon kullanılabilir; ama genel görünüm mevcut çizgiden uzaklaşmaz. 3D için `tools/r3d.py` (tarayıcıda yazılımla çizilen sahneler: `SC` 0 = 3D Kare, 1 = oynat düğmesi, 2 = madeni paralar; renkler `BG0/BG1/RIMA/RIMB/OBJ`; çıktıyı `hero` ya da `photo_bg` olarak kullan). Renkler yine lime + pembe + siyah/krem.
 - Üretim için `python3 tools/render.py` (carousel, story, reel). Spec örnekleri `tools/examples/` içinde. Vurgu için metinde `[[kelime]]` yazılır.
 
+## Kitle odağı (Ece, 2 Aralık: "bütün bu hataları düzelt"; aşağıdaki "Konu dengesi"nin önüne geçer)
+- **Kime konuşuyoruz:** kendi işini yürüten küçük işletme sahipleri, freelancerlar ve içerik üreticileri (kafe, butik, klinik, tasarımcı, sosyal medya uzmanı, yeni iş kuran). Her video bu kişilerden birinin **bu hafta yapacağı bir işe** dokunur: fiyat vermek, logo/kartvizit bastırmak, Reel çekmek, müşteriye teklif yazmak, yapay zekâyla metin yazmak, isim seçmek.
+- Konu alanları (marka, para, psikoloji, platform, tasarım, yapay zekâ, görsel kültür, trend) sürer ama her konu bu kitleye bağlanır. Genel kültür ya da haber tek başına konu olmaz; "senin işinde ne değişiyor?" sorusuyla anlatılır. Yapay zekâ yine en fazla 3 videoda 1.
+- Gerekçe: 5 haftada 8 alan dönüşümlü gidince takipçi 9'da kaldı; test havuzunu aşan Reel'lerin hepsi izleyicinin kendi işine dokunuyordu (bkz. "Etkileşim teşhisi").
+
+## Paylaşılma kuralları (2 Aralık)
+Instagram takip etmeyenlere dağıtımda en çok gönderme/erişim oranına bakıyor. Hedef her Reel'de **gönderme/erişim ≥ %1** (şu an %0,2–0,4).
+1. **Kime gönderilir testi:** Senaryoyu yazmadan önce tek cümle yaz: "Bunu ___ olan arkadaşına gönderir." Boşluk somut bir durum değilse (ör. "fiyat listesini yeni hazırlayan", "logosunu matbaaya gönderecek olan") konu değişir.
+2. **Kanca izleyicinin durumundan açılır:** İlk cümle izleyicinin yaşadığı ya da yaşayacağı bir an olur ("Kartvizitler matbaadan geldi ve logon bulanık mı çıktı?"), kavramdan açılmaz. Ekranda 0. karede aynı cümle yazılı durur.
+3. **Kapanışta tek çağrı:** O somut kişiye gönderme ya da onu etiketleme çağrısı. Yorum çağrısı ve gönderme çağrısı aynı videoda olmaz. Çağrı cümleleri videodan videoya farklı kurulur; aynı kalıp tekrar etmez.
+4. **Kaydedilecek bir şey bırak:** Her videoda ekranda 2–3 maddelik, ekran görüntüsü alınacak bir liste ya da kontrol adımı olur.
+5. Seri imzası sabit kalabilir: "Dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: …"
+
 ## Konu dengesi (Ece, 13 Kasım; 14 Kasım'dan itibaren geçerli)
 - Yapay zekâ içeriği **en fazla 3 gönderide 1** olur. Art arda iki yapay zekâ gönderisi yok (çok büyük bir model duyurusu istisna; o zaman sonraki iki gönderi kesinlikle başka alandan).
 - Kalan gönderiler "Konu alanları" listesindeki alanlardan döner (marka ve reklam, para ve iş, dikkat ve psikoloji, internet kültürü ve trend, görsel kültür, perde arkası) ve platform/sosyal medya haberleri.
