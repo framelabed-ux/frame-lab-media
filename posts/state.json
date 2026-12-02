@@ -1456,6 +1456,19 @@
     "genel tasarım ipucu; istatistik yok"
    ],
    "media_id": "18078917090474558"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "2026-12-02-story",
+   "file": "posts/2026-12-02-story/story.jpg",
+   "about": "Biliyor muydun? 'Rakam gözü durdurur.' Metni hızla tararken bile rakam fark edilir; 'Üç adımda kapak' yerine '3 adımda kapak'. 'Başlıkta sayıyı rakamla yaz.' CTA: 'Son başlığında rakam var mı? DM'den yaz.' (3D Kare, koyu)",
+   "layout": "3d",
+   "style": "3d",
+   "topic_area": "tasarim",
+   "sources": [
+    "https://www.nngroup.com/articles/web-writing-show-numbers-as-numerals/"
+   ],
+   "media_id": "18102731201466400"
   }
  ],
  "replied_comments": [
@@ -1634,7 +1647,7 @@
    "topic": "Spotify Wrapped 2026 henüz yayınlanmadı; son beş yıl ABD Şükran Günü'nden sonraki çarşamba çıktı (tahmin: 2 Aralık, Spotify doğrulamadı)",
    "found": "2026-11-29",
    "big": false,
-   "note": "Yayınlanırsa geniş tanınırlıklı trend konusu: aynı gün kontrol et, resmî duyurudan doğrula. 'Kendi Wrapped'ini paylaşırken…' ya da 'markalar Wrapped formatını neden kopyalıyor' açısı. | 1 Aralık: Spotify 30 Kasım'da X'te '2026 Wrapped drops soon' dedi, tarih vermedi (Forbes, 30 Kasım). Hâlâ çıkmadı; 2 Aralık sabahı kontrol et.",
+   "note": "Yayınlanırsa geniş tanınırlıklı trend konusu: aynı gün kontrol et, resmî duyurudan doğrula. 'Kendi Wrapped'ini paylaşırken…' ya da 'markalar Wrapped formatını neden kopyalıyor' açısı. | 1 Aralık: Spotify 30 Kasım'da X'te '2026 Wrapped drops soon' dedi, tarih vermedi (Forbes, 30 Kasım). Hâlâ çıkmadı; 2 Aralık sabahı kontrol et. | 2 Aralık sabahı: hâlâ çıkmadı (Android Authority: 30 Kasım teaser, tarih yok). YouTube Recap 2026 (1 Aralık) sabah gönderisinde işlendi; Wrapped çıkarsa 'iki özet' açısından kaçın, farklı açı seç.",
    "sources": [
     "https://trending.fm/blog/spotify-wrapped-2026-release-date-not-showing/",
     "https://www.forbes.com/sites/conormurray/2026/11/30/spotify-says-2026-wrapped-drops-soon-what-we-know-about-this-years-year-end-packages/"
