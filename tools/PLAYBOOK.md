@@ -102,7 +102,17 @@ Kapaklarda ve tek görsellerde varsayılan görünüm budur: ortalı kurgu, ince
 - Reel kapağı `cover_url` ile ayrıca verilir. Kapak 1080x1920 olur, ama ızgarada ortadaki 3:4 alan görünür. Önemli metin dikeyde 300–1600 piksel arasında kalmalı.
 - Carousel içinde kareler açık ve koyu sırayla gider, böylece kaydırırken ritim oluşur.
 
-## Format sırası: sabah statik, akşam Reel (Ece, 16 Kasım; 17 Kasım'dan itibaren her gün, hafta sonu dahil)
+## Yayın ritmi: 2 günde 1 Reel (Ece, 2 Aralık; aşağıdaki "Format sırası" bölümünün yerine geçer)
+Ece: "Hiç etkileşim gelmiyor, 2 günde 1 video paylaşalım artık."
+- **Reel günleri:** 2 Aralık 2026'dan başlayarak iki günde bir (2, 4, 6, 8 Aralık …): `(tarih − 2026-12-02).days % 2 == 0`. Yayın saati 19:10 (akşam görevi). Başka gün feed gönderisi yok.
+- **Sabah kısa Reel'i kalktı.** 22 sabah Reel'inin 22'si de ~100–270 erişimde kaldı (17 Kasım – 2 Aralık).
+- **Seslendirme şart.** Ece'nin sesiyle çıkan akşam Reel'lerinin 10'da 8'i 500+ (çoğu 1.000+) erişti; 26 Kasım'dan beri seslendirmesiz çıkan 6 akşam Reel'inin 6'sı da 100–219'da kaldı. Seslendirmesi olmayan Reel **yayınlanmaz**: kuyrukta `"voice": true` değilse akşam görevi yayınlamaz, öğeyi bir sonraki Reel gününe kaydırır ve Ece'ye seslendirme metnini yeniden gönderir.
+- **Ses akışı:** Reel gününden bir gün önce sabah görevi `planned_reels`'teki sıradaki metni Ece'ye kod bloğunda gönderir ("Yarınki video için seslendirme"). Ece mp3'ü o sohbete (ya da ana sohbete) gönderince video sese göre kurulur (sahne doğrudan ses zamanında ya da WARP), `posts/<slug>/voice.mp3` repoya girer, kuyruğa `"voice": true` ile eklenir.
+- **Kapanış cümlesi:** Seri artık her akşam değil. Seslendirme ve ekran yazısında "Her akşam" ve "Yarınki" kullanılmaz; kapanış: "Dijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: …"
+- **Story:** her gün 1 tane sürer (sabah görevi).
+- **Konu testi:** "Veri dersleri" 9 ("yarın kendi işinde kullanır mı?") ve "Bunu kime gönderir?" sorusu her konuda zorunlu. Kapanışta tek bir kişiye gönderme çağrısı olur ("Bunu ... bir arkadaşına gönder").
+
+## Format sırası: sabah statik, akşam Reel (2 Aralık'tan beri geçersiz; yukarıdaki "Yayın ritmi" geçerli) (Ece, 16 Kasım; 17 Kasım'dan itibaren her gün, hafta sonu dahil)
 Ece: "Sabahları statik post, akşamları video paylaş." Her gün **2 feed gönderisi** çıkar:
 - **Sabah (~09:00–09:30): hareketli kare (Ece, 17 Kasım onayladı).** Statik gönderi tasarımı, 7–10 saniyelik tek sahnelik, müzikli bir Reel olarak yayınlanır. Neden: 5 takipçiyle gerçek statikler 2–7 kişiye ulaştı; Reel'ler takip etmeyenlere de gösteriliyor. Profilde yine tek kare gibi durur. Takipçi birkaç yüze çıkınca gerçek statiğe dönmeyi Ece'ye sor.
   - **17 Kasım güncellemesi:** Ece bu metin ağırlıklı kalıbı "sıkıcı" buldu. Sabah gönderisi de "Dikkat araştırması ve yeni görsel dil" kurallarına uyar: 7–10 sn'lik kısa bir çizgi film / oyun / 3D sahnesi (`tools/anim.py`). Aşağıdaki kare-reel.json yalnızca teknik ayarlar (tek sahne, outro yok) için referanstır.
@@ -302,3 +312,9 @@ Her cumartesi görev; verilere ve global örneklere bakıp en fazla 3 kanıta da
 - Hayır, veride böyle bir iz yok. 18 Kasım'da 3 Reel çıktı; ikisi 1.000'i geçti (1.028 ve 1.404). Sabah Reel'i olan 19, 20 ve 22 Kasım akşamlarında seslendirmeli Reel'ler 1.133–1.365 erişime ulaştı.
 - Erişimi belirleyen sıklık değil, içerik: seslendirmeli akşam Reel'lerinin 7'de 6'sı 1.000+; seslendirmesiz kısa sabah Reel'lerinin 7'de 7'si 120'nin altında (skip %60–87).
 - Sabah Reel'i zarar vermiyor ama katkı da vermiyor. Sıklığı değiştirme kararı Ece'nin.
+
+### Etkileşim teşhisi (2 Aralık, 17 Kasım – 2 Aralık, 33 Reel)
+- 1. sebep seslendirmenin kesilmesi: Ece'nin sesiyle çıkan 10 akşam Reel'inin 8'i 500+ erişti; 26 Kasım'dan sonra seslendirmesiz çıkan 6 akşam Reel'i 100–219'da kaldı.
+- 2. sebep paylaşım yok: Instagram'ın takip etmeyenlere dağıtımda en çok baktığı sinyal gönderme/erişim. En iyi Reel'lerimizde bile çoğunlukla %0,2–0,4 (istisna Direct videosu: 132 paylaşım). Konular "bilgi" veriyor ama "bunu şu arkadaşıma atmalıyım" dedirtmiyor.
+- 3. sebep kitle belirsiz: 8 konu alanı dönüşümlü gidince algoritma hesabın kime gösterileceğini öğrenemiyor; 5 haftada 9 takipçi, takibe dönüşüm ~0. Test havuzunu aşan Reel'lerin hepsi izleyicinin kendi işine dokunuyordu (freelance, YouTube izlenmesi, sesli/sessiz).
+- Sıklık sebep değil (23 Kasım kontrolü); 2 günde 1'e geçiş her videoya ses ve daha güçlü kanca için zaman açıyor.
