@@ -2436,7 +2436,7 @@
       "style": "oyun",
       "topic_area": "para",
       "title": "Biri fiyatını sorunca ilk ne demelisin?",
-      "script": "Biri sana \"Fiyatın ne kadar?\" diye sorunca hemen rakam verme.\n\nÖnce iki soru sor: Ne zamana lazım? Tam olarak ne istiyorsun?\n\nÇünkü aynı iş, kapsamı değişince bambaşka bir iş olur. Bir logo ile logo, kartvizit ve sosyal medya seti aynı fiyat değildir.\n\nSonra fiyatı yazılı ver, içinde neyin olduğunu ve kaç revizyon olduğunu da yaz.\n\nBunu yeni başlayan bir arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Neden hep üç paket sunulur?",
+      "script": "Biri sana \"Fiyatın ne kadar?\" diye sorunca hemen rakam verme.\n\nÖnce iki soru sor: Ne zamana lazım? Tam olarak ne istiyorsun?\n\nÇünkü aynı iş, kapsamı değişince bambaşka bir iş olur. Sadece logo ile logo, kartvizit ve sosyal medya setinin fiyatı aynı olmaz.\n\nSonra fiyatı yazılı ver, içinde neyin olduğunu ve kaç revizyon olduğunu da yaz.\n\nBunu yeni başlayan bir arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Neden hep üç paket sunulur?",
       "visual_note": "Oyun tarzı: Kare'nin önüne piksel mesaj balonu düşer ('Fiyatın ne kadar?'); Kare'nin elindeki etiket boş kalır, iki soru balonu 'görev' gibi açılır; kapsam kutuları üst üste binince etiket büyür; sonunda 'teklif' parşömeni ve 'revizyon: 2' rozeti. Gerçek uygulama logosu yok.",
       "sources": [
         "genel tavsiye; istatistik yok"
