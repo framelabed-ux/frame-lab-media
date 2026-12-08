@@ -2490,7 +2490,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "slug": "2026-12-08-yapay-zeka-etiketi",
       "style": "ui-telefon",
       "topic_area": "platform",
@@ -2505,10 +2505,10 @@
         "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/"
       ],
       "voice_required": true,
-      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der."
+      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2521,7 +2521,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2534,7 +2534,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
@@ -2547,7 +2547,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "slug": "2026-12-03-uc-paket",
       "style": "3d",
       "topic_area": "psikoloji",
@@ -2561,7 +2561,7 @@
       "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı."
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "slug": "2026-12-05-logo-bulanik",
       "style": "3d",
       "topic_area": "tasarim",
