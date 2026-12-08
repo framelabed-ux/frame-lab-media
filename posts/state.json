@@ -1118,7 +1118,7 @@
       "voice": false,
       "caption": "Bir yıl, aslında binlerce kareden oluşur. Yeni yılın her karesi güzel olsun.\n\nBu videonun her sahnesini yapay zekâyla ürettik; senaryo, kurgu ve müzik de bizden. Markan için de böyle bir video ister misin? DM'den yaz.\n\n#yeniyıl #yılbaşı #yapayzeka #aivideo #reklamfilmi #markailetişimi #framelab",
       "sources": [],
-      "note": "Yılbaşı hipergerçekçi video; sahneler Ece'nin ChatGPT'de ürettiği görsellerden, kurgu/renk/metin/müzik Claude. Yatay ana sürüm yilbasi-yatay.mp4 (portfolyo). Yumuşak hizmet tanıtımı. Ece seslendirme gönderirse sese göre yeniden hizala. Akşam 19:10."
+      "note": "Yılbaşı hipergerçekçi video; sahneler Ece'nin ChatGPT'de ürettiği görsellerden, kurgu/renk/metin/müzik Claude. Yatay ana sürüm yilbasi-yatay.mp4 (portfolyo). Yumuşak hizmet tanıtımı. Ece seslendirme gönderirse sese göre yeniden hizala. Akşam 19:10. | 8 Aralık: Instagram 2 Aralık'tan beri etiketsiz gerçekçi yapay zekâ içeriğini önerilerden çıkarıyor. Bu video hipergerçekçi yapay zekâ üretimi; yayında yapay zekâ etiketi eklenmeli (Windsor bunu desteklemiyorsa Ece uygulamadan ekler ya da kendisi paylaşır)."
     }
   ],
   "stories": [
@@ -1652,6 +1652,18 @@
       "sources": [
         "https://trending.fm/blog/spotify-wrapped-2026-release-date-not-showing/",
         "https://www.forbes.com/sites/conormurray/2026/11/30/spotify-says-2026-wrapped-drops-soon-what-we-know-about-this-years-year-end-packages/"
+      ]
+    },
+    {
+      "key": "instagram-etiketsiz-ai-oneri-disi",
+      "topic": "Instagram, etiket taşımayan gerçekçi yapay zekâ görsel/videolarını önerilerden çıkarıyor; tekrarlayan profiller önerilerden düşüyor; çizim/animasyon ve küçük düzeltmeler hariç; yayından önce yapay zekâ sinyali uyarısı; inceleme talebi",
+      "found": "2026-12-08",
+      "big": true,
+      "note": "2 Aralık duyurusu. 8 Aralık Reel planına alındı (2026-12-08-yapay-zeka-etiketi). Not: 31 Aralık yılbaşı videosu hipergerçekçi yapay zekâ üretimi; yayınlanırken yapay zekâ etiketi gerekiyor.",
+      "sources": [
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
+        "https://wersm.com/instagram-tightens-enforcement-of-ai-content-labels/"
       ]
     }
   ],
@@ -2251,6 +2263,25 @@
       },
       "note": "shorts-kapak 270 (skip %75), logo-kucuk-test 109 (skip %70, 4,9 sn). Son 7 günde test havuzunu aşan Reel yok; 1.000'i aşan yeni Reel yok. Takipçi 9 → 9.",
       "lesson": "Açık zeminli 3D akşam Reel'i son beş gecenin en iyi skip'i (%66; önceki koyu zeminliler %71–82) ama hâlâ çizginin üstünde ve 0 paylaşım. Disney+ sabahı (iki marka + uzun alt yazı) %64. Bugün: sabah oyun sahnesi tek ve herkesin bildiği bir konu (YouTube Recap, Wrapped haftası), ekranda başlık + tek kutu; akşam Reel'i açık zeminde 3D Kare, 0. karede düşen fiyat sorusu balonu ve izleyicinin kendi işine dokunan tam cümle kanca."
+    },
+    {
+      "date": "2026-12-08",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 111,
+        "views": 124,
+        "skip_rate": 0.819,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "note": "Son 7 günde yalnızca 1 medya var (2 Aralık sabah Reel'i). 2 Aralık akşam Reel'i seslendirme gelmediği için yayınlanmadı; 3–7 Aralık arasında görev çalışmadı, story ve Reel çıkmadı. Takipçi 9 → 9.",
+      "lesson": "Sessiz kısa Reel yine ~110'da kaldı (skip %82, 2,2 sn): seslendirmesiz Reel çıkmaması kuralı doğru. Bugün Reel günü ama seslendirmeli Reel yok; gündemden doğrulanmış ve kitlenin işine dokunan konu (Instagram'ın etiketsiz gerçekçi yapay zekâ görsellerini önerilerden çıkarması, 2 Aralık) bugünün planına alındı."
     }
   ],
   "planned_reels": [
@@ -2446,33 +2477,25 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-04",
-      "slug": "2026-12-03-uc-paket",
-      "style": "3d",
-      "topic_area": "psikoloji",
-      "title": "Neden hep üç paket sunulur? (orta seçenek etkisi)",
-      "script": "Fiyat listen hazır mı? Kaç paket koyduğun, müşterinin hangisini seçeceğini değiştiriyor.\n\nÜç seçenek görünce insanlar çoğu zaman uçlardan kaçıp ortadakine yöneliyor. Buna orta seçenek etkisi deniyor.\n\nO yüzden en çok satmak istediğin paketi ortaya koy. Üstüne daha kapsamlı bir paket ekle; o paket, ortadakini makul gösterir.\n\nFiyat listesini yeni hazırlayan birine bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Logon büyütünce neden bulanıklaşıyor?",
-      "visual_note": "3D: üç 3D fiyat kartı yan yana yükselir; Kare'nin gözü kartlar arasında gidip gelir, ortadaki kart pembe ışıkla öne çıkar; sağdaki kart eklenince orta kart 'mantıklı' görünür. Rakam ya da TL tutarı yazılmaz.",
-      "sources": [
-        "Doğrulanacak: orta seçenek / uzlaşma etkisi (Simonson 1989, Journal of Consumer Research) ve Dan Ariely, Predictably Irrational (2008); üretimden önce kaynak açılıp yalnızca doğrulanan ifade kullanılacak, rakam yok"
-      ],
-      "voice_required": true
-    },
-    {
-      "date": "2026-12-06",
-      "slug": "2026-12-05-logo-bulanik",
-      "style": "3d",
-      "topic_area": "tasarim",
-      "title": "Logon büyütünce neden bulanıklaşıyor? (vektör ve piksel)",
-      "script": "Kartvizitler matbaadan geldi ve logon bulanık mı çıktı? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise çizgilerle tanımlanır ve her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nLogosunu matbaaya göndermek üzere olan birini etiketle.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Marka ismini seçmeden önce neye bakmalısın?",
-      "visual_note": "3D: Kare elinde küçük bir logo kartı tutar; kart büyüdükçe kenarları piksellenir (sorun); ikinci denemede vektör kart büyür ve keskin kalır; 'PNG' ve 'SVG' etiketleri. Gerçek marka logosu yok.",
-      "sources": [
-        "genel teknik bilgi (raster/vektör); istatistik yok"
-      ],
-      "voice_required": true
-    },
-    {
       "date": "2026-12-08",
+      "slug": "2026-12-08-yapay-zeka-etiketi",
+      "style": "ui-telefon",
+      "topic_area": "platform",
+      "title": "Yapay zekâ görselini etiketsiz paylaşırsan ne olur?",
+      "script": "Ürün fotoğrafını yapay zekâyla mı hazırladın? Etiketsiz paylaşırsan Instagram onu yeni kişilere önermeyebilir.\n\nInstagram bu ay kuralı sıkılaştırdı: Gerçek sanılabilecek yapay zekâ görselleri ve videoları etiketsizse önerilerden çıkarılıyor. Bunu tekrarlayan bir hesap ise bütünüyle önerilerden çıkabiliyor.\n\nÇizimler, animasyonlar ve küçük düzeltmeler bu kurala girmiyor.\n\nYapman gereken basit: Paylaşırken yapay zekâ etiketini ekle. Instagram, etiketin erişimi düşürmediğini söylüyor. Uyarı gelirse etiketi ekleyince gönderi yeniden önerilebiliyor.\n\nÜrün fotoğraflarını yapay zekâyla hazırlayan arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Marka ismini seçmeden önce neye bakmalısın?",
+      "visual_note": "Seslendirmeli olduğu için arayüzle açılış serbest: 0. karede gerçekçi telefon, yapay zekâyla üretilmiş parlak bir kupa fotoğrafı akışa düşer, alttaki 'önerilen' oku sönükleşir; Kare köşede şaşırır. Kontrol listesi (ekran görüntüsü için): Gerçekçi mi? → etiket ekle · Çizim/animasyon → gerek yok · Uyarı geldiyse → etiketi ekle ya da inceleme iste. Instagram logosu yok, genel ikonlar.",
+      "send_test": "Bunu ürün fotoğraflarını yapay zekâyla hazırlayan arkadaşına gönderir.",
+      "sources": [
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
+        "https://wersm.com/instagram-tightens-enforcement-of-ai-content-labels/",
+        "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/"
+      ],
+      "voice_required": true,
+      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der."
+    },
+    {
+      "date": "2026-12-10",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2485,7 +2508,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2498,17 +2521,45 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
       "title": "Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor?",
-      "script": "Yapay zekâya \"kısa yaz\" diyorsun, yine uzun bir metin geliyor. Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satır soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur, düzeltmekle uğraşmazsın.\n\nYapay zekâyla metin yazan bir arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
+      "script": "Yapay zekâya \"kısa yaz\" diyorsun, yine uzun bir metin geliyor. Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satır soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur, düzeltmekle uğraşmazsın.\n\nYapay zekâyla metin yazan bir arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Neden hep üç paket sunulur?",
       "visual_note": "3D: Kare'nin önünde uzayan bir metin şeridi; 'kısa yaz' yazınca şerit yine uzun kalır, Kare şaşırır; cetvel/ölçü etiketi ('en fazla 3 cümle') gelince şerit tam ölçüye kesilir.",
       "sources": [
         "genel prompt tavsiyesi; istatistik yok"
       ],
       "voice_required": true
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "2026-12-03-uc-paket",
+      "style": "3d",
+      "topic_area": "psikoloji",
+      "title": "Neden hep üç paket sunulur? (orta seçenek etkisi)",
+      "script": "Fiyat listen hazır mı? Kaç paket koyduğun, müşterinin hangisini seçeceğini değiştiriyor.\n\nÜç seçenek görünce insanlar çoğu zaman uçlardan kaçıp ortadakine yöneliyor. Buna orta seçenek etkisi deniyor.\n\nO yüzden en çok satmak istediğin paketi ortaya koy. Üstüne daha kapsamlı bir paket ekle; o paket, ortadakini makul gösterir.\n\nFiyat listesini yeni hazırlayan birine bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Logon büyütünce neden bulanıklaşıyor?",
+      "visual_note": "3D: üç 3D fiyat kartı yan yana yükselir; Kare'nin gözü kartlar arasında gidip gelir, ortadaki kart pembe ışıkla öne çıkar; sağdaki kart eklenince orta kart 'mantıklı' görünür. Rakam ya da TL tutarı yazılmaz.",
+      "sources": [
+        "Doğrulanacak: orta seçenek / uzlaşma etkisi (Simonson 1989, Journal of Consumer Research) ve Dan Ariely, Predictably Irrational (2008); üretimden önce kaynak açılıp yalnızca doğrulanan ifade kullanılacak, rakam yok"
+      ],
+      "voice_required": true,
+      "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı."
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "2026-12-05-logo-bulanik",
+      "style": "3d",
+      "topic_area": "tasarim",
+      "title": "Logon büyütünce neden bulanıklaşıyor? (vektör ve piksel)",
+      "script": "Kartvizitler matbaadan geldi ve logon bulanık mı çıktı? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise çizgilerle tanımlanır ve her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nLogosunu matbaaya göndermek üzere olan birini etiketle.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
+      "visual_note": "3D: Kare elinde küçük bir logo kartı tutar; kart büyüdükçe kenarları piksellenir (sorun); ikinci denemede vektör kart büyür ve keskin kalır; 'PNG' ve 'SVG' etiketleri. Gerçek marka logosu yok.",
+      "sources": [
+        "genel teknik bilgi (raster/vektör); istatistik yok"
+      ],
+      "voice_required": true,
+      "note": "8 Aralık: 6 Aralık'ta üretilmedi; 18 Aralık'a alındı. Kapanıştaki 'Sıradaki' konusu plan uzayınca eklenecek."
     }
   ]
 }
