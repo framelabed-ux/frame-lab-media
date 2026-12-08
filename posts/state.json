@@ -1470,6 +1470,19 @@
         "https://www.nngroup.com/articles/web-writing-show-numbers-as-numerals/"
       ],
       "media_id": "18102731201466400"
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "2026-12-08-story",
+      "file": "posts/2026-12-08-story/story.jpg",
+      "about": "Tasarım ipucu: 'Kapağın üstü ve altı profilde görünmez.' Profil ızgarası Reel kapağının yalnızca orta kısmını gösterir; başlığı ve ürünü ortaya koy. Piksel kapak kartı, üst ve alt bant kesik (pembe), ortada kupa (lime onay). CTA: 'Kesilen kapağın var mı? DM'den yaz' (oyun, koyu)",
+      "layout": "oyun",
+      "style": "oyun",
+      "topic_area": "tasarim",
+      "sources": [
+        "playbook: profil ızgarası 1080x1920 kapağın ortadaki 1080x1440 alanını gösterir"
+      ],
+      "media_id": "17974502913197784"
     }
   ],
   "replied_comments": [
