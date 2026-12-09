@@ -1678,6 +1678,18 @@
         "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
         "https://wersm.com/instagram-tightens-enforcement-of-ai-content-labels/"
       ]
+    },
+    {
+      "key": "canva-cora",
+      "topic": "Canva yeni yapay zekâ asistanı Cora'yı duyurdu (8 Aralık 2026): tek sohbetten düzenlenebilir sunum, web sitesi, sosyal medya gönderisi, e-posta; ücretsiz planda da kademeli açılıyor",
+      "found": "2026-12-09",
+      "big": true,
+      "sources": [
+        "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+        "https://digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you"
+      ],
+      "note": "10 Aralık planına alındı; 9 Aralık story'sinde kısaca işlendi."
     }
   ],
   "scheduled": [],
@@ -2295,6 +2307,25 @@
       },
       "note": "Son 7 günde yalnızca 1 medya var (2 Aralık sabah Reel'i). 2 Aralık akşam Reel'i seslendirme gelmediği için yayınlanmadı; 3–7 Aralık arasında görev çalışmadı, story ve Reel çıkmadı. Takipçi 9 → 9.",
       "lesson": "Sessiz kısa Reel yine ~110'da kaldı (skip %82, 2,2 sn): seslendirmesiz Reel çıkmaması kuralı doğru. Bugün Reel günü ama seslendirmeli Reel yok; gündemden doğrulanmış ve kitlenin işine dokunan konu (Instagram'ın etiketsiz gerçekçi yapay zekâ görsellerini önerilerden çıkarması, 2 Aralık) bugünün planına alındı."
+    },
+    {
+      "date": "2026-12-09",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 111,
+        "views": 124,
+        "skip_rate": 0.819,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "note": "Son 7 günde (2–9 Aralık) yeni medya yok; son Reel 2 Aralık sabahı. 8 Aralık Reel'i seslendirme gelmediği için çıkmadı. Takipçi 9 → 9.",
+      "lesson": "Hesap bir haftadır sessiz; dağıtım için sıradaki Reel'in seslendirmeli ve sıcak bir konuda çıkması önemli. Canva Cora (8 Aralık) büyük gelişme ölçütüne uyduğu ve kitlenin işine doğrudan dokunduğu için 10 Aralık'a alındı."
     }
   ],
   "planned_reels": [
@@ -2491,6 +2522,23 @@
     },
     {
       "date": "2026-12-10",
+      "slug": "2026-12-10-canva-cora",
+      "style": "3d",
+      "topic_area": "ai",
+      "title": "Canva'nın yeni yapay zekâ asistanı Cora: tek fotoğraftan bütün bir set",
+      "script": "Canva'da her gönderiyi tek tek mi hazırlıyorsun? Canva'nın yeni yapay zekâ asistanı Cora, tek bir ürün fotoğrafından bütün bir set çıkarabiliyor.\n\nEl ilanı, Instagram gönderileri, sunum, web sayfası… Hepsini tek bir sohbetten istiyorsun.\n\nÇıkan tasarımlar düzenlenebilir; yazıyı ve görseli normal editörde değiştirebilirsin.\n\nCora ücretsiz planda da açılıyor, ama herkese aynı anda değil; önümüzdeki haftalarda yayılacak.\n\nİlk denemede şunu yap: Ürün fotoğrafını ekle, kaç gönderi istediğini yaz ve çıkan her tasarımı kendin kontrol et.\n\nKendi gönderilerini Canva'da hazırlayan arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Yapay zekâ görselini etiketsiz paylaşırsan ne olur?",
+      "visual_note": "Seslendirmeli; 3D Kare 0. karede hareketli (9 Aralık story'si oyun değil 3D'ydi, Reel'de 3D yerine gerçekçi arayüz de olabilir: ikisinden biri). 0. kare: tek bir kupa fotoğrafı ekrana düşer, ondan el ilanı, gönderi, sunum ve web sayfası kartları yelpaze gibi açılır. 'Düzenlenebilir' sahnesinde kartın yazısı elle değiştirilir. Kaydedilecek liste: 1) Ürün fotoğrafını ekle 2) Kaç gönderi istediğini yaz 3) Her tasarımı kendin kontrol et. Canva logosu ve gerçek arayüz kopyası yok; genel sohbet kutusu.",
+      "send_test": "Bunu kendi gönderilerini Canva'da hazırlayan arkadaşına gönderir.",
+      "sources": [
+        "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+        "https://digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you"
+      ],
+      "voice_required": true,
+      "note": "9 Aralık: büyük gelişme (Canva, 8 Aralık; ücretsiz ve ücretli planlara kademeli açılıyor). Türkçe desteği ve Türkiye'de açılış tarihi kaynaklarda yazmıyor, metinde iddia edilmedi. Fiyat yazılmadı. Planlanan Reel'ler 2'şer gün kaydı."
+    },
+    {
+      "date": "2026-12-12",
       "slug": "2026-12-08-yapay-zeka-etiketi",
       "style": "ui-telefon",
       "topic_area": "platform",
@@ -2505,10 +2553,10 @@
         "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/"
       ],
       "voice_required": true,
-      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı."
+      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli)."
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2521,7 +2569,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2534,7 +2582,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
@@ -2547,7 +2595,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "slug": "2026-12-03-uc-paket",
       "style": "3d",
       "topic_area": "psikoloji",
@@ -2561,7 +2609,7 @@
       "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı."
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "slug": "2026-12-05-logo-bulanik",
       "style": "3d",
       "topic_area": "tasarim",
