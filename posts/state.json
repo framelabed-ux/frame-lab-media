@@ -1547,7 +1547,8 @@
     "disney-plus-tiktok-uretici-videolari",
     "reel-30-saniye-kesme-kurallari",
     "youtube-recap-2026",
-    "fiyat-sorulunca-ilk-cevap"
+    "fiyat-sorulunca-ilk-cevap",
+    "nano-banana-3"
   ],
   "hot_pending": [
     {
@@ -2536,6 +2537,24 @@
     },
     {
       "date": "2026-12-10",
+      "slug": "2026-12-10-nano-banana-3",
+      "style": "oyun",
+      "topic_area": "ai",
+      "title": "Nano Banana 3: fotoğraftaki tek bir şeyi değiştir, gerisi aynı kalsın",
+      "script": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle bu hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
+      "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: piksel bir ürün fotoğrafı (kupa, yanında küçük etiket yazısı) ekrana düşer, Kare kupaya dokunur, kupa ışıklı bir seçim çerçevesiyle 'katman' gibi öne çıkar; arka plan donuk kalır. Adım 1: renk kodu balonu (#FF2E93) kupaya çarpar, yalnızca kupa boyanır. Adım 2: etiket yazısının üstünde yazı tipi adı belirir, harfler başka yazı tipine geçer. Adım 3: arka plan dama desenine (şeffaflık) döner, kupa tek başına kalır. Kaydedilecek liste: 1) Renk kodu 2) Yazı tipi adı 3) Şeffaf arka plan. Google/Gemini logosu ve gerçek arayüz kopyası yok; muz çizimi yok.",
+      "send_test": "Bunu ürün fotoğraflarını kendi çeken arkadaşına gönderir.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+        "https://webrazzi.com/2026/12/09/googledan-gorselleri-katmanlara-ayirabilen-yeni-gorsel-uretim-modeli-nano-banana-3/",
+        "https://shiftdelete.net/nano-banana-3-tanitildi"
+      ],
+      "voice_required": true,
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu)."
+    },
+    {
+      "date": "2026-12-12",
       "slug": "2026-12-10-canva-cora",
       "style": "3d",
       "topic_area": "ai",
@@ -2552,7 +2571,7 @@
       "note": "9 Aralık: büyük gelişme (Canva, 8 Aralık; ücretsiz ve ücretli planlara kademeli açılıyor). Türkçe desteği ve Türkiye'de açılış tarihi kaynaklarda yazmıyor, metinde iddia edilmedi. Fiyat yazılmadı. Planlanan Reel'ler 2'şer gün kaydı."
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "slug": "2026-12-08-yapay-zeka-etiketi",
       "style": "ui-telefon",
       "topic_area": "platform",
@@ -2570,7 +2589,7 @@
       "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli)."
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2583,7 +2602,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2596,7 +2615,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
@@ -2609,7 +2628,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "slug": "2026-12-03-uc-paket",
       "style": "3d",
       "topic_area": "psikoloji",
@@ -2623,7 +2642,7 @@
       "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı."
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "slug": "2026-12-05-logo-bulanik",
       "style": "3d",
       "topic_area": "tasarim",
