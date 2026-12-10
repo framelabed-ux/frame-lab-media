@@ -1497,6 +1497,19 @@
         "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
       ],
       "media_id": "18123428503956787"
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-story",
+      "file": "posts/2026-12-10-story/story.jpg",
+      "about": "Teklif ipucu: '“Revizyon dâhil” yazma. Sayısını yaz.' Telefonda teklif kapsamı: 'Revizyon dâhil' üstü çizili (pembe), '2 revizyon dâhil' ve 'Ek revizyon: ayrı ücretlendirilir' onaylı (lime). 'Sayı yazmazsan düzeltme istekleri bitmeyebilir. Sınırı baştan belirle.' CTA: 'Sen kaç revizyon veriyorsun? DM'den yaz' (gerçekçi arayüz, koyu, Kare köşede göz kırpıyor)",
+      "layout": "ui-telefon",
+      "style": "ui-telefon",
+      "topic_area": "para",
+      "sources": [
+        "genel tavsiye; rakam ya da iddia yok"
+      ],
+      "media_id": "18447649555181189"
     }
   ],
   "replied_comments": [
@@ -2341,6 +2354,33 @@
       },
       "note": "Son 7 günde (2–9 Aralık) yeni medya yok; son Reel 2 Aralık sabahı. 8 Aralık Reel'i seslendirme gelmediği için çıkmadı. Takipçi 9 → 9.",
       "lesson": "Hesap bir haftadır sessiz; dağıtım için sıradaki Reel'in seslendirmeli ve sıcak bir konuda çıkması önemli. Canva Cora (8 Aralık) büyük gelişme ölçütüne uyduğu ve kitlenin işine doğrudan dokunduğu için 10 Aralık'a alındı."
+    },
+    {
+      "date": "2026-12-10",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 111,
+        "views": 124,
+        "skip_rate": 0.819,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 288,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0
+      },
+      "note": "Son 7 günde (3–10 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş döndü, son Reel'ler 1–10 Aralık aralığından okundu. 1 Aralık akşam Reel'i 112'den 288 erişime çıktı ama skip %84, 2,2 sn. Takipçi 9 → 9.",
+      "lesson": "Hesap 8 gündür Reel'siz. Bugün Reel günü (Nano Banana 3) ama seslendirme ve kuyruk öğesi yok; ses gelmezse Reel çıkmaz."
     }
   ],
   "planned_reels": [
