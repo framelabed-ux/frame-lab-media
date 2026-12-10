@@ -2577,7 +2577,7 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "slug": "2026-12-10-nano-banana-3",
       "style": "oyun",
       "topic_area": "ai",
@@ -2592,10 +2592,10 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir)."
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı."
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "slug": "2026-12-12-youtube-dinamik-kapak",
       "style": "oyun",
       "topic_area": "platform",
@@ -2614,7 +2614,7 @@
       "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi."
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "slug": "2026-12-10-canva-cora",
       "style": "3d",
       "topic_area": "ai",
@@ -2631,7 +2631,7 @@
       "note": "9 Aralık: büyük gelişme (Canva, 8 Aralık; ücretsiz ve ücretli planlara kademeli açılıyor). Türkçe desteği ve Türkiye'de açılış tarihi kaynaklarda yazmıyor, metinde iddia edilmedi. Fiyat yazılmadı. Planlanan Reel'ler 2'şer gün kaydı. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-12 → 2026-12-14."
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "slug": "2026-12-08-yapay-zeka-etiketi",
       "style": "ui-telefon",
       "topic_area": "platform",
@@ -2649,7 +2649,7 @@
       "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli). | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-14 → 2026-12-16."
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2663,7 +2663,7 @@
       "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-16 → 2026-12-18."
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2677,7 +2677,7 @@
       "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-18 → 2026-12-20."
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
@@ -2691,7 +2691,7 @@
       "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-20 → 2026-12-22."
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "slug": "2026-12-03-uc-paket",
       "style": "3d",
       "topic_area": "psikoloji",
@@ -2705,7 +2705,7 @@
       "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-22 → 2026-12-24."
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "slug": "2026-12-05-logo-bulanik",
       "style": "3d",
       "topic_area": "tasarim",
