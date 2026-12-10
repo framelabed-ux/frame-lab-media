@@ -1561,7 +1561,8 @@
     "reel-30-saniye-kesme-kurallari",
     "youtube-recap-2026",
     "fiyat-sorulunca-ilk-cevap",
-    "nano-banana-3"
+    "nano-banana-3",
+    "youtube-dinamik-kapak"
   ],
   "hot_pending": [
     {
@@ -2581,7 +2582,7 @@
       "style": "oyun",
       "topic_area": "ai",
       "title": "Nano Banana 3: fotoğraftaki tek bir şeyi değiştir, gerisi aynı kalsın",
-      "script": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle bu hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
+      "script": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle bu hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak.",
       "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: piksel bir ürün fotoğrafı (kupa, yanında küçük etiket yazısı) ekrana düşer, Kare kupaya dokunur, kupa ışıklı bir seçim çerçevesiyle 'katman' gibi öne çıkar; arka plan donuk kalır. Adım 1: renk kodu balonu (#FF2E93) kupaya çarpar, yalnızca kupa boyanır. Adım 2: etiket yazısının üstünde yazı tipi adı belirir, harfler başka yazı tipine geçer. Adım 3: arka plan dama desenine (şeffaflık) döner, kupa tek başına kalır. Kaydedilecek liste: 1) Renk kodu 2) Yazı tipi adı 3) Şeffaf arka plan. Google/Gemini logosu ve gerçek arayüz kopyası yok; muz çizimi yok.",
       "send_test": "Bunu ürün fotoğraflarını kendi çeken arkadaşına gönderir.",
       "sources": [
@@ -2591,10 +2592,29 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu)."
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir)."
     },
     {
       "date": "2026-12-12",
+      "slug": "2026-12-12-youtube-dinamik-kapak",
+      "style": "oyun",
+      "topic_area": "platform",
+      "title": "YouTube'da bir videoya üç kapak: dinamik kapaklar",
+      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube bu hafta dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor. Yani tıklamaya değil, izlenme süresine bakıyor.\n\nDenemeden önce üç şey.\nBir: Birbirine benzemeyen iki ya da üç fikir hazırla; aynı fotoğrafın renk farkı yetmez.\nİki: İstersen her kapağa ayrı bir başlık ekle.\nÜç: En az bir hafta açık bırak.\n\nBilgisayarda YouTube Studio'dan, videonun kapak ayarından kuruluyor. Shorts'ta yok.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
+      "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: Kare elinde iki piksel kapak kartıyla (biri yüz + büyük yazı, biri ürün yakın planı) kararsız, kartları sağa sola tartar; üçüncü kart yukarıdan düşer. Sonra üç farklı piksel izleyici figürü sırayla gelir, her birinin önündeki ekranda farklı kapak yanar; altta tıklama sayacı değil, dolan bir 'izlenme süresi' çubuğu. Kaydedilecek liste: 1) Birbirinden farklı 2–3 fikir 2) Her kapağa istersen ayrı başlık 3) En az 1 hafta açık bırak. Küçük not satırı: 'Shorts'ta yok · bilgisayardan kurulur'. YouTube logosu ve gerçek Studio arayüzü kopyası yok; genel oynat üçgeni bile kullanılmaz.",
+      "send_test": "Bunu YouTube kanalı olan arkadaşına gönderir.",
+      "sources": [
+        "https://support.google.com/youtube/answer/18997321",
+        "https://www.androidheadlines.com/2026/12/youtube-dynamic-thumbnails-rollout-creators.html",
+        "https://www.analyticsinsight.net/news/youtube-introduces-dynamic-thumbnails-to-personalize-video-recommendations",
+        "https://techcrunch.com/2026/09/23/youtube-adds-new-creator-tools-like-video-a-b-testing-dynamic-thumbnails-and-live-dubbing/",
+        "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/"
+      ],
+      "voice_required": true,
+      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi."
+    },
+    {
+      "date": "2026-12-14",
       "slug": "2026-12-10-canva-cora",
       "style": "3d",
       "topic_area": "ai",
@@ -2608,10 +2628,10 @@
         "https://digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you"
       ],
       "voice_required": true,
-      "note": "9 Aralık: büyük gelişme (Canva, 8 Aralık; ücretsiz ve ücretli planlara kademeli açılıyor). Türkçe desteği ve Türkiye'de açılış tarihi kaynaklarda yazmıyor, metinde iddia edilmedi. Fiyat yazılmadı. Planlanan Reel'ler 2'şer gün kaydı."
+      "note": "9 Aralık: büyük gelişme (Canva, 8 Aralık; ücretsiz ve ücretli planlara kademeli açılıyor). Türkçe desteği ve Türkiye'de açılış tarihi kaynaklarda yazmıyor, metinde iddia edilmedi. Fiyat yazılmadı. Planlanan Reel'ler 2'şer gün kaydı. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-12 → 2026-12-14."
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "slug": "2026-12-08-yapay-zeka-etiketi",
       "style": "ui-telefon",
       "topic_area": "platform",
@@ -2626,10 +2646,10 @@
         "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/"
       ],
       "voice_required": true,
-      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli)."
+      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli). | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-14 → 2026-12-16."
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "slug": "2026-12-06-marka-ismi-kontrol",
       "style": "oyun",
       "topic_area": "marka",
@@ -2639,10 +2659,11 @@
       "sources": [
         "Doğrulanacak: TÜRKPATENT çevrim içi marka araştırması (turkpatent.gov.tr); üretimden önce açılıp yalnızca doğrulanan ifade kullanılacak, ücret bilgisi yazılmayacak"
       ],
-      "voice_required": true
+      "voice_required": true,
+      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-16 → 2026-12-18."
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "slug": "2026-12-04-sessiz-izleyen",
       "style": "oyun",
       "topic_area": "platform",
@@ -2652,10 +2673,11 @@
       "sources": [
         "genel tavsiye; kendi verimiz (seslendirmeli/sessiz Reel karşılaştırması, 24 Kasım Reel'i)"
       ],
-      "voice_required": true
+      "voice_required": true,
+      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-18 → 2026-12-20."
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "slug": "2026-12-07-kisa-yaz-deme",
       "style": "3d",
       "topic_area": "ai",
@@ -2665,10 +2687,11 @@
       "sources": [
         "genel prompt tavsiyesi; istatistik yok"
       ],
-      "voice_required": true
+      "voice_required": true,
+      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-20 → 2026-12-22."
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "slug": "2026-12-03-uc-paket",
       "style": "3d",
       "topic_area": "psikoloji",
@@ -2679,10 +2702,10 @@
         "Doğrulanacak: orta seçenek / uzlaşma etkisi (Simonson 1989, Journal of Consumer Research) ve Dan Ariely, Predictably Irrational (2008); üretimden önce kaynak açılıp yalnızca doğrulanan ifade kullanılacak, rakam yok"
       ],
       "voice_required": true,
-      "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı."
+      "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-22 → 2026-12-24."
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "slug": "2026-12-05-logo-bulanik",
       "style": "3d",
       "topic_area": "tasarim",
@@ -2693,7 +2716,7 @@
         "genel teknik bilgi (raster/vektör); istatistik yok"
       ],
       "voice_required": true,
-      "note": "8 Aralık: 6 Aralık'ta üretilmedi; 18 Aralık'a alındı. Kapanıştaki 'Sıradaki' konusu plan uzayınca eklenecek."
+      "note": "8 Aralık: 6 Aralık'ta üretilmedi; 18 Aralık'a alındı. Kapanıştaki 'Sıradaki' konusu plan uzayınca eklenecek. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-24 → 2026-12-26."
     }
   ]
 }
