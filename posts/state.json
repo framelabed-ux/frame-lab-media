@@ -1743,6 +1743,16 @@
         "https://hol.org/blog/midjourney-v9",
         "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
       ]
+    },
+    {
+      "key": "claude-duet-genel-kullanim",
+      "topic": "Anthropic, Claude Duet ajanını araştırma önizlemesinden çıkardı ve bekleme listesini kaldırdı (10 Aralık 2026): Claude Opus 5.5 üzerinde ayrı uygulama (iOS, Android, Mac, web), 150'den fazla ülkede Pro/Max/Ultra/Team abonelerine; e-posta, takvim ve sohbetleri izleyip sabah özeti, taslak hazırlama, kendi bulut tarayıcısı, 15.000+ entegrasyon. AB, İngiltere ve İsviçre'de yok.",
+      "found": "2026-12-11",
+      "big": false,
+      "note": "11 Aralık öğle taraması: büyük gelişme sayılmadı. Yeni bir ana model değil, Ekim'de duyurulan ürünün genel kullanıma açılması; ücretli abonelik gerekiyor, Türkiye adıyla doğrulanmadı (yalnızca '150'den fazla ülke'). Planda zaten 2 yapay zekâ Reel'i var (12 ve 16 Aralık). Gerekirse story'de anılabilir.",
+      "sources": [
+        "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+      ]
     }
   ],
   "scheduled": [],
