@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1B1B20;font-family:Inter,sans-serif}
+canvas{position:absolute;left:0;top:0;image-rendering:pixelated}
+.t{position:absolute;left:90px;right:90px;text-align:center;color:#fff}
+.tag{top:220px;font:800 36px Inter;letter-spacing:.06em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:290px;margin:0;text-align:center;font:900 92px/1.0 "Inter Display",Inter;letter-spacing:-4px;color:#fff}
+h1 em{font-style:normal;color:#C6F24E}
+.lab{position:absolute;top:1100px;width:340px;text-align:center;font:800 50px Inter;color:#fff}
+.lab small{display:block;font:600 34px Inter;color:#E9E7E0;margin-top:8px}
+.lab.j{left:150px}.lab.p{left:590px}
+.lab.j span{color:#FF2E93}.lab.p span{color:#C6F24E}
+.sub{top:1310px;font:600 46px/1.32 Inter;color:#E9E7E0}
+.sub b{color:#fff;font-weight:800}
+.cta{position:absolute;left:50%;top:1640px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 42px Inter;padding:26px 46px;border-radius:60px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div class="t tag">BİLİYOR MUYDUN?</div>
+<h1>Arka planı sildin,<br><em>yine beyaz mı çıktı?</em></h1>
+<div class="lab j"><span>✕</span> JPG<small>beyaz zemin</small></div>
+<div class="lab p"><span>✓</span> PNG<small>şeffaf zemin</small></div>
+<div class="t sub">Şeffaf görseli <b>PNG</b> olarak kaydet. JPG şeffaflığı desteklemez; boş alanı düz bir renkle, çoğu zaman beyazla doldurur.</div>
+<div class="cta">Sende de beyaz mı çıktı? DM'den yaz</div>
+<script>
+/* 11 Aralık story (oyun tarzı): aynı kupa iki piksel kartta. Solda JPG (beyaz zemin), sağda PNG (dama deseni = şeffaf).
+   Kare iki kartın üstünde izleyiciye bakıyor, PNG kartını gösteriyor. */
+const C=document.getElementById('c').getContext('2d'); const S=document.createElement('canvas'); S.width=270; S.height=480; const X=S.getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', WHITE='#FFFFFF', G1='#3A3A44', G2='#5A5A66';
+function box(x,y,w,h,f,b=INK,t=2){X.fillStyle=b;X.fillRect(x,y,w,h);X.fillStyle=f;X.fillRect(x+t,y+t,w-2*t,h-2*t);}
+X.fillStyle='#1B1B20';X.fillRect(0,0,270,480);
+function kupa(x,y){ box(x,y,26,30,LIME,INK,2);
+  X.fillStyle=INK;X.fillRect(x+26,y+6,6,2);X.fillRect(x+30,y+6,2,16);X.fillRect(x+26,y+20,6,2);
+  X.fillStyle=PINK;X.fillRect(x+6,y+12,14,3); }
+// sol kart: JPG, düz beyaz zemin
+const L={x:38,y:170,w:84,h:96};
+box(L.x-2,L.y-2,L.w+4,L.h+4,WHITE,INK,2);
+kupa(L.x+26,L.y+32);
+X.fillStyle='rgba(17,17,20,.18)';X.fillRect(L.x+22,L.y+64,40,3);
+// sağ kart: PNG, dama deseni (şeffaflık)
+const R={x:148,y:170,w:84,h:96};
+X.fillStyle=INK;X.fillRect(R.x-2,R.y-2,R.w+4,R.h+4);
+for(let yy=0;yy<R.h;yy+=6)for(let xx=0;xx<R.w;xx+=6){X.fillStyle=((xx+yy)/6)%2?G1:G2;X.fillRect(R.x+xx,R.y+yy,Math.min(6,R.w-xx),Math.min(6,R.h-yy));}
+kupa(R.x+26,R.y+32);
+// sağ kartın lime çerçevesi (doğru seçim)
+X.fillStyle=LIME;X.fillRect(R.x-5,R.y-5,R.w+10,2);X.fillRect(R.x-5,R.y+R.h+3,R.w+10,2);X.fillRect(R.x-5,R.y-5,2,R.h+10);X.fillRect(R.x+R.w+3,R.y-5,2,R.h+10);
+// Kare (17x18 sprite, ölçek 2) kartların arasında, üstte; izleyiciye bakıyor, sağ eliyle PNG kartını gösteriyor
+(function(){X.save();X.translate(118,128);X.scale(2,2);
+  X.fillStyle=PINK;X.fillRect(7,-4,3,3);X.fillStyle=WHITE;X.fillRect(8,-1,1,2);
+  box(0,1,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,3,13,9);
+  X.fillStyle=WHITE;X.fillRect(4,5,2,3);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);
+  X.fillRect(4,14,2,3);X.fillRect(11,14,2,3);X.fillRect(3,17,4,1);X.fillRect(10,17,4,1);X.fillRect(-2,7,2,1);
+  X.fillRect(17,7,4,1);X.fillRect(21,8,1,1);X.fillRect(22,9,1,1);
+  X.restore();})();
+C.imageSmoothingEnabled=false;C.drawImage(S,0,0,270,480,0,0,1080,1920);
+</script></body></html>
