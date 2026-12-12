@@ -1523,6 +1523,19 @@
         "genel teknik bilgi: JPEG alfa kanalı (şeffaflık) taşımaz, PNG taşır"
       ],
       "media_id": "18103318757655275"
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "2026-12-12-story",
+      "file": "posts/2026-12-12-story/story.jpg",
+      "about": "Marka ipucu: 'Rengini gözle değil, koduyla seç.' Kartta 'Gözle seçince' üç farklı pembe (#FF2E93, #E8559F, #FF7AB6, pembe ✕) ve 'Kodla seçince' üç aynı #FF2E93 (lime ✓). 'Renk kodunu bir yere not et. Canva'da, sitende ve yapay zekâ araçlarında hep aynı kodu kullan.' CTA: 'Renk kodunu biliyor musun? DM'den yaz' (3D Kare, koyu, mutlu yüz). Nano Banana 3 Reel'inin 'renk kodu' adımına bağlanıyor, Reel'i vaat etmiyor.",
+      "layout": "3d",
+      "style": "3d",
+      "topic_area": "marka",
+      "sources": [
+        "genel tavsiye; rakam ya da iddia yok"
+      ],
+      "media_id": "18509934094102415"
     }
   ],
   "replied_comments": [
@@ -1752,6 +1765,27 @@
       "note": "11 Aralık öğle taraması: büyük gelişme sayılmadı. Yeni bir ana model değil, Ekim'de duyurulan ürünün genel kullanıma açılması; ücretli abonelik gerekiyor, Türkiye adıyla doğrulanmadı (yalnızca '150'den fazla ülke'). Planda zaten 2 yapay zekâ Reel'i var (12 ve 16 Aralık). Gerekirse story'de anılabilir.",
       "sources": [
         "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+      ]
+    },
+    {
+      "key": "gpt-6-3-astra",
+      "topic": "OpenAI GPT-6.3 Astra (11 Aralık 2026): uzun süreli 'persistent mode', ses ve videoyu doğrudan işleme; ChatGPT Plus/Pro/Business'ta kullanım sınırı üç katı; API fiyatı değişmedi",
+      "found": "2026-12-12",
+      "big": false,
+      "note": "12 Aralık sabah taraması: büyük gelişme sayılmadı. Ara sürüm (GPT-6.2 Astra'nın devamı, GPT-6.2 18 Kasım'da işlendi); öne çıkan özellik geliştirici/ajan odaklı, kitlenin gündelik işine doğrudan dokunmuyor; planda zaten 2 yapay zekâ Reel'i var (12 ve 16 Aralık). Ücretsiz kullanıcı erişimi kaynakta yazmıyor.",
+      "sources": [
+        "https://www.globalbankingandfinance.com/openai-unveils-gpt-6-3-astra-seeks-keep-pace-anthropic/"
+      ]
+    },
+    {
+      "key": "edits-cloud-edits-plus",
+      "topic": "Meta, Edits uygulamasına Edits Cloud (10 GB ücretsiz proje depolama, iOS ve Android) ve ücretli Edits Plus'ı (ayda 4,99 dolar, 200 GB, yapay zekâ özelliklerinde daha yüksek kullanım sınırı) ekledi (10 Aralık 2026)",
+      "found": "2026-12-12",
+      "big": false,
+      "note": "12 Aralık sabah taraması: büyük gelişme sayılmadı. Ücretsiz kısmı yalnızca depolama; daha yüksek yapay zekâ sınırları Tech Times'a göre şimdilik yalnızca ABD'de. Cihazlar arası senkron konusunda kaynaklar çelişiyor (Tech Times: aynı işletim sistemindeki telefonlar arasında; TechCrunch: cihazlar arası erişim henüz yok). Türkiye'de durumu yazmıyor. İşlenecekse resmî Instagram blog yazısı açılıp doğrulanmalı.",
+      "sources": [
+        "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+        "https://www.techtimes.com/articles/332476/20261211/instagram-edits-adds-free-cloud-storage-paid-plus-plan-more-ai-features.htm"
       ]
     }
   ],
@@ -2446,6 +2480,36 @@
       },
       "note": "Son 7 günde (4–11 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–11 Aralık aralığından okundu, rakamlar dünküyle aynı. Takipçi 9 → 9.",
       "lesson": "Hesap 9 gündür Reel'siz. Yarın (12 Aralık) Reel günü: Nano Banana 3; ses gelmezse yine çıkmaz."
+    },
+    {
+      "date": "2026-12-12",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 111,
+        "views": 124,
+        "skip_rate": 0.819,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 288,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (5–12 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–12 Aralık aralığından okundu, rakamlar dünküyle aynı. Takipçi 9 → 9.",
+      "lesson": "Hesap 10 gündür Reel'siz. Bugün Reel günü (Nano Banana 3) ama seslendirme ve kuyruk öğesi yok; ses gelmezse bu akşam da Reel çıkmaz."
     }
   ],
   "planned_reels": [
