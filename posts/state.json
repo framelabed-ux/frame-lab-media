@@ -1787,6 +1787,27 @@
         "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
         "https://www.techtimes.com/articles/332476/20261211/instagram-edits-adds-free-cloud-storage-paid-plus-plan-more-ai-features.htm"
       ]
+    },
+    {
+      "key": "adobe-muse-copilot-claude",
+      "topic": "Adobe araçları Meta Muse (Photoshop, Lightroom, Express, Acrobat; yalnızca ABD), Microsoft Copilot Cowork (dokuz uygulama, kurumsal, yönetici açar) ve Claude'a (görsel düzenleyici: doygunluk, kontrast, ışık, Pixelate/Halftone efektleri; ücretsiz ve ücretli planda) geldi (10 Aralık 2026)",
+      "found": "2026-12-12",
+      "big": false,
+      "note": "12 Aralık öğle taraması: büyük gelişme sayılmadı. Yeni bir Adobe yapay zekâ özelliği değil, mevcut araçların sohbet asistanlarına bağlanması; Muse kısmı yalnızca ABD, Copilot kısmı kurumsal. Planda zaten 2 yapay zekâ Reel'i var (12 ve 16 Aralık). Küçük işletme açısı (ürün fotoğraflarını toplu düzeltme) story için uygun olabilir.",
+      "sources": [
+        "https://thenextweb.com/news/adobe-for-muse-copilot-claude-connectors",
+        "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"
+      ]
+    },
+    {
+      "key": "threads-friends",
+      "topic": "Threads, Instagram'daki Yakın Arkadaşlar benzeri 'Threads Friends'i getirdi: en fazla 50 kişilik listeye özel gönderi, yeşil yıldız etiketi (11 Aralık 2026)",
+      "found": "2026-12-12",
+      "big": false,
+      "note": "12 Aralık öğle taraması: büyük gelişme sayılmadı. İçerik üreticisinin işine doğrudan dokunmuyor; bölge bilgisi kaynakta yok (Social Media Today: ABD'ye genişledi).",
+      "sources": [
+        "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+      ]
     }
   ],
   "scheduled": [],
