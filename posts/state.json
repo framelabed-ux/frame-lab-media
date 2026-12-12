@@ -1879,6 +1879,21 @@
       "best": "17908664565600608 (YouTube TV izlenme: erişim 1203, skip %40,7, 15,4 sn, 2 paylaşım); en çok kaydetme 18127368056476510 (İlk freelance müşteri: 1171 erişim, 13 kaydetme = %1,1)",
       "worst": "18289045885289290 (Saatlik mi proje mi: erişim 125, skip %90,6, 1,6 sn, sessiz arayüz açılışı)",
       "shares_per_reach_max": "%0,39 (Sesli mi sessiz mi); ≥ %1 hedefi tutmadı"
+    },
+    {
+      "week_end": "2026-12-12",
+      "range": "2026-12-05..2026-12-12",
+      "followers": 9,
+      "followers_prev": 9,
+      "followers_change": 0,
+      "note": "Windsor 7 gün (force_refresh yok): yeni feed medyası yok; son Reel 2 Aralık sabahı. 3–7 Aralık görev kaydı yok; 8/10/12 Aralık Reel günleri seslendirme gelmediği için boş. 5 Aralık haftalık kaydı yazılmamıştı; aşağıdaki diagnostik 29 Kasım–2 Aralık Reel'lerini kapsar. 12 Aralık story: 2 görüntüleme.",
+      "posts": 0,
+      "views": 0,
+      "reach": 0,
+      "diagnostic_last_reels": "29 Kasım–2 Aralık, 7 sessiz Reel: toplam 1.313 izlenme, erişim 100–288, skip %64–84, izlenme 2,2–4,9 sn, 0 paylaşım, 0 kaydetme",
+      "best": "18140117581570500 (Otuz saniye kurgu: erişim 288, ama skip %84, 2,2 sn); en iyi tutma 17876575353640492 (Logo küçük test: 4,9 sn, skip %70, erişim 109); en düşük skip 18116334592872680 (Disney-TikTok %64, erişim 105)",
+      "worst": "18147391360610954 (Sunum ucuz görünüyor: erişim 100, skip %82, 2,6 sn, 0 beğeni)",
+      "shares_per_reach_max": "%0 (7/7 Reel 0 paylaşım)"
     }
   ],
   "daily_metrics": [
