@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#1B1B20;font-family:Inter,sans-serif}
+canvas{position:absolute;left:0;top:0;image-rendering:pixelated}
+.t{position:absolute;left:90px;right:90px;text-align:center;color:#fff}
+.tag{top:220px;font:800 36px Inter;letter-spacing:.06em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:285px;margin:0;text-align:center;font:900 88px/1.0 "Inter Display",Inter;letter-spacing:-4px;color:#fff}
+h1 em{font-style:normal;color:#C6F24E}
+.q{top:1100px;font:800 52px Inter;color:#fff}
+.chips{position:absolute;left:0;right:0;top:1190px;display:flex;justify-content:center;gap:22px}
+.chip{font:700 38px Inter;color:#fff;border:3px solid #E9E7E0;border-radius:50px;padding:16px 30px;display:flex;align-items:center;gap:14px}
+.chip i{display:inline-block;width:26px;height:26px}
+.chip.a i{background:#FF2E93}
+.chip.b i{background:none;border:0;width:auto;height:auto;font:900 34px "Inter Display",Inter;font-style:normal;color:#C6F24E}
+.chip.c i{background:conic-gradient(#5A5A66 25%,#3A3A44 0 50%,#5A5A66 0 75%,#3A3A44 0);background-size:13px 13px}
+.tip{top:1330px;font:600 42px/1.34 Inter;color:#E9E7E0}
+.tip b{color:#C6F24E;font-weight:800}
+.cta{position:absolute;left:50%;top:1610px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 44px Inter;padding:26px 50px;border-radius:60px}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div class="t tag">ÜRÜN FOTOĞRAFI</div>
+<h1>Tek bir şeyi<br>değiştirmek için<br><em>baştan mı<br>çekiyorsun?</em></h1>
+<div class="t q">Sen olsan ilk neyi değiştirirdin?</div>
+<div class="chips">
+  <div class="chip a"><i></i>Ürünün rengi</div>
+  <div class="chip b"><i>Aa</i>Yazı tipi</div>
+  <div class="chip c"><i></i>Arka plan</div>
+</div>
+<div class="t tip"><b>İpucu:</b> Ürünü sade bir zeminde çek. Sonradan rengini ya da arka planını değiştirmek kolaylaşır.</div>
+<div class="cta">Cevabını DM'den yaz</div>
+<script>
+/* 13 Aralık story (oyun tarzı): piksel bir ürün fotoğrafı; yalnızca kupa lime seçim çerçevesinde, geri kalan karartılmış.
+   Kare sağda, izleyiciye bakıyor, kupayı gösteriyor. */
+const C=document.getElementById('c').getContext('2d'); const S=document.createElement('canvas'); S.width=270; S.height=480; const X=S.getContext('2d');
+const INK='#111114', LIME='#C6F24E', PINK='#FF2E93', WHITE='#FFFFFF', CREAM='#E9E7E0';
+function box(x,y,w,h,f,b=INK,t=2){X.fillStyle=b;X.fillRect(x,y,w,h);X.fillStyle=f;X.fillRect(x+t,y+t,w-2*t,h-2*t);}
+X.fillStyle='#1B1B20';X.fillRect(0,0,270,480);
+// fotoğraf kartı
+const P={x:30,y:170,w:170,h:96};
+box(P.x-2,P.y-2,P.w+4,P.h+4,'#CFC8BA',INK,2);
+X.fillStyle='#B9B09F';X.fillRect(P.x,P.y+66,P.w,30); // masa
+// saksı + bitki (solda)
+box(P.x+18,P.y+46,20,22,'#8A6A52',INK,2);
+X.fillStyle='#4E7A3A';X.fillRect(P.x+20,P.y+28,4,18);X.fillRect(P.x+30,P.y+24,4,22);X.fillRect(P.x+14,P.y+32,8,4);X.fillRect(P.x+32,P.y+30,10,4);
+// küçük kitap yığını (sağda)
+box(P.x+122,P.y+56,34,8,'#7D8CA3',INK,2);box(P.x+126,P.y+48,28,8,'#A58F7A',INK,2);
+// kupa (ortada)
+function kupa(x,y){ box(x,y,30,34,LIME,INK,2);
+  X.fillStyle=INK;X.fillRect(x+30,y+7,7,2);X.fillRect(x+35,y+7,2,18);X.fillRect(x+30,y+23,7,2);
+  X.fillStyle=PINK;X.fillRect(x+6,y+13,18,4); }
+const K={x:P.x+68,y:P.y+34};
+// geri kalanı karart
+X.fillStyle='rgba(17,17,20,.55)';X.fillRect(P.x,P.y,P.w,P.h);
+kupa(K.x,K.y);
+// seçim çerçevesi (kesik lime)
+const F={x:K.x-6,y:K.y-6,w:50,h:46};
+X.fillStyle=LIME;
+for(let i=0;i<F.w;i+=6){X.fillRect(F.x+i,F.y,4,2);X.fillRect(F.x+i,F.y+F.h,4,2);}
+for(let i=0;i<F.h;i+=6){X.fillRect(F.x,F.y+i,2,4);X.fillRect(F.x+F.w,F.y+i,2,4);}
+// köşe tutamaçları
+[[F.x-1,F.y-1],[F.x+F.w-1,F.y-1],[F.x-1,F.y+F.h-1],[F.x+F.w-1,F.y+F.h-1]].forEach(([a,b])=>{X.fillStyle=WHITE;X.fillRect(a,b,4,4);});
+// Kare (17x18 sprite, ölçek 2) sağda, izleyiciye bakıyor, sol eliyle kupayı gösteriyor
+(function(){X.save();X.translate(212,196);X.scale(2,2);
+  X.fillStyle=PINK;X.fillRect(7,-4,3,3);X.fillStyle=WHITE;X.fillRect(8,-1,1,2);
+  box(0,1,17,13,LIME,INK,1);X.fillStyle=INK;X.fillRect(2,3,13,9);
+  X.fillStyle=WHITE;X.fillRect(4,5,2,3);X.fillRect(11,5,2,3);X.fillRect(6,10,5,1);X.fillRect(5,9,1,1);X.fillRect(11,9,1,1);
+  X.fillRect(4,14,2,3);X.fillRect(11,14,2,3);X.fillRect(3,17,4,1);X.fillRect(10,17,4,1);
+  X.fillRect(-4,7,4,1);X.fillRect(-5,6,1,1);X.fillRect(-6,5,1,1);
+  X.fillRect(17,7,2,1);
+  X.restore();})();
+C.imageSmoothingEnabled=false;C.drawImage(S,0,0,270,480,0,0,1080,1920);
+</script></body></html>

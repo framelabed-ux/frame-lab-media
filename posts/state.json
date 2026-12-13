@@ -1536,6 +1536,18 @@
         "genel tavsiye; rakam ya da iddia yok"
       ],
       "media_id": "18509934094102415"
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "2026-12-13-story",
+      "file": "posts/2026-12-13-story/story.jpg",
+      "about": "Soru + ipucu: 'ÜRÜN FOTOĞRAFI / Tek bir şeyi değiştirmek için baştan mı çekiyorsun?' Piksel ürün fotoğrafında yalnızca kupa lime seçim çerçevesinde, geri kalanı karartılmış; Kare sağda kupayı gösteriyor. 'Sen olsan ilk neyi değiştirirdin?' seçenekler: Ürünün rengi / Yazı tipi / Arka plan. 'İpucu: Ürünü sade bir zeminde çek. Sonradan rengini ya da arka planını değiştirmek kolaylaşır.' CTA: 'Cevabını DM'den yaz' (oyun, koyu). Ertesi günkü Nano Banana 3 Reel'inin konusunu soru olarak açıyor, Reel'i vaat etmiyor.",
+      "layout": "oyun",
+      "style": "oyun",
+      "topic_area": "tasarim",
+      "sources": [
+        "genel tavsiye; rakam ya da iddia yok"
+      ]
     }
   ],
   "replied_comments": [
@@ -2546,6 +2558,36 @@
       },
       "note": "Son 7 günde (5–12 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–12 Aralık aralığından okundu, rakamlar dünküyle aynı. Takipçi 9 → 9.",
       "lesson": "Hesap 10 gündür Reel'siz. Bugün Reel günü (Nano Banana 3) ama seslendirme ve kuyruk öğesi yok; ses gelmezse bu akşam da Reel çıkmaz."
+    },
+    {
+      "date": "2026-12-13",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 111,
+        "views": 124,
+        "skip_rate": 0.819,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 288,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (6–13 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–13 Aralık aralığından okundu, rakamlar dünküyle aynı. Takipçi 9 → 9.",
+      "lesson": "Hesap 11 gündür Reel'siz. Yarın (14 Aralık) Reel günü: Nano Banana 3; metin 50–65 kelime kuralına göre kısaltılıp Ece'ye gönderildi."
     }
   ],
   "planned_reels": [
@@ -2746,7 +2788,7 @@
       "style": "oyun",
       "topic_area": "ai",
       "title": "Nano Banana 3: fotoğraftaki tek bir şeyi değiştir, gerisi aynı kalsın",
-      "script": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle geçen hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak.",
+      "script": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle'ın yeni modeli Nano Banana üç, Gemini'de fotoğraftaki tek bir nesneyi değiştiriyor; gerisi olduğu gibi kalıyor.\n\nÜç şey dene.\nBir: Ürünü markanın renk koduyla boya.\nİki: Yazı tipini adıyla değiştir.\nÜç: Arka planı şeffaf yap.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak.",
       "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: piksel bir ürün fotoğrafı (kupa, yanında küçük etiket yazısı) ekrana düşer, Kare kupaya dokunur, kupa ışıklı bir seçim çerçevesiyle 'katman' gibi öne çıkar; arka plan donuk kalır. Adım 1: renk kodu balonu (#FF2E93) kupaya çarpar, yalnızca kupa boyanır. Adım 2: etiket yazısının üstünde yazı tipi adı belirir, harfler başka yazı tipine geçer. Adım 3: arka plan dama desenine (şeffaflık) döner, kupa tek başına kalır. Kaydedilecek liste: 1) Renk kodu 2) Yazı tipi adı 3) Şeffaf arka plan. Google/Gemini logosu ve gerçek arayüz kopyası yok; muz çizimi yok.",
       "send_test": "Bunu ürün fotoğraflarını kendi çeken arkadaşına gönderir.",
       "sources": [
@@ -2756,7 +2798,8 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'."
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli.",
+      "script_previous": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle geçen hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak."
     },
     {
       "date": "2026-12-16",
