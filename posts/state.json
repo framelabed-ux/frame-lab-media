@@ -1560,7 +1560,9 @@
       "topic_area": "platform",
       "sources": [
         "https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/"
-      ]
+      ],
+      "published": false,
+      "note": "14 Aralık 05:45 ve 05:46 UTC: create_story iki kez hata verdi ('An unknown error has occurred… did not create the media' ve 'Unexpected response from the Instagram API'); raw adres 200 dönüyordu. Aynı sabah medya içgörüleri de 0 döndü, Instagram API tarafında sorun olabilir. Yayınlanmadı; görsel depoda hazır."
     }
   ],
   "replied_comments": [
