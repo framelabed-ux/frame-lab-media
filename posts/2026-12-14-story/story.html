@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0D;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 50%,#1b2410 0%,#0B0B0D 70%)}
+.tag{position:absolute;top:250px;left:0;right:0;text-align:center;font:800 34px Inter;letter-spacing:.08em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:310px;text-align:center;font:800 86px/1.03 "Inter Display",Inter;letter-spacing:-3px}
+h1 em{font-style:normal;color:#FF2E93}
+.lbl{position:absolute;font:700 30px Inter;color:#BDBAB2;text-align:center;width:340px}
+.card{position:absolute;width:340px;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 2px #2a2a30}
+#full{left:120px;top:690px;height:604px}
+#crop{left:620px;top:766px;height:453px}
+.cvin{position:absolute;left:0;top:0;width:340px;height:604px;background:linear-gradient(180deg,#26262c,#141417)}
+#crop .cvin{top:-75px}
+.cvglow{position:absolute;left:20px;top:170px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(198,242,78,.28),rgba(198,242,78,0) 65%)}
+.cvt{position:absolute;left:0;right:0;top:16px;text-align:center;font:800 42px/1.0 "Inter Display",Inter;letter-spacing:-1px;color:#fff}
+.cvk{position:absolute;left:70px;top:200px}
+.cvb{position:absolute;left:0;right:0;top:440px;text-align:center;font:700 30px Inter;color:#C6F24E}
+.band{position:absolute;left:0;right:0;height:75px;background:repeating-linear-gradient(45deg,rgba(255,46,147,.55) 0 10px,rgba(255,46,147,.18) 10px 22px)}
+.zone{position:absolute;left:0;right:0;top:75px;height:454px;border:5px dashed #C6F24E;border-radius:6px}
+.cut{position:absolute;left:0;right:0;font:800 22px Inter;letter-spacing:.06em;text-align:center;color:#fff;text-shadow:0 2px 6px #000}
+#arrow{position:absolute;left:478px;top:960px}
+.badge{position:absolute;left:908px;top:736px;width:72px;height:72px;border-radius:50%;background:#FF2E93;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.sub{position:absolute;left:90px;right:90px;top:1390px;text-align:center;font:600 46px/1.32 Inter;color:#E9E7E0}
+.sub b{color:#fff;font-weight:800} .sub em{font-style:normal;color:#C6F24E;font-weight:800}
+.cta{position:absolute;left:50%;top:1620px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 42px Inter;padding:26px 46px;border-radius:60px}
+</style></head><body>
+<div id="bg"></div>
+<div class="tag">KAPAK İPUCU</div>
+<h1>Reel kapağın profilde<br><em>kesik mi</em> görünüyor?</h1>
+<div class="lbl" style="left:120px;top:640px">Kapak (9:16)</div>
+<div class="lbl" style="left:620px;top:716px">Profilde (3:4)</div>
+<div class="card" id="full"><div class="cvin"><div class="cvglow"></div><div class="cvt">FİYAT İPUCU</div><div class="cvk"><svg width="200" height="200" viewBox="0 0 200 200" aria-hidden="true">
+<circle cx="100" cy="100" r="100" fill="none"></circle>
+<line x1="100" y1="58" x2="100" y2="40" stroke="#B8F24A" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="100" cy="35" r="8" fill="#7B61FF"></circle>
+<rect x="48" y="56" width="104" height="88" rx="24" fill="#B8F24A"></rect>
+<rect x="60" y="68" width="80" height="56" rx="13" fill="#111114"></rect>
+<path d="M68 82 V76 H74 M126 76 H132 V82 M132 110 V116 H126 M74 116 H68 V110" fill="none" stroke="#B8F24A" stroke-width="3" stroke-linecap="round"></path>
+<rect x="83" y="84" width="9" height="16" rx="4.5" fill="#FFFFFF"></rect><path d="M106 93 Q112.5 87 119 93" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"></path><path d="M90 106 Q100 115 110 106" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"></path>
+<rect x="84" y="144" width="32" height="10" rx="5" fill="#B8F24A"></rect>
+<rect x="68" y="154" width="64" height="8" rx="4" fill="#F5F4F0"></rect>
+</svg></div><div class="cvb">2 soru sor</div></div><div class="band" style="top:0"></div><div class="band" style="bottom:0"></div><div class="zone"></div>
+<div class="cut" style="bottom:24px">KIRPILIR</div></div>
+<svg id="arrow" width="124" height="60" viewBox="0 0 124 60"><path d="M6 30H104M84 10l22 20-22 20" stroke="#C6F24E" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="card" id="crop"><div class="cvin"><div class="cvglow"></div><div class="cvt">FİYAT İPUCU</div><div class="cvk"><svg width="200" height="200" viewBox="0 0 200 200" aria-hidden="true">
+<circle cx="100" cy="100" r="100" fill="none"></circle>
+<line x1="100" y1="58" x2="100" y2="40" stroke="#B8F24A" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="100" cy="35" r="8" fill="#7B61FF"></circle>
+<rect x="48" y="56" width="104" height="88" rx="24" fill="#B8F24A"></rect>
+<rect x="60" y="68" width="80" height="56" rx="13" fill="#111114"></rect>
+<path d="M68 82 V76 H74 M126 76 H132 V82 M132 110 V116 H126 M74 116 H68 V110" fill="none" stroke="#B8F24A" stroke-width="3" stroke-linecap="round"></path>
+<rect x="83" y="84" width="9" height="16" rx="4.5" fill="#FFFFFF"></rect><path d="M106 93 Q112.5 87 119 93" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"></path><path d="M90 106 Q100 115 110 106" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"></path>
+<rect x="84" y="144" width="32" height="10" rx="5" fill="#B8F24A"></rect>
+<rect x="68" y="154" width="64" height="8" rx="4" fill="#F5F4F0"></rect>
+</svg></div><div class="cvb">2 soru sor</div></div></div>
+<div class="badge"><svg width="34" height="34" viewBox="0 0 10 10"><path d="M2 2L8 8M8 2L2 8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+<div class="sub">Profil ızgarası kapağın yalnızca ortasını gösterir. <b>Başlığı ve yüzü <em>ortada</em> tut.</b></div>
+<div class="cta">Kapağın sığıyor mu? DM'den yaz</div>
+</body></html>
