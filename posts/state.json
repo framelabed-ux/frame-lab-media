@@ -1562,7 +1562,7 @@
         "https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/"
       ],
       "published": false,
-      "note": "14 Aralık 05:45 ve 05:46 UTC: create_story iki kez hata verdi ('An unknown error has occurred… did not create the media' ve 'Unexpected response from the Instagram API'); raw adres 200 dönüyordu. Aynı sabah medya içgörüleri de 0 döndü, Instagram API tarafında sorun olabilir. Yayınlanmadı; görsel depoda hazır."
+      "note": "14 Aralık 05:45 ve 05:46 UTC: create_story iki kez hata verdi ('An unknown error has occurred… did not create the media' ve 'Unexpected response from the Instagram API'); raw adres 200 dönüyordu. Aynı sabah medya içgörüleri de 0 döndü, Instagram API tarafında sorun olabilir. Yayınlanmadı; görsel depoda hazır. | Öğle taraması: Aynı sabah Meta'da Instagram, Facebook, WhatsApp, Threads ve Messenger'ı etkileyen genel bir kesinti vardı (04:22 UTC civarı başladı; Reuters haberi, Meta 'rutin bakım işlemi' dedi). Hata büyük olasılıkla bundan; kesinti geçtiyse story yeniden denenebilir."
     }
   ],
   "replied_comments": [
@@ -1845,6 +1845,17 @@
       "sources": [
         "https://aicoder.com/news/news-20261210-midjourney-v9-image-models-live-previews-4k-upscaler-edit-model-thinking-mode"
       ]
+    },
+    {
+      "key": "ai-viking-slop",
+      "topic": "Yapay zekâyla üretilmiş 'Viking' videoları ('One Day Little Viking' vb.) viral oldu; tarihçiler aşırı sağ sembollerinin bu videolarla yayıldığı uyarısında bulundu (TechCrunch, 13 Aralık)",
+      "found": "2026-12-14",
+      "big": false,
+      "sources": [
+        "https://techcrunch.com/2026/12/",
+        "https://knowyourmeme.com/memes/one-day-little-viking"
+      ],
+      "note": "Siyasi boyutu var ve 'yarın kendi işinde kullanır mı?' testinden geçmiyor; feed için uygun değil."
     }
   ],
   "scheduled": [],
