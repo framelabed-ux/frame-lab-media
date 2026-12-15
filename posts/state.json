@@ -1881,6 +1881,28 @@
         "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
         "https://skills-hub.ai/blog/google-gemini-agent-free-proactive-assistant-2026"
       ]
+    },
+    {
+      "key": "openai-skydive",
+      "topic": "OpenAI Skydive: ChatGPT Mac uygulamasında sesle ya da yazıyla bilgisayarı kullanan ajan (ekranı canlı izliyor; 14–15 Aralık 2026)",
+      "found": "2026-12-15",
+      "big": false,
+      "note": "15 Aralık öğle taraması: yalnızca ChatGPT Pro (AB/BK/İsviçre hariç) ve Business Premium, yalnızca macOS; Windows 'yakında'. Ana model sürümü değil, kitlemizin çoğunun erişimi yok. Genişlerse yeniden bakılır.",
+      "sources": [
+        "https://www.deccanherald.com/technology/artificial-intelligence/openai-launches-agentic-ai-skydive-for-mac-computers-4254896",
+        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+      ]
+    },
+    {
+      "key": "kling-4-5-preview",
+      "topic": "Kling 4.5 Preview (14–15 Aralık 2026): tek seferde 3–45 saniyelik video, dudak senkronu, sahneye uygun müzik ve ses; ucuz 480p Taslak modu, seçilen çekim 1080p",
+      "found": "2026-12-15",
+      "big": false,
+      "note": "15 Aralık öğle taraması: abonelere erken erişim; ana model ölçütüne girmiyor (Midjourney V9 gibi). Reel'ler için 'taslağı ucuz dene, beğendiğini yüksek kalitede üret' açısı ileride kullanılabilir; fiyat doğrulanmadı.",
+      "sources": [
+        "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+        "https://www.zawya.com/en/press-release/asia-press-releases/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators-2942062"
+      ]
     }
   ],
   "scheduled": [],
