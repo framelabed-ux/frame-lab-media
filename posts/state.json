@@ -1577,6 +1577,20 @@
       ],
       "media_id": "18120381254025546",
       "published": true
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "2026-12-16-story",
+      "file": "posts/2026-12-16-story/story.jpg",
+      "about": "Para ipucu: 'Müşteri “tamam” dedi. Hemen başlama.' Sohbet kartı: müşteri 'Teklif uygun, anlaştık! Ne zaman başlıyoruz?'; üstü çizili pembe ✕ 'Hemen başlıyorum!'; lime ✓ 'Ön ödeme gelince başlıyorum: yarısı şimdi, yarısı teslimde.' Alt satır: 'Önce ön ödemeyi al. İş yarıda kalırsa emeğin boşa gitmez.' CTA: 'Sen ön ödeme alıyor musun? DM'den yaz' (3D Kare sol altta, koyu).",
+      "layout": "chat",
+      "style": "3d",
+      "topic_area": "para",
+      "sources": [
+        "genel freelance tavsiyesi; rakam ya da iddia yok"
+      ],
+      "media_id": "18113526961924504",
+      "published": true
     }
   ],
   "replied_comments": [
@@ -2730,6 +2744,36 @@
       },
       "note": "Son 7 günde (8–15 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş. 1–15 Aralık sorgusunda değerler yeniden geldi ve 13 Aralık'takiyle aynı (14 Aralık'taki 0'lar geçiciydi). Takipçi 9 → 9.",
       "lesson": "Hesap 13 gündür Reel'siz. Yarın (16 Aralık) Reel günü: Nano Banana 3; seslendirme metni Ece'ye yeniden gönderildi."
+    },
+    {
+      "date": "2026-12-16",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 112,
+        "views": 125,
+        "skip_rate": 0.821,
+        "avg_watch_s": 2.15,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 289,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.2,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (9–16 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–16 Aralık sorgusundan okundu (erişim 111→112 ve 288→289). Takipçi 9 → 9.",
+      "lesson": "Hesap 14 gündür Reel'siz. Bugün Reel günü (Nano Banana 3) ama seslendirme ve kuyruk öğesi yok; metin Ece'ye yeniden gönderildi."
     }
   ],
   "planned_reels": [
@@ -2940,7 +2984,7 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi.",
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi. | 16 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (14–16 Aralık) büyük gelişme yok.",
       "script_previous": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle geçen hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak."
     },
     {
