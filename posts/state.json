@@ -1917,6 +1917,27 @@
         "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
         "https://www.zawya.com/en/press-release/asia-press-releases/kling-ai-launches-kling-4.5-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators-2942062"
       ]
+    },
+    {
+      "key": "google-lyria-4",
+      "topic": "Google Lyria 4 (15 Aralık 2026): beş dakikaya kadar şarkı üreten ve uzatan müzik modeli; şarkıyı başka türe çevirme, sözleri melodiyi koruyarak başka dile çevirme, bölüm bölüm düzenleme; Gemini API, AI Studio ve Flow Music'te",
+      "found": "2026-12-16",
+      "big": false,
+      "note": "16 Aralık öğle taraması: müzik modeli, ana model ölçütüne girmiyor; yapay zekâ kotası dolu (sıradaki Reel Nano Banana 3). Reel müziği açısından ileride kullanılabilir; fiyat ve eğitim verisi lisansı doğrulanmadı.",
+      "sources": [
+        "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+        "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+      ]
+    },
+    {
+      "key": "youtube-video-kanal-banneri",
+      "topic": "YouTube kanal sayfasında videolu banner (15 Aralık 2026, Neal Mohan): en az 6 saniyelik yatay videodan sessiz döngü; başlangıç ve bitiş seçilebiliyor, masaüstünde Ask Studio klip öneriyor; mobil ve masaüstünde, TV'de eski banner",
+      "found": "2026-12-16",
+      "big": false,
+      "note": "16 Aralık öğle taraması: küçük profil özelliği, büyük gelişme değil; planned_reels'teki 'YouTube dinamik kapak' Reel'ine (18 Aralık) ek bilgi olarak ya da story'de kullanılabilir.",
+      "sources": [
+        "https://www.buzzincontent.com/news/youtube-upgrades-channel-banners-with-looping-videos-on-mobile-and-desktop-12913445"
+      ]
     }
   ],
   "scheduled": [],
