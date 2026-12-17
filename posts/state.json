@@ -1952,6 +1952,28 @@
       "sources": [
         "https://www.buzzincontent.com/news/youtube-upgrades-channel-banners-with-looping-videos-on-mobile-and-desktop-12913445"
       ]
+    },
+    {
+      "key": "meta-muse-video-2-image-2",
+      "topic": "Meta Muse Video 2 ve Muse Image 2'yi tanıttı (16 Aralık 2026): sesli, 30 saniyeye kadar tek klip, klibi uzatma, çok sahneli video, referans görselle tutarlı karakter; Instagram'da Restyle'a fotoğraftan Story videosu yapan yeni efektler, Edits'e yeni efektler, WhatsApp Meta AI'da yeni görsel modeli",
+      "found": "2026-12-17",
+      "big": false,
+      "note": "17 Aralık öğle taraması: büyük gelişme sayılmadı. Görsel/video modeli (Kling 4.5, Midjourney V9 gibi), ana model ölçütüne girmiyor; Instagram tarafı mevcut Restyle'a yeni efekt; ülke ve ücret bilgisi yok, Türkiye'de açık olduğu doğrulanamadı; yapay zekâ kotası dolu (Nano Banana 3 18 Aralık, Cora 22 Aralık). Türkiye'de Restyle'da görünürse story ya da güncelleme olarak işlenebilir.",
+      "sources": [
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "https://www.digitaltrends.com/computing/muse-video-2-turns-rough-ideas-into-polished-videos-you-can-keep-refining-with-muse/"
+      ]
+    },
+    {
+      "key": "adobe-uretken-yapay-zeka-kapatma",
+      "topic": "Adobe, Photoshop (28.1) ve Lightroom / Lightroom Classic'e (10.1 / 16.1) üretken yapay zekâyı tek ayarla kapatma seçeneği ekledi (16 Aralık 2026): Ayarlar > Generative AI > 'Enable generative AI features'; Generative Fill/Remove/Expand griye döner, Subject Select ve maskeleme çalışır; Illustrator ve InDesign Ocak'ta, Premiere ve After Effects baharda",
+      "found": "2026-12-17",
+      "big": false,
+      "note": "17 Aralık öğle taraması: büyük gelişme sayılmadı (yeni yapay zekâ özelliği değil, kapatma ayarı; aynı açı 'canva-ai-controls' ile işlendi). Arka plan: New York Times'ın serbest fotoğrafçılara yeni Photoshop'u güncellememelerini söylemesi. Fotoğrafçı/tasarımcı için story ya da 'yarın kullanır' ipucu olarak güçlü aday.",
+      "sources": [
+        "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+      ]
     }
   ],
   "scheduled": [],
