@@ -1605,6 +1605,20 @@
       ],
       "media_id": "17995659051079176",
       "published": true
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "2026-12-18-story",
+      "file": "posts/2026-12-18-story/story.jpg",
+      "about": "Profil ipucu: 'Biyografin ne iş yaptığını söylüyor mu?' Koyu profil kartı (Seramik Atölyesi, kupa avatarı): 1 'El yapımı kupa ve tabaklar', 2 'Kadıköy'de atölye, Türkiye'ye kargo', 3 'Sipariş için DM'den yaz', pembe 'Mesaj gönder' düğmesi. Altta üstü çizili belirsiz örnek 'Hayal et, üret, paylaş.' (NE İŞ YAPTIĞI BELLİ DEĞİL), liste 1 Ne yapıyorsun? 2 Nerede, kime? 3 Nasıl ulaşılır?; 3D Kare sağda. CTA: 'Seninkinde hangisi eksik? DM'den yaz'.",
+      "layout": "phone",
+      "style": "arayuz",
+      "topic_area": "platform",
+      "sources": [
+        "genel profil tavsiyesi; rakam ya da iddia yok"
+      ],
+      "media_id": "17873875503658700",
+      "published": true
     }
   ],
   "replied_comments": [
@@ -1974,6 +1988,16 @@
         "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
         "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
       ]
+    },
+    {
+      "key": "instagram-edits-aralik-ozellikleri",
+      "topic": "Instagram Edits'e yeni özellikler (Aralık 2026): mobilde 40+ Restyle efekti, yeni yazı tipleri, carousel kareleri, altyazı stili, yumuşak ağır çekim; macOS'ta yapay zekâ yazı tipleri, otomatik ses kısma (auto-ducking), harmanlama modları, zaman çizelgesi işaretleri. Ayrıca YouTube Shorts'a teleprompter.",
+      "found": "2026-12-18",
+      "big": false,
+      "sources": [
+        "https://shareabletldr.substack.com/p/december-17-the-latest-social-media"
+      ],
+      "note": "18 Aralık sabah taraması: kaynak yalnızca haber bülteni (Threads paylaşımlarına dayanıyor); resmî sayfada doğrulanmadı. Küçük özellik güncellemesi, büyük gelişme değil. Doğrulanırsa 'Reel'ini Edits'te hızlandıran 3 yeni ayar' gibi bir story ya da plan konusu olabilir."
     }
   ],
   "scheduled": [],
@@ -2861,6 +2885,36 @@
       },
       "note": "Son 7 günde (10–17 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–17 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (15–17 Aralık): büyük gelişme yok (Gemini Titanium yalnızca onaylı ortaklara, Google–FTC uzlaşması, Replit–Cline; Instagram/TikTok/YouTube/Adobe/Canva/Figma'da yeni duyuru bulunamadı).",
       "lesson": "Hesap 15 gündür Reel'siz. Yarın (18 Aralık) Reel günü: Nano Banana 3; seslendirme metni Ece'ye yeniden gönderildi."
+    },
+    {
+      "date": "2026-12-18",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 112,
+        "views": 125,
+        "skip_rate": 0.821,
+        "avg_watch_s": 2.13,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 289,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.22,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (11–18 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–18 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (16–18 Aralık): büyük gelişme yok (Gemini Titanium yalnızca onaylı ortaklara, Gemini Live 1 / Live Duplex 1 geliştirici ses modelleri, Meta Muse Video 2 zaten hot_pending'de, Adobe kapatma ayarı hot_pending'de; Instagram Edits'e yeni özellikler ve YouTube Shorts'a teleprompter yalnızca haber bülteninde, resmî sayfada doğrulanmadı).",
+      "lesson": "Hesap 16 gündür Reel'siz. Bugün Reel günü (Nano Banana 3) ama seslendirme ve kuyruk öğesi yok; metin Ece'ye yeniden gönderildi."
     }
   ],
   "planned_reels": [
@@ -3071,7 +3125,7 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi. | 16 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (14–16 Aralık) büyük gelişme yok. | 16 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 18 Aralık'a, sonraki planlar 2'şer gün kaydı. | 17 Aralık sabah: metin Ece'ye yeniden gönderildi (yarın Reel günü). Büyük gelişme yok.",
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi. | 16 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (14–16 Aralık) büyük gelişme yok. | 16 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 18 Aralık'a, sonraki planlar 2'şer gün kaydı. | 17 Aralık sabah: metin Ece'ye yeniden gönderildi (yarın Reel günü). Büyük gelişme yok. | 18 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (16–18 Aralık) büyük gelişme yok.",
       "script_previous": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle geçen hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak."
     },
     {
