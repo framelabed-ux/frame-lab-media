@@ -2067,6 +2067,17 @@
       "sources": [
         "https://kompozy.io/news/tiktok-holiday-personalization-features"
       ]
+    },
+    {
+      "key": "chatgpt-for-marketing",
+      "topic": "OpenAI 'ChatGPT for Marketing' (18 Aralık 2026): marka profili (kılavuz, şablon, hedef kitle, eski işler) yüklenip pazar araştırması, brief, kanal planı ve düzenlenebilir kreatif üretimi; Adobe, Canva, HubSpot, Shopify, Mailchimp dahil ~50 araçla bağlantı; Plus, Pro, Business, Enterprise, Edu (Free ve Go yok)",
+      "found": "2026-12-19",
+      "big": false,
+      "note": "19 Aralık öğle taraması: büyük gelişme sayılmadı (ana model değil, IG/TikTok/YouTube ya da Adobe/Canva/Figma özelliği değil; ücretli planlara özel, ülke bilgisi yok; yapay zekâ kotası dolu: Nano Banana 3 20 Aralık, Cora 24 Aralık). OpenAI'ın resmî sayfası açılmadı, yalnızca ikincil kaynak. Kitleye (küçük işletme) dokunuyor; ileride 'yapay zekâyla kampanya briefi' kalıcı konusuna bağlanabilir.",
+      "sources": [
+        "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads",
+        "https://www.storyboard18.com/advertising/openai-launches-chatgpt-for-marketing-with-integrations-across-advertising-analytics-platforms-117092.htm"
+      ]
     }
   ],
   "scheduled": [],
