@@ -1633,6 +1633,20 @@
       ],
       "media_id": "18179333260458358",
       "published": true
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "2026-12-20-story",
+      "file": "posts/2026-12-20-story/story.jpg",
+      "about": "Marka ipucu: 'Markanın rengini koduyla biliyor musun?' Üç farklı pembe renk kartı ('Üçü de “pembe”:', her biri 'Pembe?'); koyu kart 'Kahve Durağı · marka rengi': Ekran için (HEX) #FF2E93, Baskı için (CMYK) 0 · 82 · 42 · 0. Alt satır: 'Renk adı herkese başka bir ton düşündürür. Kodu verirsen herkes aynı rengi kullanır.' CTA: 'Seninkini biliyor musun? DM'den yaz' (3D şaşkın Kare sağda, koyu). Bugünkü Nano Banana 3 metnindeki 'renk koduyla boya' adımıyla aynı fikre dokunuyor, Reel'i vaat etmiyor.",
+      "layout": "tiles",
+      "style": "3d",
+      "topic_area": "marka",
+      "sources": [
+        "genel tasarım bilgisi (HEX ekran, CMYK baskı); Kahve Durağı uydurma marka, CMYK değeri #FF2E93'ün doğrudan çevrimi"
+      ],
+      "media_id": "17995256835114697",
+      "published": true
     }
   ],
   "replied_comments": [
@@ -3044,6 +3058,36 @@
       },
       "note": "Son 7 günde (12–19 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–19 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (17–19 Aralık): büyük gelişme yok (Gemini Helium orta sınıf model, API ağırlıklı; GPT-Live-1.2 ses modu güncellemesi; Meta Muse Glimmer 1.5 açık model; TikTok tatil özellikleri küçük güncelleme).",
       "lesson": "Hesap 17 gündür Reel'siz. Yarın (20 Aralık) Reel günü: Nano Banana 3; seslendirme metni Ece'ye yeniden gönderildi."
+    },
+    {
+      "date": "2026-12-20",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 112,
+        "views": 125,
+        "skip_rate": 0.821,
+        "avg_watch_s": 2.13,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 289,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.22,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (13–20 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–20 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (18–20 Aralık): büyük gelişme yok (Claude sesli istek ve Quick Write dikte betası 17 Aralık, DeepSeek V4.1-Flash, Gemini ajan sekmesi 4 ülkede; Instagram/TikTok/YouTube/Adobe/Canva/Figma'da yeni duyuru bulunamadı).",
+      "lesson": "Hesap 18 gündür Reel'siz. Bugün Reel günü (Nano Banana 3, expires bugün): ses ve kuyruk öğesi yok; metin Ece'ye son kez gönderildi. Ses gelmezse akşam görevi kaydı düşürür; sıradaki YouTube dinamik kapak (22 Aralık)."
     }
   ],
   "planned_reels": [
@@ -3254,7 +3298,7 @@
         "https://shiftdelete.net/nano-banana-3-tanitildi"
       ],
       "voice_required": true,
-      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi. | 16 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (14–16 Aralık) büyük gelişme yok. | 16 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 18 Aralık'a, sonraki planlar 2'şer gün kaydı. | 17 Aralık sabah: metin Ece'ye yeniden gönderildi (yarın Reel günü). Büyük gelişme yok. | 18 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (16–18 Aralık) büyük gelişme yok. | 18 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 20 Aralık'a, sonraki planlar 2'şer gün kaydı.",
+      "note": "9 Aralık öğle taraması: büyük gelişme (Google, 8 Aralık; Gemini uygulaması, Arama ve Gemini Notebook'ta 18 yaş üstü herkese dünya genelinde kademeli; kullanım sınırları aboneliğe göre). Katmanlara ayırma, hex ile yeniden renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan resmî blogda. Türkçe metin desteği kaynaklarda yazmıyor, iddia edilmedi; fiyat yazılmadı. Sonraki planlar 2'şer gün kaydı; Cora 12 Aralık'a geçti (art arda iki yapay zekâ Reel'i, Ece'ye soruldu). | 10 Aralık: YouTube dinamik kapak Reel'i araya girdiği için 'Sıradaki' cümlesi 'YouTube'da bir videoya üç kapak.' oldu (Ece eski hâliyle kaydettiyse o da kullanılabilir). | 10 Aralık akşam: seslendirme gelmediği için yayınlanmadı; 12 Aralık'a, sonraki planlar 2'şer gün kaydı. | 12 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 14 Aralık'a, sonraki planlar 2'şer gün kaydı. Yayın 14 Aralık (pazartesi) olacağı için metinde 'bu hafta' → 'geçen hafta'. | 13 Aralık sabah: metin 'Veri dersleri' 6'daki 50–65 kelime kuralına göre kısaltıldı (65 kelime). Resmî blog yeniden açıldı (8 Aralık; tek nesneyi ayırıp yalnızca onu düzenleme, hex kodla renklendirme, yazı tipini adıyla değiştirme, şeffaf arka plan; dünya genelinde kademeli). Blogda kullanım sınırı yazmadığı için o cümle çıkarıldı; 'geçen hafta' ifadesi de çıkarıldı. Ece eski metni kaydederse o da geçerli. | 14 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 16 Aralık'a, sonraki planlar 2'şer gün kaydı. | 15 Aralık sabah: metin Ece'ye yeniden gönderildi. | 16 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (14–16 Aralık) büyük gelişme yok. | 16 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 18 Aralık'a, sonraki planlar 2'şer gün kaydı. | 17 Aralık sabah: metin Ece'ye yeniden gönderildi (yarın Reel günü). Büyük gelişme yok. | 18 Aralık sabah: Reel günü, ses yok; metin Ece'ye yeniden gönderildi. Sabah taramasında (16–18 Aralık) büyük gelişme yok. | 18 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 20 Aralık'a, sonraki planlar 2'şer gün kaydı. | 20 Aralık sabah: Reel günü, ses yok; metin Ece'ye son kez gönderildi (expires bugün: ses gelmezse akşam görevi kaydı planned_reels'ten çıkarır). Büyük gelişme yok (18–20 Aralık).",
       "script_previous": "Ürün fotoğrafında tek bir şeyi değiştirmek için baştan mı çekiyorsun?\n\nGoogle geçen hafta Nano Banana üçü çıkardı. Gemini'de fotoğraftaki tek bir nesneyi seçip sadece onu değiştirebiliyorsun; geri kalan her şey olduğu gibi kalıyor.\n\nÜç şeyi dene.\nBir: Ürünün rengini markanın renk koduyla değiştir.\nİki: Görseldeki yazının yazı tipini, adını yazarak değiştir.\nÜç: Ürünü arka plandan ayır, şeffaf arka planlı hâlini kaydet.\n\nGemini uygulamasında herkese kademeli olarak açılıyor; kullanım sınırı aboneliğe göre değişiyor.\n\nBunu ürün fotoğraflarını kendi çeken arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: YouTube'da bir videoya üç kapak.",
       "expires": "2026-12-20"
     },
@@ -3264,7 +3308,7 @@
       "style": "oyun",
       "topic_area": "platform",
       "title": "YouTube'da bir videoya üç kapak: dinamik kapaklar",
-      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube bu hafta dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor. Yani tıklamaya değil, izlenme süresine bakıyor.\n\nDenemeden önce üç şey.\nBir: Birbirine benzemeyen iki ya da üç fikir hazırla; aynı fotoğrafın renk farkı yetmez.\nİki: İstersen her kapağa ayrı bir başlık ekle.\nÜç: En az bir hafta açık bırak.\n\nBilgisayarda YouTube Studio'dan, videonun kapak ayarından kuruluyor. Shorts'ta yok.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
+      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor. Yani tıklamaya değil, izlenme süresine bakıyor.\n\nDenemeden önce üç şey.\nBir: Birbirine benzemeyen iki ya da üç fikir hazırla; aynı fotoğrafın renk farkı yetmez.\nİki: İstersen her kapağa ayrı bir başlık ekle.\nÜç: En az bir hafta açık bırak.\n\nBilgisayarda YouTube Studio'dan, videonun kapak ayarından kuruluyor. Shorts'ta yok.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
       "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: Kare elinde iki piksel kapak kartıyla (biri yüz + büyük yazı, biri ürün yakın planı) kararsız, kartları sağa sola tartar; üçüncü kart yukarıdan düşer. Sonra üç farklı piksel izleyici figürü sırayla gelir, her birinin önündeki ekranda farklı kapak yanar; altta tıklama sayacı değil, dolan bir 'izlenme süresi' çubuğu. Kaydedilecek liste: 1) Birbirinden farklı 2–3 fikir 2) Her kapağa istersen ayrı başlık 3) En az 1 hafta açık bırak. Küçük not satırı: 'Shorts'ta yok · bilgisayardan kurulur'. YouTube logosu ve gerçek Studio arayüzü kopyası yok; genel oynat üçgeni bile kullanılmaz.",
       "send_test": "Bunu YouTube kanalı olan arkadaşına gönderir.",
       "sources": [
@@ -3275,7 +3319,7 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/"
       ],
       "voice_required": true,
-      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-14 → 2026-12-16. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-16 → 2026-12-18. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-20 → 2026-12-22.",
+      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-14 → 2026-12-16. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-16 → 2026-12-18. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 20 Aralık sabah: duyuru 9 Aralık'ta olduğu için metindeki 'bu hafta' çıkarıldı (22 Aralık'ta yanlış olurdu).",
       "expires": "2026-12-22"
     },
     {
