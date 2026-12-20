@@ -2092,6 +2092,17 @@
         "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads",
         "https://www.storyboard18.com/advertising/openai-launches-chatgpt-for-marketing-with-integrations-across-advertising-analytics-platforms-117092.htm"
       ]
+    },
+    {
+      "key": "meta-muse-interests-reklam",
+      "topic": "Meta, Muse yapay zekâ sohbetlerinden çıkan ilgi alanı özetlerini ('Interests' bağlayıcısı) Facebook ve Instagram önerileri ve reklam hedeflemesi için kullanmaya başlıyor; yeni Muse kullanıcılarında varsayılan açık (18–19 Aralık 2026)",
+      "found": "2026-12-20",
+      "big": false,
+      "sources": [
+        "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+        "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+      ],
+      "note": "Öğle taraması 20 Aralık: üreticiye doğrudan özellik değil, reklam/gizlilik haberi; ölçütü karşılamıyor. Küçük işletme reklamı açısı varsa ileride."
     }
   ],
   "scheduled": [],
