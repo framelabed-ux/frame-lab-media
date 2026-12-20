@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0D;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(65% 40% at 50% 48%,#2a1020 0%,#0B0B0D 72%)}
+.tag{position:absolute;top:220px;left:0;right:0;text-align:center;font:800 34px Inter;letter-spacing:.08em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:280px;text-align:center;font:800 86px/1.04 "Inter Display",Inter;letter-spacing:-3px}
+h1 em{font-style:normal;color:#FF2E93}
+.lbl{position:absolute;left:0;right:0;top:500px;text-align:center;font:600 34px Inter;color:#b9b8b2}
+#sw{position:absolute;left:110px;right:110px;top:560px;display:flex;justify-content:space-between}
+.chip{width:250px;height:300px;border-radius:26px;background:#17171A;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 2px #2a2a30 inset;padding:18px;transform:rotate(var(--r))}
+.chip .c{height:190px;border-radius:16px}
+.chip p{margin-top:22px;text-align:center;font:700 36px Inter;color:#E9E7E0}
+#card{position:absolute;left:90px;right:90px;top:960px;height:350px;border-radius:44px;background:#16161A;box-shadow:0 50px 110px rgba(0,0,0,.6),0 0 0 2px #2a2a30 inset;padding:40px 44px}
+.hd{display:flex;align-items:center;gap:26px;padding-bottom:28px;border-bottom:2px solid #26262c;margin-bottom:30px}
+.dot{width:96px;height:96px;border-radius:50%;background:#FF2E93;box-shadow:0 0 0 6px #2a1420}
+.nm{font:800 40px Inter}.nm small{display:block;font:500 26px Inter;color:#8a8a92;margin-top:4px}
+.row{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.row span{font:500 30px Inter;color:#a9a8a2}
+.row b{font:800 40px Inter;color:#B8F24A;letter-spacing:.01em}
+#kare{position:absolute;right:-30px;top:1290px;width:300px;height:300px;mix-blend-mode:lighten;transform:rotate(8deg)}
+.sub{position:absolute;left:90px;right:280px;top:1420px;font:600 42px/1.3 Inter;color:#E9E7E0}
+.sub b{color:#fff;font-weight:800}
+.cta{position:absolute;left:50%;top:1690px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 42px Inter;padding:26px 46px;border-radius:60px}
+</style></head><body>
+<div id="bg"></div>
+<div class="tag">MARKA İPUCU</div>
+<h1>Markanın rengini<br><em>koduyla</em> biliyor musun?</h1>
+<div class="lbl">Üçü de “pembe”:</div>
+<div id="sw">
+ <div class="chip" style="--r:-5deg"><div class="c" style="background:#F48FB8"></div><p>Pembe?</p></div>
+ <div class="chip" style="--r:2deg"><div class="c" style="background:#FF2E93"></div><p>Pembe?</p></div>
+ <div class="chip" style="--r:6deg"><div class="c" style="background:#C2185B"></div><p>Pembe?</p></div>
+</div>
+<div id="card">
+ <div class="hd"><div class="dot"></div><div class="nm">Kahve Durağı<small>marka rengi</small></div></div>
+ <div class="row"><span>Ekran için (HEX)</span><b>#FF2E93</b></div>
+ <div class="row"><span>Baskı için (CMYK)</span><b>0 · 82 · 42 · 0</b></div>
+</div>
+<img id="kare" src="../../brand/kare3d/saskin_sol.png" alt="">
+<div class="sub">Renk adı herkese başka bir ton düşündürür. <b>Kodu verirsen herkes aynı rengi kullanır.</b></div>
+<div class="cta">Seninkini biliyor musun? DM'den yaz</div>
+</body></html>
