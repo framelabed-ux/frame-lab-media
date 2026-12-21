@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0D;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(60% 38% at 50% 40%,#1d2a10 0%,#0B0B0D 72%)}
+.tag{position:absolute;top:220px;left:0;right:0;text-align:center;font:800 34px Inter;letter-spacing:.08em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:280px;text-align:center;font:800 84px/1.04 "Inter Display",Inter;letter-spacing:-3px}
+h1 em{font-style:normal;color:#FF2E93}
+#pair{position:absolute;left:70px;right:70px;top:580px;display:flex;justify-content:space-between}
+.col{width:450px;text-align:center}
+.th{position:relative;width:450px;height:253px;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 2px #2a2a30 inset}
+.bad{background:#2b2b31;padding:26px 24px;text-align:left}
+.bad p{font:600 17px/1.3 Inter;color:#cfcfd4}
+.bad .cup{position:absolute;right:24px;bottom:20px;width:60px;height:56px;border-radius:0 0 14px 14px;background:#6b6b73}
+.good{background:#121214}
+.good b{position:absolute;left:28px;top:38px;font:900 96px/0.95 "Inter Display",Inter;letter-spacing:-3px;color:#fff}
+.good b i{font-style:normal;color:#B8F24A}
+.good .cup{position:absolute;right:70px;bottom:56px;width:96px;height:100px;border-radius:0 0 34px 34px;background:#FF2E93;transform:rotate(8deg)}
+.good .cup:after{content:"";position:absolute;right:-36px;top:20px;width:34px;height:46px;border:11px solid #FF2E93;border-left:none;border-radius:0 30px 30px 0}
+.bad .cup:after{content:"";position:absolute;right:-22px;top:12px;width:22px;height:28px;border:7px solid #6b6b73;border-left:none;border-radius:0 14px 14px 0}
+.mark{margin-top:26px;font:800 40px Inter}
+.mark.x{color:#FF2E93}.mark.ok{color:#B8F24A}
+.mark small{display:block;font:500 28px Inter;color:#9a9aa2;margin-top:6px}
+#card{position:absolute;left:90px;right:90px;top:1050px;border-radius:44px;background:#16161A;box-shadow:0 50px 110px rgba(0,0,0,.6),0 0 0 2px #2a2a30 inset;padding:44px 48px 22px}
+#card h2{font:800 40px Inter;margin-bottom:30px;color:#E9E7E0}
+.st{display:flex;align-items:center;gap:26px;margin-bottom:26px}
+.st span{flex:none;width:64px;height:64px;border-radius:50%;background:#B8F24A;color:#111114;font:900 34px/64px Inter;text-align:center}
+.st p{font:600 38px/1.2 Inter;color:#fff}
+#kare{position:absolute;right:80px;top:1440px;width:180px;height:180px;mix-blend-mode:lighten;transform:rotate(-8deg)}
+.cta{position:absolute;left:50%;top:1630px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 38px Inter;padding:26px 42px;border-radius:60px}
+</style></head><body>
+<div id="bg"></div>
+<div class="tag">VİDEO İPUCU</div>
+<h1>YouTube kapağın<br><em>küçük ekranda</em><br>okunuyor mu?</h1>
+<div id="pair">
+ <div class="col">
+  <div class="th bad"><p>Evde kahve demlerken yapılan en yaygın üç hata ve çözümleri</p><div class="cup"></div></div>
+  <div class="mark x">✕ 10 kelime<small>Telefonda okunmuyor</small></div>
+ </div>
+ <div class="col">
+  <div class="th good"><b><i>3</i><br>HATA</b><div class="cup"></div></div>
+  <div class="mark ok">✓ 2 kelime<small>Tek bakışta anlaşılıyor</small></div>
+ </div>
+</div>
+<img id="kare" src="../../brand/kare3d/goz_sag.png" alt="">
+<div id="card">
+ <h2>Kapağı yüklemeden önce:</h2>
+ <div class="st"><span>1</span><p>Telefonda küçültüp bak.</p></div>
+ <div class="st"><span>2</span><p>En fazla 3–4 kelime yaz.</p></div>
+ <div class="st"><span>3</span><p>Tek bir odak seç.</p></div>
+</div>
+<div class="cta">Kapağına kaç kelime yazıyorsun? DM'den yaz</div>
+</body></html>
