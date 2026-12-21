@@ -1647,6 +1647,14 @@
       ],
       "media_id": "17995256835114697",
       "published": true
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "2026-12-21-story",
+      "file": "posts/2026-12-21-story/story.jpg",
+      "media_id": "18085159109399684",
+      "topic_area": "platform",
+      "about": "Video ipucu: 'YouTube kapağın küçük ekranda okunuyor mu?' İki küçük kapak: ✕ 10 kelime 'Evde kahve demlerken yapılan en yaygın üç hata ve çözümleri' (Telefonda okunmuyor) / ✓ 2 kelime '3 HATA' + pembe kupa (Tek bakışta anlaşılıyor). Kart 'Kapağı yüklemeden önce:' 1 Telefonda küçültüp bak. 2 En fazla 3–4 kelime yaz. 3 Tek bir odak seç. 3D Kare (göz). CTA 'Kapağına kaç kelime yazıyorsun? DM'den yaz'. Yarınki YouTube dinamik kapak Reel'ine dolaylı hazırlık, duyuru yok. Öne çıkan önerisi: Mutfak."
     }
   ],
   "replied_comments": [
@@ -3099,6 +3107,36 @@
       },
       "note": "Son 7 günde (13–20 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–20 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (18–20 Aralık): büyük gelişme yok (Claude sesli istek ve Quick Write dikte betası 17 Aralık, DeepSeek V4.1-Flash, Gemini ajan sekmesi 4 ülkede; Instagram/TikTok/YouTube/Adobe/Canva/Figma'da yeni duyuru bulunamadı). Akşam: Reel yayınlanmadı (bugün tarihli kuyruk öğesi ve seslendirme yok); Nano Banana 3 kaydı expires dolduğu için planned_reels'ten çıkarıldı, covered_topics'e yazılmadı. Son 7 günde yeni yorum yok.",
       "lesson": "Hesap 18 gündür Reel'siz. Bugün Reel günü (Nano Banana 3, expires bugün): ses ve kuyruk öğesi yok; metin Ece'ye son kez gönderildi. Ses gelmezse akşam görevi kaydı düşürür; sıradaki YouTube dinamik kapak (22 Aralık)."
+    },
+    {
+      "date": "2026-12-21",
+      "followers": 9,
+      "last_reel": {
+        "media_id": "18105787073560567",
+        "slug": "2026-12-02-youtube-recap",
+        "kind": "short-reel",
+        "reach": 112,
+        "views": 125,
+        "skip_rate": 0.821,
+        "avg_watch_s": 2.13,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "update": {
+        "media_id": "18140117581570500",
+        "slug": "2026-12-01-otuz-saniye-kurgu",
+        "reach": 289,
+        "views": 313,
+        "skip_rate": 0.841,
+        "avg_watch_s": 2.22,
+        "shares": 0,
+        "saved": 0,
+        "likes": 2
+      },
+      "note": "Son 7 günde (14–21 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–21 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 9. Gündem taraması (19–21 Aralık): büyük gelişme yok (son model sürümleri 18 Aralık: Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5 — hepsi hot_pending'de; YouTube video kanal banner'ı 15 Aralık, zaten hot_pending'de; Instagram/TikTok/Adobe/Canva/Figma/CapCut'ta yeni duyuru bulunamadı). Story yayınlandı (18085159109399684).",
+      "lesson": "Hesap 19 gündür Reel'siz. Yarın (22 Aralık) Reel günü: YouTube dinamik kapak (expires 22 Aralık). Metin 65 kelimeye kısaltılıp Ece'ye gönderildi; ses gelmezse kayıt düşer, sıradaki Canva Cora (24 Aralık, expires 24 Aralık)."
     }
   ],
   "planned_reels": [
@@ -3299,7 +3337,7 @@
       "style": "oyun",
       "topic_area": "platform",
       "title": "YouTube'da bir videoya üç kapak: dinamik kapaklar",
-      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor. Yani tıklamaya değil, izlenme süresine bakıyor.\n\nDenemeden önce üç şey.\nBir: Birbirine benzemeyen iki ya da üç fikir hazırla; aynı fotoğrafın renk farkı yetmez.\nİki: İstersen her kapağa ayrı bir başlık ekle.\nÜç: En az bir hafta açık bırak.\n\nBilgisayarda YouTube Studio'dan, videonun kapak ayarından kuruluyor. Shorts'ta yok.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni yapay zekâ asistanı Cora.",
+      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor.\n\nBir: Birbirine benzemeyen fikirler hazırla.\nİki: Bilgisayardan, YouTube Studio'dan kur; Shorts'ta yok.\nÜç: En az bir hafta açık bırak.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Canva'nın yeni asistanı Cora.",
       "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: Kare elinde iki piksel kapak kartıyla (biri yüz + büyük yazı, biri ürün yakın planı) kararsız, kartları sağa sola tartar; üçüncü kart yukarıdan düşer. Sonra üç farklı piksel izleyici figürü sırayla gelir, her birinin önündeki ekranda farklı kapak yanar; altta tıklama sayacı değil, dolan bir 'izlenme süresi' çubuğu. Kaydedilecek liste: 1) Birbirinden farklı 2–3 fikir 2) Her kapağa istersen ayrı başlık 3) En az 1 hafta açık bırak. Küçük not satırı: 'Shorts'ta yok · bilgisayardan kurulur'. YouTube logosu ve gerçek Studio arayüzü kopyası yok; genel oynat üçgeni bile kullanılmaz.",
       "send_test": "Bunu YouTube kanalı olan arkadaşına gönderir.",
       "sources": [
@@ -3310,7 +3348,7 @@
         "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/"
       ],
       "voice_required": true,
-      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-14 → 2026-12-16. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-16 → 2026-12-18. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 20 Aralık sabah: duyuru 9 Aralık'ta olduğu için metindeki 'bu hafta' çıkarıldı (22 Aralık'ta yanlış olurdu). | 20 Aralık akşam: Nano Banana 3 kaydı expires tarihinde ses gelmediği için planned_reels'ten çıkarıldı; bu kayıt sıradaki Reel, tarihi (22 Aralık) değişmedi. Metin Ece'ye gönderildi.",
+      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-14 → 2026-12-16. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-16 → 2026-12-18. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 20 Aralık sabah: duyuru 9 Aralık'ta olduğu için metindeki 'bu hafta' çıkarıldı (22 Aralık'ta yanlış olurdu). | 20 Aralık akşam: Nano Banana 3 kaydı expires tarihinde ses gelmediği için planned_reels'ten çıkarıldı; bu kayıt sıradaki Reel, tarihi (22 Aralık) değişmedi. Metin Ece'ye gönderildi. | 21 Aralık sabah: metin playbook'taki 50–65 kelime kuralına göre 96'dan 65 kelimeye kısaltıldı; kaydedilecek liste: 1) Birbirine benzemeyen fikirler 2) Bilgisayardan, Studio'dan kur; Shorts'ta yok 3) En az bir hafta açık bırak ('her kapağa başlık' maddesi çıktı). Kısa metin Ece'ye gönderildi.",
       "expires": "2026-12-22"
     },
     {
