@@ -3191,7 +3191,7 @@
         "saved": 0,
         "likes": 2
       },
-      "note": "Son 7 günde (15–22 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–22 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 8. Gündem taraması (20–22 Aralık): büyük gelişme Claude Opus 5.6 / Sonnet 5.6 (21 Aralık) → planned_reels 24 Aralık; Canva Cora düştü. Instagram/TikTok/YouTube/Adobe/Canva/Figma'da yeni büyük duyuru bulunamadı. Story yayınlandı (18114434558264611).",
+      "note": "Son 7 günde (15–22 Aralık) yeni medya yok; Windsor 7 günlük sorgu boş, son Reel'ler 1–22 Aralık sorgusundan okundu (değişiklik yok). Takipçi 9 → 8. Gündem taraması (20–22 Aralık): büyük gelişme Claude Opus 5.6 / Sonnet 5.6 (21 Aralık) → planned_reels 24 Aralık; Canva Cora düştü. Instagram/TikTok/YouTube/Adobe/Canva/Figma'da yeni büyük duyuru bulunamadı. Story yayınlandı (18114434558264611). Akşam: Reel yayınlanmadı (bugün tarihli kuyruk öğesi ve seslendirme yok); YouTube dinamik kapak kaydı expires dolduğu için planned_reels'ten çıkarıldı, covered_topics'e yazılmadı; sıradaki Claude 5.6 (24 Aralık). Son 7 günde yeni yorum yok (Windsor ücretsiz plan yalnızca son 30 günde yayınlanan gönderilerin yorumlarını veriyor).",
       "lesson": "Hesap 20 gündür Reel'siz, takipçi ilk kez düştü (8). Bugün Reel günü (YouTube dinamik kapak, expires bugün): ses ve kuyruk öğesi yok; metin Ece'ye yeniden gönderildi. Sıradaki Claude 5.6 (24 Aralık)."
     }
   ],
@@ -3388,26 +3388,6 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-22",
-      "slug": "2026-12-12-youtube-dinamik-kapak",
-      "style": "oyun",
-      "topic_area": "platform",
-      "title": "YouTube'da bir videoya üç kapak: dinamik kapaklar",
-      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor.\n\nBir: Birbirine benzemeyen fikirler hazırla.\nİki: Bilgisayardan, YouTube Studio'dan kur; Shorts'ta yok.\nÜç: En az bir hafta açık bırak.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Claude'un yeni modeli ne değiştiriyor?",
-      "visual_note": "Seslendirmeli; oyun tarzı, Kare 0. karede hareketli. 0. kare: Kare elinde iki piksel kapak kartıyla (biri yüz + büyük yazı, biri ürün yakın planı) kararsız, kartları sağa sola tartar; üçüncü kart yukarıdan düşer. Sonra üç farklı piksel izleyici figürü sırayla gelir, her birinin önündeki ekranda farklı kapak yanar; altta tıklama sayacı değil, dolan bir 'izlenme süresi' çubuğu. Kaydedilecek liste: 1) Birbirinden farklı 2–3 fikir 2) Her kapağa istersen ayrı başlık 3) En az 1 hafta açık bırak. Küçük not satırı: 'Shorts'ta yok · bilgisayardan kurulur'. YouTube logosu ve gerçek Studio arayüzü kopyası yok; genel oynat üçgeni bile kullanılmaz.",
-      "send_test": "Bunu YouTube kanalı olan arkadaşına gönderir.",
-      "sources": [
-        "https://support.google.com/youtube/answer/18997321",
-        "https://www.androidheadlines.com/2026/12/youtube-dynamic-thumbnails-rollout-creators.html",
-        "https://www.analyticsinsight.net/news/youtube-introduces-dynamic-thumbnails-to-personalize-video-recommendations",
-        "https://techcrunch.com/2026/09/23/youtube-adds-new-creator-tools-like-video-a-b-testing-dynamic-thumbnails-and-live-dubbing/",
-        "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/"
-      ],
-      "voice_required": true,
-      "note": "10 Aralık öğle taraması: büyük gelişme (YouTube CEO'su Neal Mohan 9 Aralık'ta X'te dağıtımın başladığını duyurdu; Eylül'de Made on YouTube'da tanıtılmıştı). Resmî yardım sayfası: 2–3 kapak, her birine isteğe bağlı başlık; izlenme süresine göre optimize eder (tıklama oranına değil); test gibi bitmez, durdurulana kadar sürer; Ana sayfa ve Sıradaki önerilerinde görünür (arama, kanal sayfası, oynatma listeleri, TV varsayılanı gösterir); kurulum bilgisayardan, gelişmiş özellikler açık olmalı; Shorts, devam eden canlı yayın, çocuklara özel ve yaş sınırlı videolarda yok; aynı videoda A/B testiyle birlikte çalışmaz; en az 7 gün önerilir. Türkiye'de açılıp açılmadığı kaynaklarda yazmıyor, iddia edilmedi. Bu Reel 12 Aralık'a girdi (bugünkü Nano Banana 3 metni Ece'de olduğu için bugüne alınmadı); sonraki planlar 2'şer gün kaydı. Nano Banana 3 metninin 'Sıradaki' cümlesi güncellendi. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-14 → 2026-12-16. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-16 → 2026-12-18. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 20 Aralık sabah: duyuru 9 Aralık'ta olduğu için metindeki 'bu hafta' çıkarıldı (22 Aralık'ta yanlış olurdu). | 20 Aralık akşam: Nano Banana 3 kaydı expires tarihinde ses gelmediği için planned_reels'ten çıkarıldı; bu kayıt sıradaki Reel, tarihi (22 Aralık) değişmedi. Metin Ece'ye gönderildi. | 21 Aralık sabah: metin playbook'taki 50–65 kelime kuralına göre 96'dan 65 kelimeye kısaltıldı; kaydedilecek liste: 1) Birbirine benzemeyen fikirler 2) Bilgisayardan, Studio'dan kur; Shorts'ta yok 3) En az bir hafta açık bırak ('her kapağa başlık' maddesi çıktı). Kısa metin Ece'ye gönderildi. | 22 Aralık sabah: Claude 5.6 büyük gelişme olarak 24 Aralık'a girdi, Canva Cora düştü; kapanıştaki 'Sıradaki' cümlesi 'Claude'un yeni modeli ne değiştiriyor?' oldu. Metin Ece'ye yeniden gönderildi.",
-      "expires": "2026-12-22"
-    },
-    {
       "date": "2026-12-24",
       "slug": "2026-12-24-claude-5-6",
       "style": "ui-telefon",
@@ -3520,6 +3500,13 @@
       "title": "Canva'nın yeni yapay zekâ asistanı Cora: tek fotoğraftan bütün bir set",
       "dropped": "2026-12-22",
       "reason": "Claude Opus/Sonnet 5.6 (büyük model duyurusu) 24 Aralık'a girdi; konu dengesi gereği ardından iki Reel yapay zekâ dışı olmalı ve Cora'nın expires tarihi 24 Aralık. Ses hiç gelmedi. covered_topics'e yazılmadı."
+    },
+    {
+      "slug": "2026-12-12-youtube-dinamik-kapak",
+      "title": "YouTube'da bir videoya üç kapak: dinamik kapaklar",
+      "dropped": "2026-12-22",
+      "reason": "expires (22 Aralık) tarihinde de seslendirme gelmedi; kayıt bir daha kaydırılmadı. Sıradaki Claude 5.6 (24 Aralık), tarihi değişmedi. covered_topics'e yazılmadı.",
+      "script": "YouTube videon için iki kapak arasında mı kaldın?\n\nYouTube dinamik kapakları açmaya başladı: Bir videoya üç kapağa kadar yükleyebiliyorsun. Sistem her izleyiciye, onu en uzun izletecek kapağı gösteriyor.\n\nBir: Birbirine benzemeyen fikirler hazırla.\nİki: Bilgisayardan, YouTube Studio'dan kur; Shorts'ta yok.\nÜç: En az bir hafta açık bırak.\n\nBunu YouTube kanalı olan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Claude'un yeni modeli ne değiştiriyor?"
     }
   ]
 }
