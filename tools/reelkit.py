@@ -172,7 +172,7 @@ def kare_html(id_, K, side="sag"):
 
 
 def page(body, script, sfx, dur, caps, hl=(), extra_css=""):
-    return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}{extra_css}</style></head><body>
+    return f"""<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>{CSS}{extra_css}</style></head><body>
 <div id="bg"></div><div id="glow"></div>
 {body}
 <div id="cap"></div>
