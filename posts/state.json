@@ -1085,6 +1085,72 @@
   ],
   "queue": [
     {
+      "slug": "2026-12-26-fiyat-soran-musteri",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "dm",
+      "publish_date": "2026-12-26",
+      "title": "Müşteri fiyat sorunca ilk ne yazmalısın?",
+      "files": [
+        "posts/2026-12-26-fiyat-soran-musteri/reel.mp4"
+      ],
+      "cover": "posts/2026-12-26-fiyat-soran-musteri/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "para",
+      "voice": true,
+      "voice_name": "Ahmet",
+      "caption": "Müşteri fiyat sorunca ilk ne yazmalısın? Rakamdan önce iki soru sor:\n1. Tam olarak ne istiyorsunuz?\n2. Ne zamana lazım?\n\nSadece logo başka iş; logo, kartvizit ve sosyal medya seti başka iş. Cevapları alınca fiyatı yazılı ver: içinde ne var, kaç revizyon var, teslim ne zaman.\n\nHer hafta bu mesajı alan bir freelancer tanıyorsan, videoyu ona ilet.\n\n#freelance #fiyatlandırma #grafiktasarım #sosyalmedyauzmanı #teklif",
+      "sources": [],
+      "no": 1,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2026-12-28-biyografi-hangisi",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "hangisi",
+      "publish_date": "2026-12-28",
+      "title": "Hangi biyografi takip ettirir?",
+      "files": [
+        "posts/2026-12-28-biyografi-hangisi/reel.mp4"
+      ],
+      "cover": "posts/2026-12-28-biyografi-hangisi/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "marka",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Instagram biyografisi nasıl yazılır? Profilde birkaç saniye kalan biri üç sorunun cevabını arıyor:\nNe yapıyorsun?\nNerede ya da kime yapıyorsun?\nŞimdi ne yapmam gerekiyor?\n\n\"Hayalleriniz bizim tutkumuz\" bu soruların hiçbirine cevap vermiyor. Kendi biyografine bak; eksik olanı bugün düzelt.\n\nBiyografisi hâlâ \"tutku\" kelimesiyle başlayan bir işletme biliyorsan, bu videoyu ona sessizce gönder.\n\n#instagrambiyografi #küçükişletme #sosyalmedya #instagramipuçları #markailetişimi",
+      "sources": [],
+      "no": 2,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2026-12-30-reel-kapagi-kesiliyor",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "once-sonra",
+      "publish_date": "2026-12-30",
+      "title": "Reel kapağın profilde neden kesiliyor?",
+      "files": [
+        "posts/2026-12-30-reel-kapagi-kesiliyor/reel.mp4"
+      ],
+      "cover": "posts/2026-12-30-reel-kapagi-kesiliyor/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "platform",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Reel kapağı profilde neden kesiliyor? Instagram profil ızgarası artık 3:4 oranında; dikey Reel kapağının üstü ve altı bu yüzden kırpılıyor.\n\nÇözüm: Yazıyı ve yüzü kapağın ortasında tut, üst ve alt kenara önemli bir şey koyma. Kapağı seçerken profil önizlemesine mutlaka bak.\n\nKaydet; bir sonraki kapağında lazım olacak.\n\n#reelkapağı #instagramreels #içeriküretimi #sosyalmedyatasarımı #instagramipuçları",
+      "sources": [
+        "https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/",
+        "https://petapixel.com/2025/01/23/instagram-swaps-square-profile-grids-for-rectangles/"
+      ],
+      "no": 3,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
       "style": "hipergerçekçi",
@@ -1099,6 +1165,242 @@
       "caption": "Bir yıl, aslında binlerce kareden oluşur. Yeni yılın her karesi güzel olsun.\n\nBu videonun her sahnesini yapay zekâyla ürettik; senaryo, kurgu ve müzik de bizden. Markan için de böyle bir video ister misin? DM'den yaz.\n\n#yeniyıl #yapayzeka #aivideo #reklamfilmi #markailetişimi",
       "sources": [],
       "note": "Yılbaşı hipergerçekçi video; sahneler Ece'nin ChatGPT'de ürettiği görsellerden, kurgu/renk/metin/müzik Claude. Yatay ana sürüm yilbasi-yatay.mp4 (portfolyo). Yumuşak hizmet tanıtımı. Ece seslendirme gönderirse sese göre yeniden hizala. Akşam 19:10. | 8 Aralık: Instagram 2 Aralık'tan beri etiketsiz gerçekçi yapay zekâ içeriğini önerilerden çıkarıyor. Bu video hipergerçekçi yapay zekâ üretimi; yayında yapay zekâ etiketi eklenmeli (Windsor bunu desteklemiyorsa Ece uygulamadan ekler ya da kendisi paylaşır)."
+    },
+    {
+      "slug": "2027-01-02-yeni-yil-profil-toparla",
+      "kind": "reel",
+      "style": "3d",
+      "format": "liste",
+      "publish_date": "2027-01-02",
+      "title": "Yeni yılda hesabını 10 dakikada toparla",
+      "files": [
+        "posts/2027-01-02-yeni-yil-profil-toparla/reel.mp4"
+      ],
+      "cover": "posts/2027-01-02-yeni-yil-profil-toparla/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "platform",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Instagram profilini 10 dakikada toparlamak için üç adım:\n1. Biyografi: ne yaptığını, kime yaptığını ve sana nasıl ulaşılacağını söylesin.\n2. Sabitlenmiş gönderiler: en çok soru alan hizmetin, en iyi işin ve bir müşteri yorumu.\n3. Öne çıkanlar: \"Fiyatlar\", \"İşler\", \"Sık sorulanlar\" gibi net isimler; eski kampanyaları kaldır.\n\nListeyi kaydet, yılın ilk haftasında maddeleri tek tek işaretle.\n\n#instagramprofili #küçükişletme #sosyalmedyayönetimi #yeniyıl #instagramipuçları",
+      "sources": [],
+      "no": 4,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-04-bes-hashtag-hakki",
+      "kind": "reel",
+      "style": "oyun",
+      "format": "oyun",
+      "publish_date": "2027-01-04",
+      "title": "Hashtag hakkın artık beş",
+      "files": [
+        "posts/2027-01-04-bes-hashtag-hakki/reel.mp4"
+      ],
+      "cover": "posts/2027-01-04-bes-hashtag-hakki/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "platform",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Instagram'da hashtag sınırı artık 5: Bir gönderiye en fazla beş hashtag ekleyebiliyorsun.\n\nBeşini şöyle kullan: Biri konunu, biri sektörünü, biri şehrini söylesin; kalan ikisi gönderiye özel olsun. Genel etiketleri bırak.\n\nAsıl iş açıklamada: Aranacak kelimeleri ilk cümleye yaz.\n\nHâlâ otuz hashtag yapıştıran birini tanıyorsan, bu videoyu ona yolla.\n\n#hashtag #instagramipuçları #sosyalmedyauzmanı #içeriküretimi #dijitalpazarlama",
+      "sources": [
+        "https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/",
+        "https://later.com/blog/instagram-hashtags/"
+      ],
+      "no": 5,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-06-logo-bulanik",
+      "kind": "reel",
+      "style": "3d",
+      "format": "3d",
+      "publish_date": "2027-01-06",
+      "title": "Logon büyütünce neden bulanıklaşıyor?",
+      "files": [
+        "posts/2027-01-06-logo-bulanik/reel.mp4"
+      ],
+      "cover": "posts/2027-01-06-logo-bulanik/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "tasarim",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Logo baskıda neden bulanık çıkar? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nMatbaaya dosya göndermek üzere olan birini etiketle.\n\n#logo #vektör #grafiktasarım #kartvizit #matbaa",
+      "sources": [
+        "https://helpx.adobe.com/illustrator/using/importing-artwork-files.html"
+      ],
+      "no": 6,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-08-bir-revizyon-daha",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "dm",
+      "publish_date": "2027-01-08",
+      "title": "'Sadece küçük bir değişiklik daha'",
+      "files": [
+        "posts/2027-01-08-bir-revizyon-daha/reel.mp4"
+      ],
+      "cover": "posts/2027-01-08-bir-revizyon-daha/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "para",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Bitmeyen revizyonların sebebi müşteri değil, anlaşma. Revizyon sayısı yazılmazsa her istek ücretsiz sayılır.\n\nTeklifine şu satırı ekle: \"Fiyata iki revizyon dahildir; sonraki her revizyon ayrıca ücretlendirilir.\" Bu cümle iki tarafı da korur.\n\nSekizinci revizyondaki tasarımcı arkadaşını kurtar: Bu videoyu ona gönder.\n\n#revizyon #freelancetasarımcı #grafiktasarım #teklif #freelance",
+      "sources": [],
+      "no": 7,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-10-png-mi-jpg-mi",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "hangisi",
+      "publish_date": "2027-01-10",
+      "title": "PNG mi, JPG mi?",
+      "files": [
+        "posts/2027-01-10-png-mi-jpg-mi/reel.mp4"
+      ],
+      "cover": "posts/2027-01-10-png-mi-jpg-mi/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "tasarim",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "PNG mi, JPG mi? Logon fotoğrafın üstünde beyaz kutuyla çıkıyorsa dosyan JPG. JPG şeffaf zemini desteklemez, boş alanı beyazla doldurur; PNG şeffaf zemini korur.\n\nKural: Logo, ikon ve üst üste binecek her şey PNG ya da SVG olsun. Fotoğraflar JPG.\n\nLogoyu yanlış dosyayla gönderen müşterilerin varsa bu videoyu onlara gönder.\n\n#png #jpg #logo #grafiktasarım #tasarımipuçları",
+      "sources": [],
+      "no": 8,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-12-aciklama-ilk-satir",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "once-sonra",
+      "publish_date": "2027-01-12",
+      "title": "Açıklamanın ilk satırı aranınca bulunuyor mu?",
+      "files": [
+        "posts/2027-01-12-aciklama-ilk-satir/reel.mp4"
+      ],
+      "cover": "posts/2027-01-12-aciklama-ilk-satir/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "platform",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Instagram açıklamasının ilk satırı aranınca bulunuyor mu? \"Yeni ürünümüz sizlerle!\" aramada çıkmaz; \"Ankara'da glutensiz doğum günü pastası\" çıkar.\n\nInstagram aramada açıklamadaki kelimelere de bakıyor. İlk cümleye ne sattığını, nerede olduğunu ve kime göre olduğunu yaz.\n\nSon gönderinin ilk satırını yorumlara yaz, birlikte bakalım.\n\n#instagramaçıklaması #instagramseo #küçükişletme #içerikyazarlığı #sosyalmedya",
+      "sources": [],
+      "no": 9,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-14-marka-ismi-kontrol",
+      "kind": "reel",
+      "style": "3d",
+      "format": "liste",
+      "publish_date": "2027-01-14",
+      "title": "Marka ismini seçmeden önce üç kontrol",
+      "files": [
+        "posts/2027-01-14-marka-ismi-kontrol/reel.mp4"
+      ],
+      "cover": "posts/2027-01-14-marka-ismi-kontrol/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "marka",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Marka ismi seçmeden önce üç kontrol:\n1. Alan adı boşta mı?\n2. Instagram'da aynı kullanıcı adı alınmış mı?\n3. Türk Patent'in sitesinde aynı ya da çok benzer bir marka tescilli mi?\n\nBu kontroller birkaç dakika sürer; isim değiştirmek ise logoyu, tabelayı, her şeyi yeniden yapmak demek.\n\nİş kurma hazırlığındaki arkadaşını etiketle.\n\n#markaismi #yeniiş #girişimcilik #marka #küçükişletme",
+      "sources": [],
+      "no": 10,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-16-uc-paket",
+      "kind": "reel",
+      "style": "oyun",
+      "format": "oyun",
+      "publish_date": "2027-01-16",
+      "title": "Neden hep üç paket sunulur?",
+      "files": [
+        "posts/2027-01-16-uc-paket/reel.mp4"
+      ],
+      "cover": "posts/2027-01-16-uc-paket/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "psikoloji",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Fiyat listesinde neden üç paket olmalı? Üç seçenek görünce insanlar çoğu zaman uçlardan kaçıp ortadakine yöneliyor. Buna orta seçenek etkisi deniyor.\n\nEn çok satmak istediğin paketi ortaya koy, üstüne daha kapsamlı bir paket ekle.\n\nSen kaç paketle fiyat veriyorsun? Yorumlara sayıyı yaz.\n\n#fiyatlandırma #paketfiyat #freelance #satış #pazarlamapsikolojisi",
+      "sources": [],
+      "no": 11,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-18-sessiz-test",
+      "kind": "reel",
+      "style": "3d",
+      "format": "3d",
+      "publish_date": "2027-01-18",
+      "title": "Videon sesi kapalı da anlaşılıyor mu?",
+      "files": [
+        "posts/2027-01-18-sessiz-test/reel.mp4"
+      ],
+      "cover": "posts/2027-01-18-sessiz-test/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "platform",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Reels videon sesi kapalı da anlaşılıyor mu? Test: Videonu sessize al, ilk üç saniyeye bak.\n\nAnlaşılmıyorsa üç şey ekle: ilk karede tam cümle bir başlık, konuşmanın altyazısı ve kısa satırlar. Altyazıyı ekranın ortasına koy; alt kısım Instagram'ın kendi yazılarıyla kapanıyor.\n\nTesti yap, sonucu yorumlara yaz: Anlaşıldı mı, anlaşılmadı mı?\n\n#reels #altyazı #videoipuçları #içeriküretimi #instagramreels",
+      "sources": [],
+      "no": 12,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-22-gri-yazi-okunmuyor",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "hangisi",
+      "publish_date": "2027-01-20",
+      "title": "Zarif mi, okunaklı mı?",
+      "files": [
+        "posts/2027-01-22-gri-yazi-okunmuyor/reel.mp4"
+      ],
+      "cover": "posts/2027-01-22-gri-yazi-okunmuyor/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "tasarim",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Tasarımda açık gri ve ince yazı neden okunmaz? Bilgisayarda zarif duran yazı, telefonda güneşin altında kaybolur.\n\nKural: Yazıyla zemin arasında güçlü bir zıtlık olsun; ince yazıyı yalnızca büyük başlıklarda kullan.\n\nGri yazıda ısrar eden müşterine bu videoyu göster.\n\n#okunabilirlik #tasarımipuçları #grafiktasarım #sosyalmedyatasarımı #tipografi",
+      "sources": [],
+      "no": 14,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
+    },
+    {
+      "slug": "2027-01-24-teklif-mesaji",
+      "kind": "reel",
+      "style": "arayuz",
+      "format": "once-sonra",
+      "publish_date": "2027-01-22",
+      "title": "Aynı fiyat, iki teklif",
+      "files": [
+        "posts/2027-01-24-teklif-mesaji/reel.mp4"
+      ],
+      "cover": "posts/2027-01-24-teklif-mesaji/cover.jpg",
+      "cover_tone": "dark",
+      "topic_area": "para",
+      "voice": true,
+      "voice_name": "Roger",
+      "caption": "Aynı fiyat, iki teklif. \"Merhaba, fiyatım 5.000 TL\" yerine dört satır yaz:\n1. Ne yapılacak (örneğin 8 gönderi tasarımı ve açıklamaları)\n2. Teslim tarihi\n3. Kaç revizyon dahil\n4. Ödeme planı (örneğin yarısı başta, yarısı teslimde)\n\nRakam aynı ama ikinci teklif işini bilen birinden geliyor gibi durur ve \"ama bunu da yapacaktın\" tartışmasını baştan bitirir.\n\nTeklifini hâlâ tek satır yazan bir freelancer tanıyorsan, bu şablonu ona gönder.\n\n#teklif #freelance #fiyatlandırma #grafiktasarım #serbestçalışan",
+      "sources": [],
+      "no": 15,
+      "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
+      "status": "queued"
     }
   ],
   "stories": [
@@ -3424,7 +3726,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2026-12-26-fiyat-soran-musteri/voice.mp3",
-      "voice_name": "Ahmet"
+      "voice_name": "Ahmet",
+      "produced": true
     },
     {
       "date": "2026-12-28",
@@ -3439,7 +3742,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2026-12-28-biyografi-hangisi/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2026-12-30",
@@ -3454,7 +3758,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2026-12-30-reel-kapagi-kesiliyor/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-02",
@@ -3469,7 +3774,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-02-yeni-yil-profil-toparla/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-04",
@@ -3484,7 +3790,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-04-bes-hashtag-hakki/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-06",
@@ -3499,7 +3806,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-06-logo-bulanik/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-08",
@@ -3514,7 +3822,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-08-bir-revizyon-daha/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-10",
@@ -3529,7 +3838,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-10-png-mi-jpg-mi/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-12",
@@ -3544,7 +3854,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-12-aciklama-ilk-satir/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-14",
@@ -3559,7 +3870,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-14-marka-ismi-kontrol/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-16",
@@ -3574,7 +3886,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-16-uc-paket/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
       "date": "2027-01-18",
@@ -3589,10 +3902,11 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-18-sessiz-test/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
-      "date": "2027-01-20",
+      "date": "2027-01-24",
       "slug": "2027-01-20-kisa-yaz-deme",
       "no": 13,
       "format": "dm",
@@ -3602,10 +3916,11 @@
       "script": "Yapay zekâya \"kısa yaz\" dedin, yine üç paragraf geldi. Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satırı soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur; düzeltmekle uğraşmazsın.\n\nYapay zekâyla her gün metin yazan birine bu videoyu ilet.",
       "visual_note": "Sohbet ekranı (marka logosu yok, genel yapay zekâ sohbeti): 'kısa yaz' → üç paragraf; sonra ölçülü komut → tek satırlık sonuç. Ölçüler etiket olarak düşer.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "note": "Ece'nin 23 Aralık ses oturumunda bu metin yoktu; ses gelince üretilir."
     },
     {
-      "date": "2027-01-22",
+      "date": "2027-01-20",
       "slug": "2027-01-22-gri-yazi-okunmuyor",
       "no": 14,
       "format": "hangisi",
@@ -3617,10 +3932,11 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-22-gri-yazi-okunmuyor/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     },
     {
-      "date": "2027-01-24",
+      "date": "2027-01-22",
       "slug": "2027-01-24-teklif-mesaji",
       "no": 15,
       "format": "once-sonra",
@@ -3632,7 +3948,8 @@
       "voice_required": true,
       "batch": "2026-12-23 aylık ses oturumu",
       "voice_file": "posts/2027-01-24-teklif-mesaji/voice.mp3",
-      "voice_name": "Roger"
+      "voice_name": "Roger",
+      "produced": true
     }
   ],
   "dropped_reels": [

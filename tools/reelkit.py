@@ -40,7 +40,7 @@ def speech(voice, noise="-35dB", d=0.18):
     return sp, dur
 
 
-WEAK = {"ve", "ya", "ile", "bir", "bu", "şu", "da", "de", "ama", "çünkü", "ki", "ya da", "hem", "o", "en"}
+WEAK = {"ve", "ya", "ile", "bir", "bu", "şu", "da", "de", "ama", "çünkü", "ki", "ya da", "hem", "o", "en", "her", "çoğu", "çok", "daha", "en çok"}
 
 
 def phrases_of(script):

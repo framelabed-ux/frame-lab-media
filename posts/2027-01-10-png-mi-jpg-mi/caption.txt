@@ -1,0 +1,7 @@
+PNG mi, JPG mi? Logon fotoğrafın üstünde beyaz kutuyla çıkıyorsa dosyan JPG. JPG şeffaf zemini desteklemez, boş alanı beyazla doldurur; PNG şeffaf zemini korur.
+
+Kural: Logo, ikon ve üst üste binecek her şey PNG ya da SVG olsun. Fotoğraflar JPG.
+
+Logoyu yanlış dosyayla gönderen müşterilerin varsa bu videoyu onlara gönder.
+
+#png #jpg #logo #grafiktasarım #tasarımipuçları

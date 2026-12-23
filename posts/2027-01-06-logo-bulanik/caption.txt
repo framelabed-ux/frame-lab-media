@@ -1,0 +1,9 @@
+Logo baskıda neden bulanık çıkar? Sorun logoda değil, dosyada.
+
+PNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise her boyutta keskin kalır.
+
+Tasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.
+
+Matbaaya dosya göndermek üzere olan birini etiketle.
+
+#logo #vektör #grafiktasarım #kartvizit #matbaa

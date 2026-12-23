@@ -1,0 +1,11 @@
+Aynı fiyat, iki teklif. "Merhaba, fiyatım 5.000 TL" yerine dört satır yaz:
+1. Ne yapılacak (örneğin 8 gönderi tasarımı ve açıklamaları)
+2. Teslim tarihi
+3. Kaç revizyon dahil
+4. Ödeme planı (örneğin yarısı başta, yarısı teslimde)
+
+Rakam aynı ama ikinci teklif işini bilen birinden geliyor gibi durur ve "ama bunu da yapacaktın" tartışmasını baştan bitirir.
+
+Teklifini hâlâ tek satır yazan bir freelancer tanıyorsan, bu şablonu ona gönder.
+
+#teklif #freelance #fiyatlandırma #grafiktasarım #serbestçalışan
