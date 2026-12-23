@@ -3422,7 +3422,9 @@
       "script": "Mesaj geldi: \"Merhaba, fiyat alabilir miyim?\" Çoğumuz hemen bir rakam yazıp gönderiyoruz. Sonra ya müşteri kaçıyor ya da iş büyüdükçe zarar ediyoruz.\n\nRakamdan önce iki soru sor: Tam olarak ne istiyorsunuz? Ne zamana lazım?\n\nÇünkü sadece logo başka iş, logo, kartvizit ve sosyal medya seti başka iş.\n\nCevapları alınca fiyatı yazılı ver: içinde ne var, kaç revizyon var, teslim ne zaman.\n\nHer hafta bu mesajı alan bir freelancer tanıyorsan, videoyu ona ilet.",
       "visual_note": "Gerçekçi Instagram DM ekranı: müşteri mesajı gelir, yazılıp silinen rakam, sonra iki soru balonu; sonunda üç satırlık yazılı teklif kartı.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2026-12-26-fiyat-soran-musteri/voice.mp3",
+      "voice_name": "Ahmet"
     },
     {
       "date": "2026-12-28",
@@ -3435,7 +3437,9 @@
       "script": "İki profil, iki biyografi. Birincisi: \"Hayalleriniz bizim tutkumuz.\" İkincisi: \"Kızılay'da el yapımı pasta. Siparişler iki gün önceden, DM'den.\"\n\nProfilde birkaç saniye kalan biri hangisini takip eder?\n\nİkincisini. Çünkü üç soruya cevap veriyor: Ne yapıyorsun, nerede ya da kime yapıyorsun, ve şimdi ne yapmam gerekiyor?\n\nKendi biyografine bak. Bu üç sorudan biri eksikse bugün düzelt.\n\nBiyografisi hâlâ \"tutku\" kelimesiyle başlayan bir işletme biliyorsan, bu videoyu ona sessizce gönder.",
       "visual_note": "İki telefon yan yana, iki profil. Ekranda 'Sen hangisini takip ederdin?' 1,5 sn bekleme, sonra doğru olan parlar; üç soru rozeti (Ne? Kime/Nerede? Şimdi ne yapmalıyım?).",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2026-12-28-biyografi-hangisi/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2026-12-30",
@@ -3448,7 +3452,9 @@
       "script": "Reel'ini paylaştın, profiline baktın ve kapaktaki başlığın yarısı kesilmiş. Neden?\n\nInstagram profil ızgarasını artık kare değil, üçe dört oranında gösteriyor. Dikey Reel kapağının üstü ve altı bu yüzden kırpılıyor.\n\nÇözüm basit: Kapaktaki yazıyı ve yüzü ortada tut, üst ve alt kenara önemli hiçbir şey koyma. Kapağı seçerken profil önizlemesine mutlaka bak.\n\nKaydet; bir sonraki kapağında lazım olacak.",
       "visual_note": "Önce/sonra: profil ızgarasında başlığı kesik kapak; 3:4 çerçeve üstüne iner, kırpılan alanlar kırmızıyla görünür; sonra yazı ortada, temiz kapak.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2026-12-30-reel-kapagi-kesiliyor/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-02",
@@ -3461,7 +3467,9 @@
       "script": "Yeni yılda hesabını on dakikada toparla. Üç adım.\n\nBir: Biyografi. Ne yaptığını, kime yaptığını ve sana nasıl ulaşılacağını tek bakışta söylesin.\n\nİki: Sabitlenmiş gönderiler. Profilinin en üstüne üç gönderi sabitleyebilirsin. En çok soru alan hizmetini, en iyi işini ve bir müşteri yorumunu koy.\n\nÜç: Öne çıkanlar. Yeni gelen biri profilini bunlarla tanır. \"Fiyatlar\", \"İşler\", \"Sık sorulanlar\" gibi net isimler ver; eski kampanyaları kaldır.\n\nListeyi kaydet, yılın ilk haftasında maddeleri tek tek işaretle.",
       "visual_note": "Kaydedilecek liste: telefonda profil ekranı; üç madde sırayla işaretlenir (biyografi, sabitlenmiş 3 gönderi, öne çıkanlar). Son karede tam liste kartı, ekran görüntüsü için 2 sn sabit.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-02-yeni-yil-profil-toparla/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-04",
@@ -3474,7 +3482,9 @@
       "script": "Yeni seviye: Hashtag hakkın artık beş. Instagram bir gönderiye en fazla beş hashtag eklemene izin veriyor; otuz tane dizmek tarihe karıştı.\n\nBeş hakkı nasıl kullanmalı? Genel etiketleri bırak. Biri konunu, biri sektörünü, biri şehrini söylesin; kalan ikisi gönderinin kendisine özel olsun.\n\nAsıl iş artık açıklamada: Aranacak kelimeleri ilk cümleye yaz.\n\nHâlâ otuz hashtag kopyalayıp yapıştıran birini tanıyorsan, bu videoyu ona yolla.",
       "visual_note": "Piksel oyun: 30 hashtag'lik yığın patlar, 5 can kalır; her can bir etiket türüne yerleşir (konu, sektör, şehir, gönderiye özel 2). Sonra açıklamanın ilk cümlesi parlar.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-04-bes-hashtag-hakki/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-06",
@@ -3487,7 +3497,9 @@
       "script": "Kartvizitler matbaadan geldi ve logon bulanık mı? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise çizgilerle tanımlanır ve her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nMatbaaya dosya göndermek üzere olan birini etiketle.",
       "visual_note": "3D deney: Kare bir logoyu büyüteçle büyütür; PNG pikselleri kare kare dağılır, vektör çizgileri keskin kalır. Matbaadan gelen kartvizit kutusu açılır.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-06-logo-bulanik/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-08",
@@ -3500,7 +3512,9 @@
       "script": "Mesaj: \"Çok güzel olmuş, sadece küçük bir değişiklik daha.\" Bu, sekizinci küçük değişiklik.\n\nSorun müşteride değil, anlaşmada. Revizyon sayısı yazılmazsa her istek ücretsiz sayılır.\n\nTeklifine bir satır ekle: \"Fiyata iki revizyon dahildir; sonraki her revizyon ayrıca ücretlendirilir.\" Bu cümle iki tarafı da korur, kimse kendini kötü hissetmez.\n\nSekizinci revizyondaki tasarımcı arkadaşını kurtar: Bu videoyu ona gönder.",
       "visual_note": "DM ekranı: aynı mesaj sekizinci kez gelir (sayaç 8); sonra teklif belgesinde tek satır vurgulanır: '2 revizyon dahildir'.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-08-bir-revizyon-daha/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-10",
@@ -3513,7 +3527,9 @@
       "script": "İki logo, aynı renkli fotoğrafın üstünde. Birinin etrafında beyaz bir kutu var, diğeri temiz duruyor. Fark nereden geliyor?\n\nBeyaz kutulu olan JPG. JPG şeffaf zemini desteklemez, boş alanı beyazla doldurur. Temiz duran PNG; şeffaf zemini korur.\n\nKural şu: Logo, ikon ve üst üste binecek her şey PNG ya da SVG olsun. Fotoğraflar JPG.\n\nLogoyu yanlış dosyayla gönderen müşterilerin varsa, bu videoyu onlara gönder; bir daha anlatmak zorunda kalmazsın.",
       "visual_note": "Aynı renkli fotoğraf üstünde iki logo: biri beyaz kutulu, biri temiz. 'Hangisi doğru dosya?' beklemesi, sonra dosya uzantıları etiket olarak düşer; kural kartı.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-10-png-mi-jpg-mi/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-12",
@@ -3526,7 +3542,9 @@
       "script": "Önce: \"Yeni ürünümüz sizlerle!\" Sonra: \"Ankara'da glutensiz doğum günü pastası, siparişler iki gün önceden.\"\n\nİkisi de aynı gönderinin açıklaması. Ama biri aranınca bulunur, diğeri bulunmaz.\n\nInstagram aramada açıklamadaki kelimelere de bakıyor. İnsanların yazacağı kelimeleri ilk cümleye koy: ne sattığını, nerede olduğunu, kime göre olduğunu.\n\nSon gönderinin ilk satırını yorumlara yaz, birlikte bakalım.",
       "visual_note": "Önce/sonra: aynı gönderi, iki açıklama. Arama çubuğuna 'glutensiz pasta Ankara' yazılır; yalnızca ikinci açıklama sonuçlarda çıkar.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-12-aciklama-ilk-satir/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-14",
@@ -3539,7 +3557,9 @@
       "script": "Logoyu yaptırdın, tabelayı astın, sonra o ismin başkasına ait olduğu çıktı. Bunu yaşamamak için isim seçerken üç şeye bak.\n\nBir: Alan adı boşta mı?\n\nİki: Instagram'da aynı kullanıcı adı alınmış mı?\n\nÜç: Türk Patent'in sitesinde marka araştırması yap; aynı ya da çok benzer bir isim tescilli mi?\n\nBu kontroller birkaç dakika sürer. İsim değiştirmek ise logoyu, tabelayı, her şeyi yeniden yapmak demek.\n\nİş kurma hazırlığındaki arkadaşını etiketle; ismi kesinleştirmeden önce izlesin.",
       "visual_note": "Kaydedilecek liste: tabela asılır, üstüne 'Bu isim başkasına ait' damgası; sonra üç kontrol kutusu (alan adı, kullanıcı adı, marka araştırması) sırayla işaretlenir; son karede liste kartı.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-14-marka-ismi-kontrol/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-16",
@@ -3552,7 +3572,9 @@
       "script": "Bölüm iki: Fiyat listesi. Ekranda iki paket var: dört bin ve sekiz bin. Müşteri dört bini seçiyor.\n\nŞimdi üçüncü paketi ekle: on dört bin. Bir anda sekiz bin, makul bir orta seçenek gibi görünüyor.\n\nBuna orta seçenek etkisi deniyor: İnsanlar üç seçenek görünce çoğu zaman uçlardan kaçıp ortadakine yöneliyor.\n\nYani en çok satmak istediğin paketi ortaya koy, üstüne daha kapsamlı bir paket ekle.\n\nSen kaç paketle fiyat veriyorsun? Yorumlara sayıyı yaz.",
       "visual_note": "Piksel oyun 'Bölüm 2: Fiyat listesi': iki paket, müşteri karakteri ucuzu seçer; üçüncü paket düşer, karakter ortadakine yürür. 'Orta seçenek etkisi' rozeti.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-16-uc-paket/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-18",
@@ -3565,7 +3587,9 @@
       "script": "Bu videoyu şu an sesi kapalı izliyor olabilirsin. Peki kendi videon sessizde anlaşılıyor mu?\n\nTest basit: Videonu sessize al, ilk üç saniyeye bak. Ne anlattığın yazıdan da belli mi?\n\nDeğilse üç şey ekle: ilk karede tam cümle bir başlık, konuşmanın altyazısı ve kısa satırlar. Altyazıyı ekranın ortasına koy; alt kısım Instagram'ın kendi yazılarıyla kapanıyor.\n\nTesti yap, sonucu yorumlara yaz: Anlaşıldı mı, anlaşılmadı mı?",
       "visual_note": "3D: Kare'nin önünde dev bir sessiz düğmesi; basılınca sahne susar, ekranda yalnızca yazılar kalır. Altyazı ortaya taşınır, alt bant Instagram arayüzüyle kapanır.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-18-sessiz-test/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-20",
@@ -3591,7 +3615,9 @@
       "script": "Aynı tasarım, iki yazı. Birinde açık gri, ince bir yazı; diğerinde koyu ve kalın. Bilgisayarda zarif duran hangisi? Birincisi. Telefonda okunan hangisi? İkincisi.\n\nPaylaşımlar çoğunlukla telefonda, güneşte, yürürken görülüyor. Açık zemin üstüne açık gri yazı orada kayboluyor.\n\nBasit kural: Yazıyla zemin arasında güçlü bir zıtlık olsun; ince yazıyı yalnızca büyük başlıklarda kullan.\n\nGri yazıda ısrar eden müşterine bu videoyu göster.",
       "visual_note": "Aynı tasarım iki telefonda; telefon güneş altında parlar, açık gri yazı kaybolur. 'Ekranda zarif / telefonda okunur' iki etiket; kural kartı.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-22-gri-yazi-okunmuyor/voice.mp3",
+      "voice_name": "Roger"
     },
     {
       "date": "2027-01-24",
@@ -3604,7 +3630,9 @@
       "script": "Önce: \"Merhaba, fiyatım beş bin lira.\" Sonra: aynı fiyat, dört satırlık bir teklif.\n\nBir: Ne yapılacak; örneğin sekiz gönderi tasarımı ve açıklamaları.\n\nİki: Teslim tarihi.\n\nÜç: Kaç revizyon dahil.\n\nDört: Ödeme planı; örneğin yarısı başta, yarısı teslimde.\n\nRakam aynı ama ikinci mesaj işini bilen birinden geliyor gibi duruyor. Üstelik sonradan \"ama bunu da yapacaktın\" tartışmasını baştan bitiriyor.\n\nTeklifini hâlâ tek satır yazan bir freelancer tanıyorsan, bu şablonu ona gönder.",
       "visual_note": "Önce/sonra: tek satırlık mesaj balonu, sonra dört satırlık teklif kartı satır satır kurulur (kapsam, tarih, revizyon, ödeme). Kaydedilecek şablon olarak son karede sabit kalır.",
       "voice_required": true,
-      "batch": "2026-12-23 aylık ses oturumu"
+      "batch": "2026-12-23 aylık ses oturumu",
+      "voice_file": "posts/2027-01-24-teklif-mesaji/voice.mp3",
+      "voice_name": "Roger"
     }
   ],
   "dropped_reels": [
