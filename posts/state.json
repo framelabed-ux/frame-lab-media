@@ -3963,12 +3963,14 @@
    "cover": "posts/2026-12-31-yilbasi/cover.jpg",
    "cover_tone": "dark",
    "topic_area": "perde arkası",
-   "voice": false,
+   "voice": true,
    "caption": "Bir yıl, aslında binlerce kareden oluşur. Yeni yılın her karesi güzel olsun.\n\nBu videonun her sahnesini yapay zekâyla ürettik; senaryo, kurgu ve müzik de bizden. Markan için de böyle bir video ister misin? DM'den yaz.\n\n#yeniyıl #yapayzeka #aivideo #reklamfilmi #markailetişimi",
    "sources": [],
    "note": "Yılbaşı hipergerçekçi video; sahneler Ece'nin ChatGPT'de ürettiği görsellerden, kurgu/renk/metin/müzik Claude. Yatay ana sürüm yilbasi-yatay.mp4 (portfolyo). Yumuşak hizmet tanıtımı. Ece seslendirme gönderirse sese göre yeniden hizala. Akşam 19:10. | 8 Aralık: Instagram 2 Aralık'tan beri etiketsiz gerçekçi yapay zekâ içeriğini önerilerden çıkarıyor. Bu video hipergerçekçi yapay zekâ üretimi; yayında yapay zekâ etiketi eklenmeli (Windsor bunu desteklemiyorsa Ece uygulamadan ekler ya da kendisi paylaşır).",
-   "status": "Ece seslendirme kaydedecek (23 Aralık); ses gelince sese göre hizala, sonra 31 Aralık için kuyruğa al",
-   "voice_script": "Bir yıl, aslında binlerce kareden oluşur.\nUnuttuğumuz sabahlar, yağmurlu yollar, ilk kez denediğimiz şeyler.\nÇoğunu hiç paylaşmadık. Ama hepsi bizimdi.\nŞimdi sıra yeni karelerde.\nYeni yılın her karesi güzel olsun.\nBu videoyu baştan sona yapay zekâyla biz ürettik. Markan için de üretelim; DM'den yaz."
+   "status": "Sesli sürüm hazır (23 Aralık, Ahmet); Ece'ye yayın zamanı soruldu",
+   "voice_script": "Bir yıl, aslında binlerce kareden oluşur.\nUnuttuğumuz sabahlar, yağmurlu yollar, ilk kez denediğimiz şeyler.\nÇoğunu hiç paylaşmadık. Ama hepsi bizimdi.\nŞimdi sıra yeni karelerde.\nYeni yılın her karesi güzel olsun.\nBu videoyu baştan sona yapay zekâyla biz ürettik. Markan için de üretelim; DM'den yaz.",
+   "voice_file": "posts/2026-12-31-yilbasi/voice.mp3",
+   "voice_name": "Ahmet"
   }
  ]
 }

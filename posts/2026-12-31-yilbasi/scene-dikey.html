@@ -23,7 +23,7 @@ body{width:1080px;height:1920px;background:#0B0B0D;overflow:hidden;font-family:I
 <div id="vp"><div id="stage"><div class="sc" id="s1"><img id="s1f0" src="kareler/s1.jpg"><div id="off"></div></div><div class="sc" id="s2"><img id="s2f0" src="kareler/s2_0.jpg"><img id="s2f1" src="kareler/s2_1.jpg"><img id="s2f2" src="kareler/s2_2.jpg"><img id="s2f3" src="kareler/s2_3.jpg"><img id="s2f4" src="kareler/s2_4.jpg"><img id="s2f5" src="kareler/s2_5.jpg"></div><div class="sc" id="s3"><img id="s3f0" src="kareler/s3_0.jpg"><img id="s3f1" src="kareler/s3_1.jpg"><img id="s3f2" src="kareler/s3_2.jpg"><img id="s3f3" src="kareler/s3_3.jpg"><img id="s3f4" src="kareler/s3_4.jpg"><img id="s3f5" src="kareler/s3_5.jpg"></div><div class="sc" id="s4"><img id="s4f0" src="kareler/s4_0.jpg"><img id="s4f1" src="kareler/s4_1.jpg"><img id="s4f2" src="kareler/s4_2.jpg"><img id="s4f3" src="kareler/s4_3.jpg"><img id="s4f4" src="kareler/s4_4.jpg"><img id="s4f5" src="kareler/s4_5.jpg"></div><div class="sc" id="s5"><img id="s5f0" src="kareler/s5_0.jpg"><img id="s5f1" src="kareler/s5_1.jpg"><img id="s5f2" src="kareler/s5_2.jpg"><img id="s5f3" src="kareler/s5_3.jpg"><img id="s5f4" src="kareler/s5_4.jpg"><img id="s5f5" src="kareler/s5_5.jpg"></div></div></div>
 <canvas id="grain" width="480" height="270"></canvas><div id="vig"></div>
 <div id="cd"></div>
-<div class="sub" id="sb0">Bir yıl, aslında binlerce kareden oluşur.</div><div class="sub" id="sb1">Unuttuğumuz sabahlar, yağmurlu yollar,<br>ilk kez denediğimiz şeyler.</div><div class="sub" id="sb2">Çoğunu hiç paylaşmadık. Ama hepsi bizimdi.</div><div class="sub" id="sb3">Şimdi sıra yeni karelerde.</div><div class="sub" id="sb4">Yeni yılın her karesi güzel olsun.</div>
+<div class="sub" id="sb0">Bir yıl, aslında binlerce kareden oluşur.</div><div class="sub" id="sb1">Unuttuğumuz sabahlar,<br>yağmurlu yollar,</div><div class="sub" id="sb2">ilk kez denediğimiz şeyler.</div><div class="sub" id="sb3">Çoğunu hiç paylaşmadık.<br>Ama hepsi bizimdi.</div><div class="sub" id="sb4">Şimdi sıra yeni karelerde.</div><div class="sub" id="sb5">Yeni yılın her karesi güzel olsun.</div>
 <div id="hd">@frame.labo</div>
 <div id="end"><div id="e1">Bu videoyu baştan sona<br><em>yapay zekâyla</em> biz ürettik.</div><div id="e2">Markan için de üretelim.</div><div id="e3">DM'den yaz</div></div>
 <script>
@@ -31,13 +31,13 @@ const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), E=x=>1-Math.pow(1-cl(x),3), S=x=>{x=cl(x);return x*x*(3-2*x)};
 const win=(t,a,b,fi=.5,fo=.5)=>cl((t-a)/fi)*cl((b-t)/fo);
 const SCN=[['s1', 0.0, 5.6, 1], ['s2', 5.0, 10.4, 6], ['s3', 9.8, 15.4, 6], ['s4', 14.8, 20.4, 6], ['s5', 19.8, 26.6, 6]];
-const SUBS=[[2.3, 5.3], [5.9, 10.1], [10.6, 15.1], [17.4, 20.2], [21.0, 26.1]];
+const SUBS=[[2.25, 5.3], [5.4, 7.95], [8.1, 9.8], [10.55, 13.6], [17.35, 19.3], [21.05, 23.6]];
 const KB={s1:[1.0,1.11,'62% 58%',0,0],s2:[1.03,1.12,'40% 50%',0,0],s3:[1.13,1.0,'50% 45%',0,0],s4:[1.02,1.06,'70% 60%',0,0],s5:[1.0,1.08,'50% 70%',30,-30]};
 // tane: önceden üretilmiş gürültü kareleri
 const G=$('grain'), gx=G.getContext('2d'), NZ=[];
 for(let n=0;n<6;n++){const im=gx.createImageData(480,270);for(let i=0;i<im.data.length;i+=4){const v=Math.random()*255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255;}NZ.push(im);}
-window.DUR=31.0;
-window.SFX=[[0.2,'whoosh'],[15.2,'tick'],[15.9,'tick'],[16.6,'tick'],[26.9,'ding']];
+window.DUR=33.3;
+window.SFX=[[0.2,'whoosh'],[15.2,'tick'],[15.9,'tick'],[16.6,'tick'],[26.4,'ding']];
 window.render=function(t){
   gx.putImageData(NZ[Math.floor(t*30)%6],0,0);
   for(const [id,a,b,n] of SCN){
@@ -60,6 +60,6 @@ window.render=function(t){
   // kapanış kartı
   $('end').style.opacity=cl((t-26.3)/0.6);
   $('e1').style.opacity=cl((t-26.9)/0.5); $('e1').style.transform=`translateY(${(1-E((t-26.9)/0.7))*24}px)`;
-  $('e2').style.opacity=cl((t-28.0)/0.5); $('e3').style.opacity=cl((t-28.6)/0.4); $('e3').style.transform=`scale(${0.8+0.2*E((t-28.6)/0.4)})`;
+  $('e2').style.opacity=cl((t-30.0)/0.5); $('e3').style.opacity=cl((t-31.4)/0.4); $('e3').style.transform=`scale(${0.8+0.2*E((t-31.4)/0.4)})`;
 };
 </script></body></html>

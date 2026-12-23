@@ -11,11 +11,12 @@ scenes=[  # id, start, end, frames, kb
  ("s4",14.8,20.4,[f"s4_{k}" for k in range(6)]),
  ("s5",19.8,26.6,[f"s5_{k}" for k in range(6)]),
 ]
-subs=[(2.3,5.3,"Bir yıl, aslında binlerce kareden oluşur."),
-      (5.9,10.1,"Unuttuğumuz sabahlar, yağmurlu yollar,<br>ilk kez denediğimiz şeyler."),
-      (10.6,15.1,"Çoğunu hiç paylaşmadık. Ama hepsi bizimdi."),
-      (17.4,20.2,"Şimdi sıra yeni karelerde."),
-      (21.0,26.1,"Yeni yılın her karesi güzel olsun.")]
+subs=[(2.25,5.3,"Bir yıl, aslında binlerce kareden oluşur."),   # ses: voice-hizali.wav (23 Aralık, Ahmet)
+      (5.4,7.95,"Unuttuğumuz sabahlar,<br>yağmurlu yollar,"),
+      (8.1,9.8,"ilk kez denediğimiz şeyler."),
+      (10.55,13.6,"Çoğunu hiç paylaşmadık.<br>Ama hepsi bizimdi."),
+      (17.35,19.3,"Şimdi sıra yeni karelerde."),
+      (21.05,23.6,"Yeni yılın her karesi güzel olsun.")]
 sc_html="".join(f'<div class="sc" id="{i}">'+"".join(f'<img id="{i}f{k}" src="kareler/{fr}.jpg">' for k,fr in enumerate(frs))+
    ('<div id="off"></div>' if i=="s1" else '')+'</div>' for i,a,b,frs in scenes)
 sub_html="".join(f'<div class="sub" id="sb{k}">{t}</div>' for k,(a,b,t) in enumerate(subs))
@@ -60,8 +61,8 @@ const KB={{s1:[1.0,1.11,'62% 58%',0,0],s2:[1.03,1.12,'40% 50%',0,0],s3:[1.13,1.0
 // tane: önceden üretilmiş gürültü kareleri
 const G=$('grain'), gx=G.getContext('2d'), NZ=[];
 for(let n=0;n<6;n++){{const im=gx.createImageData(480,270);for(let i=0;i<im.data.length;i+=4){{const v=Math.random()*255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255;}}NZ.push(im);}}
-window.DUR=31.0;
-window.SFX=[[0.2,'whoosh'],[15.2,'tick'],[15.9,'tick'],[16.6,'tick'],[26.9,'ding']];
+window.DUR=33.3;
+window.SFX=[[0.2,'whoosh'],[15.2,'tick'],[15.9,'tick'],[16.6,'tick'],[26.4,'ding']];
 window.render=function(t){{
   gx.putImageData(NZ[Math.floor(t*30)%6],0,0);
   for(const [id,a,b,n] of SCN){{
@@ -84,7 +85,7 @@ window.render=function(t){{
   // kapanış kartı
   $('end').style.opacity=cl((t-26.3)/0.6);
   $('e1').style.opacity=cl((t-26.9)/0.5); $('e1').style.transform=`translateY(${{(1-E((t-26.9)/0.7))*24}}px)`;
-  $('e2').style.opacity=cl((t-28.0)/0.5); $('e3').style.opacity=cl((t-28.6)/0.4); $('e3').style.transform=`scale(${{0.8+0.2*E((t-28.6)/0.4)}})`;
+  $('e2').style.opacity=cl((t-30.0)/0.5); $('e3').style.opacity=cl((t-31.4)/0.4); $('e3').style.transform=`scale(${{0.8+0.2*E((t-31.4)/0.4)}})`;
 }};
 </script></body></html>'''
 open(OUT,"w").write(html)
