@@ -1085,26 +1085,6 @@
   ],
   "queue": [
     {
-      "slug": "2026-12-02-fiyatini-sorana",
-      "kind": "reel",
-      "style": "3d",
-      "publish_date": "2026-12-02",
-      "cover_type": "tipografi",
-      "topic_area": "para",
-      "files": [
-        "posts/2026-12-02-fiyatini-sorana/reel.mp4"
-      ],
-      "cover": "posts/2026-12-02-fiyatini-sorana/cover.jpg",
-      "cover_tone": "dark",
-      "music": "lofi",
-      "caption": "Biri fiyatını sorunca hemen rakam verme.\n\nÖnce iki soru sor:\n1. Ne zamana lazım?\n2. Tam olarak ne istiyorsun?\n\nÇünkü kapsam değişince iş de değişir. Sadece logo ile logo, kartvizit ve sosyal medya setinin fiyatı aynı olmaz. Acil bir teslim de takvimini ve fiyatını etkiler.\n\nCevapları aldıktan sonra fiyatı yazılı ver. Teklifte üç şey olsun:\n✅ Fiyat\n✅ İçinde neler var\n✅ Kaç revizyon var\n\nBöylece iki taraf da neyde anlaştığını bilir ve sonradan sürpriz çıkmaz.\n\nBunu yeni başlayan bir arkadaşına gönder.\n\nDijital dünyadan bir şeyi 30 saniyede çözüyoruz. Sıradaki: Neden hep üç paket sunulur?\n\n#freelance #serbestçalışan #fiyatlandırma #grafiktasarım #teklif",
-      "sources": [
-        "genel tavsiye; istatistik yok"
-      ],
-      "note": "Planlanan konu (planned_reels 2 Aralık). Planda tarz oyundu; sabah gönderisi oyun olduğu için (art arda aynı tarz yasağı) 3D yapıldı. Seslendirme dosyası yok, müzikle. Açık zemin, 0. karede şaşkın 3D Kare + sağdan uçarak gelen 'Fiyatın ne kadar?' balonu + tam cümle kanca; ekranda aynı anda başlık + en fazla iki öğe. | 2 Aralık: Yeni kural, seslendirmesiz Reel yayınlanmaz. Ece sesi gönderirse sese göre yeniden kurulur; gelmezse bir sonraki Reel gününe kayar.",
-      "voice": false
-    },
-    {
       "slug": "2026-12-31-yilbasi",
       "kind": "reel",
       "style": "hipergerçekçi",
@@ -3432,110 +3412,199 @@
       "voice_required": true
     },
     {
-      "date": "2026-12-24",
-      "slug": "2026-12-24-claude-5-6",
-      "style": "ui-telefon",
-      "topic_area": "ai",
-      "title": "Claude Sonnet 5.6 ücretsiz planda: senin için ne değişti?",
-      "script": "Claude'u ücretsiz kullanıyorsan yeni modele zaten geçtin. Anthropic, Sonnet beş nokta altıyı ücretsiz planda varsayılan yaptı.\n\nŞirketin testlerine göre fark üç yerde: Cevaplar daha net. Uzun belgelerdeki hataları daha iyi buluyor. Sunumda istenen düzeltmeleri daha az kaçırıyor.\n\nHemen dene: Bir teklifini yapıştır, hatalarını bulmasını iste.\n\nBunu Claude'la metin yazan arkadaşına gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Marka ismini seçmeden önce neye bakmalısın?",
-      "visual_note": "Seslendirmeli; arayüzle açılış serbest. 0. kare: gerçekçi telefonda genel bir sohbet ekranı, model etiketi '5.5' → '5.6' olarak döner; köşede 3D Kare şaşkın, ekrana bakar. Kaydedilecek liste: 1) Daha net cevaplar 2) Uzun belgelerde hata bulma 3) Sunum düzeltmeleri. Deneme sahnesi: 'eski teklif' metni yapıştırılır, iki satırın altı pembe çizilir. Anthropic/Claude logosu ve gerçek arayüz kopyası yok; genel sohbet kutusu.",
-      "send_test": "Bunu Claude'la metin yazan arkadaşına gönderir.",
-      "sources": [
-        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "https://www.anthropic.com/news",
-        "https://ailookout.news/blog/anthropic-claude-opus-5-6-sonnet-5-6-openai-gpt-6-2-cyber"
-      ],
-      "voice_required": true,
-      "note": "22 Aralık sabah: büyük gelişme (yeni ana model sürümü). Anthropic 21 Aralık'ta Opus 5.6 ve Sonnet 5.6'yı duyurdu: tüm ücretli planlarda ve API'de; ücretsiz planda varsayılan Sonnet 5.6; fiyat 5.5 ile aynı; 21 Aralık–3 Ocak uygun ücretli planlarda iki kata kadar kullanım. Şirket testleri: Sonnet 5.6 daha net cevaplar (erken test edenler), 540 sayfalık denetimde gizli hataların %94'ünü buldu (5.5: %65), 1.048 sunum düzenlemesinin hepsini doğru yaptı (5.5: 44'ünü kaçırdı). Metin 'şirketin testlerine göre' der, rakam okunmaz. Opus 5.6'nın ücretsiz planda olup olmadığı yazmıyor, iddia edilmedi. Türkiye bilgisi yok, iddia edilmedi. Bugünün (22 Aralık) Reel'i YouTube metni Ece'de olduğu için bugüne alınmadı (10 Aralık emsali). Konu dengesi: ardından iki Reel yapay zekâ dışı; marka ismi (26) ve yapay zekâ etiketi (28) yer değiştirdi.",
-      "expires": "2027-01-01"
-    },
-    {
       "date": "2026-12-26",
-      "slug": "2026-12-06-marka-ismi-kontrol",
-      "style": "oyun",
-      "topic_area": "marka",
-      "title": "Marka ismini seçmeden önce 3 kontrol",
-      "script": "Logoyu yaptırdın, tabelayı astın, sonra o ismin başkasına ait olduğu çıktı. Bunu yaşamamak için isim seçerken üç şeye bak.\n\nBir: Alan adı boşta mı?\n\nİki: Instagram'da aynı kullanıcı adı alınmış mı?\n\nÜç: Türk Patent'in sitesinde marka araştırması yap; aynı ya da çok benzer bir isim tescilli mi?\n\nBu üç kontrol birkaç dakikanı alır. Sonradan isim değiştirmek ise logoyu, tabelayı, her şeyi yeniden yapmak demek.\n\nYeni bir iş kurmak üzere olan arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Yapay zekâ görselini etiketsiz paylaşırsan ne olur?",
-      "visual_note": "Oyun tarzı: Kare bir isim tabelasını taşır, üç kontrol kapısından geçer (alan adı, kullanıcı adı, tescil); üçüncü kapıda 'benzer isim var' uyarısı çıkarsa geri dönüp isim değiştirir. Gerçek logo yok.",
-      "sources": [
-        "Doğrulanacak: TÜRKPATENT çevrim içi marka araştırması (turkpatent.gov.tr); üretimden önce açılıp yalnızca doğrulanan ifade kullanılacak, ücret bilgisi yazılmayacak"
-      ],
+      "slug": "2026-12-26-fiyat-soran-musteri",
+      "no": 1,
+      "format": "dm",
+      "style": "arayuz",
+      "topic_area": "para",
+      "title": "Müşteri fiyat sorunca ilk ne yazmalısın?",
+      "script": "Mesaj geldi: \"Merhaba, fiyat alabilir miyim?\" Çoğumuz hemen bir rakam yazıp gönderiyoruz. Sonra ya müşteri kaçıyor ya da iş büyüdükçe zarar ediyoruz.\n\nRakamdan önce iki soru sor: Tam olarak ne istiyorsunuz? Ne zamana lazım?\n\nÇünkü sadece logo başka iş, logo, kartvizit ve sosyal medya seti başka iş.\n\nCevapları alınca fiyatı yazılı ver: içinde ne var, kaç revizyon var, teslim ne zaman.\n\nHer hafta bu mesajı alan bir freelancer tanıyorsan, videoyu ona ilet.",
+      "visual_note": "Gerçekçi Instagram DM ekranı: müşteri mesajı gelir, yazılıp silinen rakam, sonra iki soru balonu; sonunda üç satırlık yazılı teklif kartı.",
       "voice_required": true,
-      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-16 → 2026-12-18. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-22 → 2026-12-24. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-24 → 2026-12-26. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-26 → 2026-12-28. | 22 Aralık: Claude 5.6 24 Aralık'a girdi; konu dengesi için yapay zekâ etiketi Reel'iyle yer değiştirdi: 2026-12-28 → 2026-12-26, 'Sıradaki' cümlesi güncellendi."
+      "batch": "2026-12-23 aylık ses oturumu"
     },
     {
       "date": "2026-12-28",
-      "slug": "2026-12-08-yapay-zeka-etiketi",
-      "style": "ui-telefon",
-      "topic_area": "platform",
-      "title": "Yapay zekâ görselini etiketsiz paylaşırsan ne olur?",
-      "script": "Ürün fotoğrafını yapay zekâyla mı hazırladın? Etiketsiz paylaşırsan Instagram onu yeni kişilere önermeyebilir.\n\nInstagram bu ay kuralı sıkılaştırdı: Gerçek sanılabilecek yapay zekâ görselleri ve videoları etiketsizse önerilerden çıkarılıyor. Bunu tekrarlayan bir hesap ise bütünüyle önerilerden çıkabiliyor.\n\nÇizimler, animasyonlar ve küçük düzeltmeler bu kurala girmiyor.\n\nYapman gereken basit: Paylaşırken yapay zekâ etiketini ekle. Instagram, etiketin erişimi düşürmediğini söylüyor. Uyarı gelirse etiketi ekleyince gönderi yeniden önerilebiliyor.\n\nÜrün fotoğraflarını yapay zekâyla hazırlayan arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Videon sesi kapalı da anlaşılıyor mu?",
-      "visual_note": "Seslendirmeli olduğu için arayüzle açılış serbest: 0. karede gerçekçi telefon, yapay zekâyla üretilmiş parlak bir kupa fotoğrafı akışa düşer, alttaki 'önerilen' oku sönükleşir; Kare köşede şaşırır. Kontrol listesi (ekran görüntüsü için): Gerçekçi mi? → etiket ekle · Çizim/animasyon → gerek yok · Uyarı geldiyse → etiketi ekle ya da inceleme iste. Instagram logosu yok, genel ikonlar.",
-      "send_test": "Bunu ürün fotoğraflarını yapay zekâyla hazırlayan arkadaşına gönderir.",
-      "sources": [
-        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
-        "https://wersm.com/instagram-tightens-enforcement-of-ai-content-labels/",
-        "https://www.meta.com/en-gb/help/artificial-intelligence/1783222608822690/"
-      ],
+      "slug": "2026-12-28-biyografi-hangisi",
+      "no": 2,
+      "format": "hangisi",
+      "style": "arayuz",
+      "topic_area": "marka",
+      "title": "Hangi biyografi takip ettirir?",
+      "script": "İki profil, iki biyografi. Birincisi: \"Hayalleriniz bizim tutkumuz.\" İkincisi: \"Kızılay'da el yapımı pasta. Siparişler iki gün önceden, DM'den.\"\n\nProfilde birkaç saniye kalan biri hangisini takip eder?\n\nİkincisini. Çünkü üç soruya cevap veriyor: Ne yapıyorsun, nerede ya da kime yapıyorsun, ve şimdi ne yapmam gerekiyor?\n\nKendi biyografine bak. Bu üç sorudan biri eksikse bugün düzelt.\n\nBiyografisi hâlâ \"tutku\" kelimesiyle başlayan bir işletme biliyorsan, bu videoyu ona sessizce gönder.",
+      "visual_note": "İki telefon yan yana, iki profil. Ekranda 'Sen hangisini takip ederdin?' 1,5 sn bekleme, sonra doğru olan parlar; üç soru rozeti (Ne? Kime/Nerede? Şimdi ne yapmalıyım?).",
       "voice_required": true,
-      "note": "8 Aralık: 2 Aralık duyurusu, o günden beri görev çalışmadığı için işlenmedi; kitlenin işine doğrudan dokunduğu için bugünün Reel'i yapıldı, diğerleri 2'şer gün kaydı. Etiketin uygulamadaki tam menü adı doğrulanamadı; metin yalnızca 'paylaşırken yapay zekâ etiketini ekle' der. | 8 Aralık akşam: seslendirme ve kuyruk öğesi yoktu, yayınlanmadı; 10 Aralık'a kaydı, sonraki planlar 2'şer gün kaydı. | 9 Aralık: Canva Cora büyük gelişme olarak 10 Aralık'a girdi; bu Reel 12 Aralık'a kaydı (metni aynen geçerli). | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-14 → 2026-12-16. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-18 → 2026-12-20. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-20 → 2026-12-22. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-22 → 2026-12-24. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-24 → 2026-12-26. | 22 Aralık: Claude 5.6 24 Aralık'a girdi; yapay zekâ temalı olduğu için hemen ardından gelmesin diye marka ismiyle yer değiştirdi: 2026-12-26 → 2026-12-28, 'Sıradaki' cümlesi güncellendi."
+      "batch": "2026-12-23 aylık ses oturumu"
     },
     {
       "date": "2026-12-30",
-      "slug": "2026-12-04-sessiz-izleyen",
+      "slug": "2026-12-30-reel-kapagi-kesiliyor",
+      "no": 3,
+      "format": "once-sonra",
+      "style": "arayuz",
+      "topic_area": "platform",
+      "title": "Reel kapağın profilde neden kesiliyor?",
+      "script": "Reel'ini paylaştın, profiline baktın ve kapaktaki başlığın yarısı kesilmiş. Neden?\n\nInstagram profil ızgarasını artık kare değil, üçe dört oranında gösteriyor. Dikey Reel kapağının üstü ve altı bu yüzden kırpılıyor.\n\nÇözüm basit: Kapaktaki yazıyı ve yüzü ortada tut, üst ve alt kenara önemli hiçbir şey koyma. Kapağı seçerken profil önizlemesine mutlaka bak.\n\nKaydet; bir sonraki kapağında lazım olacak.",
+      "visual_note": "Önce/sonra: profil ızgarasında başlığı kesik kapak; 3:4 çerçeve üstüne iner, kırpılan alanlar kırmızıyla görünür; sonra yazı ortada, temiz kapak.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-02",
+      "slug": "2027-01-02-yeni-yil-profil-toparla",
+      "no": 4,
+      "format": "liste",
+      "style": "3d",
+      "topic_area": "platform",
+      "title": "Yeni yılda hesabını 10 dakikada toparla",
+      "script": "Yeni yılda hesabını on dakikada toparla. Üç adım.\n\nBir: Biyografi. Ne yaptığını, kime yaptığını ve sana nasıl ulaşılacağını tek bakışta söylesin.\n\nİki: Sabitlenmiş gönderiler. Profilinin en üstüne üç gönderi sabitleyebilirsin. En çok soru alan hizmetini, en iyi işini ve bir müşteri yorumunu koy.\n\nÜç: Öne çıkanlar. Yeni gelen biri profilini bunlarla tanır. \"Fiyatlar\", \"İşler\", \"Sık sorulanlar\" gibi net isimler ver; eski kampanyaları kaldır.\n\nListeyi kaydet, yılın ilk haftasında maddeleri tek tek işaretle.",
+      "visual_note": "Kaydedilecek liste: telefonda profil ekranı; üç madde sırayla işaretlenir (biyografi, sabitlenmiş 3 gönderi, öne çıkanlar). Son karede tam liste kartı, ekran görüntüsü için 2 sn sabit.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-04",
+      "slug": "2027-01-04-bes-hashtag-hakki",
+      "no": 5,
+      "format": "oyun",
       "style": "oyun",
       "topic_area": "platform",
-      "title": "Videon sesi kapalı da anlaşılıyor mu?",
-      "script": "Videonu sesi kapalı izleyen biri ne anlıyor?\n\nBasit bir test yap: Videonu sessize al ve ilk üç saniyeye bak. Ne anlattığın yazıyla da belli mi?\n\nDeğilse üç şey ekle: ilk karede tam cümle bir başlık, konuşmanın altyazısı ve kısa satırlar. Altyazı ekranın ortasında dursun; alt kısım Instagram'ın yazılarıyla kapanıyor.\n\nVideo çeken bir arkadaşına bunu gönder, testi birlikte yapın.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor?",
-      "visual_note": "Oyun tarzı: Kare bir piksel TV'nin önünde; hoparlör simgesi üstü çizili olunca sahne sessizleşir, Kare'nin sözleri balon yerine altyazı şeridi olarak alttan değil ortadan gelir; 'güvenli alan' kutusu yanıp söner. Instagram logosu yok.",
-      "sources": [
-        "genel tavsiye; kendi verimiz (seslendirmeli/sessiz Reel karşılaştırması, 24 Kasım Reel'i)"
-      ],
+      "title": "Hashtag hakkın artık beş",
+      "script": "Yeni seviye: Hashtag hakkın artık beş. Instagram bir gönderiye en fazla beş hashtag eklemene izin veriyor; otuz tane dizmek tarihe karıştı.\n\nBeş hakkı nasıl kullanmalı? Genel etiketleri bırak. Biri konunu, biri sektörünü, biri şehrini söylesin; kalan ikisi gönderinin kendisine özel olsun.\n\nAsıl iş artık açıklamada: Aranacak kelimeleri ilk cümleye yaz.\n\nHâlâ otuz hashtag kopyalayıp yapıştıran birini tanıyorsan, bu videoyu ona yolla.",
+      "visual_note": "Piksel oyun: 30 hashtag'lik yığın patlar, 5 can kalır; her can bir etiket türüne yerleşir (konu, sektör, şehir, gönderiye özel 2). Sonra açıklamanın ilk cümlesi parlar.",
       "voice_required": true,
-      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-18 → 2026-12-20. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-22 → 2026-12-24. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-24 → 2026-12-26. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-26 → 2026-12-28. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-28 → 2026-12-30."
+      "batch": "2026-12-23 aylık ses oturumu"
     },
     {
-      "date": "2027-01-01",
-      "slug": "2026-12-07-kisa-yaz-deme",
-      "style": "3d",
-      "topic_area": "ai",
-      "title": "Yapay zekâya \"kısa yaz\" demek neden işe yaramıyor?",
-      "script": "Yapay zekâya \"kısa yaz\" diyorsun, yine uzun bir metin geliyor. Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satır soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur, düzeltmekle uğraşmazsın.\n\nYapay zekâyla metin yazan bir arkadaşına bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Neden hep üç paket sunulur?",
-      "visual_note": "3D: Kare'nin önünde uzayan bir metin şeridi; 'kısa yaz' yazınca şerit yine uzun kalır, Kare şaşırır; cetvel/ölçü etiketi ('en fazla 3 cümle') gelince şerit tam ölçüye kesilir.",
-      "sources": [
-        "genel prompt tavsiyesi; istatistik yok"
-      ],
-      "voice_required": true,
-      "note": "10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-20 → 2026-12-22. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-24 → 2026-12-26. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-26 → 2026-12-28. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-28 → 2026-12-30. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2026-12-30 → 2027-01-01."
-    },
-    {
-      "date": "2027-01-03",
-      "slug": "2026-12-03-uc-paket",
-      "style": "3d",
-      "topic_area": "psikoloji",
-      "title": "Neden hep üç paket sunulur? (orta seçenek etkisi)",
-      "script": "Fiyat listen hazır mı? Kaç paket koyduğun, müşterinin hangisini seçeceğini değiştiriyor.\n\nÜç seçenek görünce insanlar çoğu zaman uçlardan kaçıp ortadakine yöneliyor. Buna orta seçenek etkisi deniyor.\n\nO yüzden en çok satmak istediğin paketi ortaya koy. Üstüne daha kapsamlı bir paket ekle; o paket, ortadakini makul gösterir.\n\nFiyat listesini yeni hazırlayan birine bunu gönder.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz. Sıradaki: Logon büyütünce neden bulanıklaşıyor?",
-      "visual_note": "3D: üç 3D fiyat kartı yan yana yükselir; Kare'nin gözü kartlar arasında gidip gelir, ortadaki kart pembe ışıkla öne çıkar; sağdaki kart eklenince orta kart 'mantıklı' görünür. Rakam ya da TL tutarı yazılmaz.",
-      "sources": [
-        "Doğrulanacak: orta seçenek / uzlaşma etkisi (Simonson 1989, Journal of Consumer Research) ve Dan Ariely, Predictably Irrational (2008); üretimden önce kaynak açılıp yalnızca doğrulanan ifade kullanılacak, rakam yok"
-      ],
-      "voice_required": true,
-      "note": "8 Aralık: 4 Aralık'ta seslendirme gelmediği ve görev çalışmadığı için üretilmedi; 16 Aralık'a alındı. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-22 → 2026-12-24. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-26 → 2026-12-28. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-28 → 2026-12-30. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2026-12-30 → 2027-01-01. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2027-01-01 → 2027-01-03."
-    },
-    {
-      "date": "2027-01-05",
-      "slug": "2026-12-05-logo-bulanik",
+      "date": "2027-01-06",
+      "slug": "2027-01-06-logo-bulanik",
+      "no": 6,
+      "format": "3d",
       "style": "3d",
       "topic_area": "tasarim",
-      "title": "Logon büyütünce neden bulanıklaşıyor? (vektör ve piksel)",
-      "script": "Kartvizitler matbaadan geldi ve logon bulanık mı çıktı? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise çizgilerle tanımlanır ve her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nLogosunu matbaaya göndermek üzere olan birini etiketle.\n\nDijital dünyadan bir şeyi otuz saniyede çözüyoruz.",
-      "visual_note": "3D: Kare elinde küçük bir logo kartı tutar; kart büyüdükçe kenarları piksellenir (sorun); ikinci denemede vektör kart büyür ve keskin kalır; 'PNG' ve 'SVG' etiketleri. Gerçek marka logosu yok.",
-      "sources": [
-        "genel teknik bilgi (raster/vektör); istatistik yok"
-      ],
+      "title": "Logon büyütünce neden bulanıklaşıyor?",
+      "script": "Kartvizitler matbaadan geldi ve logon bulanık mı? Sorun logoda değil, dosyada.\n\nPNG ve JPG piksellerden oluşur; büyüttükçe kenarlar tırtıklanır. SVG, AI ya da vektör PDF dosyaları ise çizgilerle tanımlanır ve her boyutta keskin kalır.\n\nTasarımcından logonu mutlaka vektör dosya olarak iste. Tasarımcıysan teslim klasörüne vektör dosyayı da koy.\n\nMatbaaya dosya göndermek üzere olan birini etiketle.",
+      "visual_note": "3D deney: Kare bir logoyu büyüteçle büyütür; PNG pikselleri kare kare dağılır, vektör çizgileri keskin kalır. Matbaadan gelen kartvizit kutusu açılır.",
       "voice_required": true,
-      "note": "8 Aralık: 6 Aralık'ta üretilmedi; 18 Aralık'a alındı. Kapanıştaki 'Sıradaki' konusu plan uzayınca eklenecek. | 10 Aralık: YouTube dinamik kapak Reel'i 12 Aralık'a girdi; 2026-12-24 → 2026-12-26. | 12 Aralık akşam: Nano Banana 3 Reel'i 14 Aralık'a kaydı; 2026-12-28 → 2026-12-30. | 14 Aralık akşam: Nano Banana 3 Reel'i 16 Aralık'a kaydı; 2026-12-30 → 2027-01-01. | 16 Aralık akşam: Nano Banana 3 Reel'i 18 Aralık'a kaydı; 2027-01-01 → 2027-01-03. | 18 Aralık akşam: Nano Banana 3 Reel'i 20 Aralık'a kaydı; 2027-01-03 → 2027-01-05."
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-08",
+      "slug": "2027-01-08-bir-revizyon-daha",
+      "no": 7,
+      "format": "dm",
+      "style": "arayuz",
+      "topic_area": "para",
+      "title": "'Sadece küçük bir değişiklik daha'",
+      "script": "Mesaj: \"Çok güzel olmuş, sadece küçük bir değişiklik daha.\" Bu, sekizinci küçük değişiklik.\n\nSorun müşteride değil, anlaşmada. Revizyon sayısı yazılmazsa her istek ücretsiz sayılır.\n\nTeklifine bir satır ekle: \"Fiyata iki revizyon dahildir; sonraki her revizyon ayrıca ücretlendirilir.\" Bu cümle iki tarafı da korur, kimse kendini kötü hissetmez.\n\nSekizinci revizyondaki tasarımcı arkadaşını kurtar: Bu videoyu ona gönder.",
+      "visual_note": "DM ekranı: aynı mesaj sekizinci kez gelir (sayaç 8); sonra teklif belgesinde tek satır vurgulanır: '2 revizyon dahildir'.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-10",
+      "slug": "2027-01-10-png-mi-jpg-mi",
+      "no": 8,
+      "format": "hangisi",
+      "style": "arayuz",
+      "topic_area": "tasarim",
+      "title": "PNG mi, JPG mi?",
+      "script": "İki logo, aynı renkli fotoğrafın üstünde. Birinin etrafında beyaz bir kutu var, diğeri temiz duruyor. Fark nereden geliyor?\n\nBeyaz kutulu olan JPG. JPG şeffaf zemini desteklemez, boş alanı beyazla doldurur. Temiz duran PNG; şeffaf zemini korur.\n\nKural şu: Logo, ikon ve üst üste binecek her şey PNG ya da SVG olsun. Fotoğraflar JPG.\n\nLogoyu yanlış dosyayla gönderen müşterilerin varsa, bu videoyu onlara gönder; bir daha anlatmak zorunda kalmazsın.",
+      "visual_note": "Aynı renkli fotoğraf üstünde iki logo: biri beyaz kutulu, biri temiz. 'Hangisi doğru dosya?' beklemesi, sonra dosya uzantıları etiket olarak düşer; kural kartı.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-12",
+      "slug": "2027-01-12-aciklama-ilk-satir",
+      "no": 9,
+      "format": "once-sonra",
+      "style": "arayuz",
+      "topic_area": "platform",
+      "title": "Açıklamanın ilk satırı aranınca bulunuyor mu?",
+      "script": "Önce: \"Yeni ürünümüz sizlerle!\" Sonra: \"Ankara'da glutensiz doğum günü pastası, siparişler iki gün önceden.\"\n\nİkisi de aynı gönderinin açıklaması. Ama biri aranınca bulunur, diğeri bulunmaz.\n\nInstagram aramada açıklamadaki kelimelere de bakıyor. İnsanların yazacağı kelimeleri ilk cümleye koy: ne sattığını, nerede olduğunu, kime göre olduğunu.\n\nSon gönderinin ilk satırını yorumlara yaz, birlikte bakalım.",
+      "visual_note": "Önce/sonra: aynı gönderi, iki açıklama. Arama çubuğuna 'glutensiz pasta Ankara' yazılır; yalnızca ikinci açıklama sonuçlarda çıkar.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-14",
+      "slug": "2027-01-14-marka-ismi-kontrol",
+      "no": 10,
+      "format": "liste",
+      "style": "3d",
+      "topic_area": "marka",
+      "title": "Marka ismini seçmeden önce üç kontrol",
+      "script": "Logoyu yaptırdın, tabelayı astın, sonra o ismin başkasına ait olduğu çıktı. Bunu yaşamamak için isim seçerken üç şeye bak.\n\nBir: Alan adı boşta mı?\n\nİki: Instagram'da aynı kullanıcı adı alınmış mı?\n\nÜç: Türk Patent'in sitesinde marka araştırması yap; aynı ya da çok benzer bir isim tescilli mi?\n\nBu kontroller birkaç dakika sürer. İsim değiştirmek ise logoyu, tabelayı, her şeyi yeniden yapmak demek.\n\nİş kurma hazırlığındaki arkadaşını etiketle; ismi kesinleştirmeden önce izlesin.",
+      "visual_note": "Kaydedilecek liste: tabela asılır, üstüne 'Bu isim başkasına ait' damgası; sonra üç kontrol kutusu (alan adı, kullanıcı adı, marka araştırması) sırayla işaretlenir; son karede liste kartı.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-16",
+      "slug": "2027-01-16-uc-paket",
+      "no": 11,
+      "format": "oyun",
+      "style": "oyun",
+      "topic_area": "psikoloji",
+      "title": "Neden hep üç paket sunulur?",
+      "script": "Bölüm iki: Fiyat listesi. Ekranda iki paket var: dört bin ve sekiz bin. Müşteri dört bini seçiyor.\n\nŞimdi üçüncü paketi ekle: on dört bin. Bir anda sekiz bin, makul bir orta seçenek gibi görünüyor.\n\nBuna orta seçenek etkisi deniyor: İnsanlar üç seçenek görünce çoğu zaman uçlardan kaçıp ortadakine yöneliyor.\n\nYani en çok satmak istediğin paketi ortaya koy, üstüne daha kapsamlı bir paket ekle.\n\nSen kaç paketle fiyat veriyorsun? Yorumlara sayıyı yaz.",
+      "visual_note": "Piksel oyun 'Bölüm 2: Fiyat listesi': iki paket, müşteri karakteri ucuzu seçer; üçüncü paket düşer, karakter ortadakine yürür. 'Orta seçenek etkisi' rozeti.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-18",
+      "slug": "2027-01-18-sessiz-test",
+      "no": 12,
+      "format": "3d",
+      "style": "3d",
+      "topic_area": "platform",
+      "title": "Videon sesi kapalı da anlaşılıyor mu?",
+      "script": "Bu videoyu şu an sesi kapalı izliyor olabilirsin. Peki kendi videon sessizde anlaşılıyor mu?\n\nTest basit: Videonu sessize al, ilk üç saniyeye bak. Ne anlattığın yazıdan da belli mi?\n\nDeğilse üç şey ekle: ilk karede tam cümle bir başlık, konuşmanın altyazısı ve kısa satırlar. Altyazıyı ekranın ortasına koy; alt kısım Instagram'ın kendi yazılarıyla kapanıyor.\n\nTesti yap, sonucu yorumlara yaz: Anlaşıldı mı, anlaşılmadı mı?",
+      "visual_note": "3D: Kare'nin önünde dev bir sessiz düğmesi; basılınca sahne susar, ekranda yalnızca yazılar kalır. Altyazı ortaya taşınır, alt bant Instagram arayüzüyle kapanır.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-20",
+      "slug": "2027-01-20-kisa-yaz-deme",
+      "no": 13,
+      "format": "dm",
+      "style": "arayuz",
+      "topic_area": "ai",
+      "title": "Yapay zekâya 'kısa yaz' demek neden işe yaramıyor?",
+      "script": "Yapay zekâya \"kısa yaz\" dedin, yine üç paragraf geldi. Çünkü kısa, herkes için farklı.\n\nBunun yerine ölçü ver: \"En fazla üç cümle.\" \"Elli kelimeyi geçmesin.\" \"Instagram açıklaması olsun, ilk satırı soru olsun.\"\n\nÖlçü verince sonuç tahmin edilebilir olur; düzeltmekle uğraşmazsın.\n\nYapay zekâyla her gün metin yazan birine bu videoyu ilet.",
+      "visual_note": "Sohbet ekranı (marka logosu yok, genel yapay zekâ sohbeti): 'kısa yaz' → üç paragraf; sonra ölçülü komut → tek satırlık sonuç. Ölçüler etiket olarak düşer.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-22",
+      "slug": "2027-01-22-gri-yazi-okunmuyor",
+      "no": 14,
+      "format": "hangisi",
+      "style": "arayuz",
+      "topic_area": "tasarim",
+      "title": "Zarif mi, okunaklı mı?",
+      "script": "Aynı tasarım, iki yazı. Birinde açık gri, ince bir yazı; diğerinde koyu ve kalın. Bilgisayarda zarif duran hangisi? Birincisi. Telefonda okunan hangisi? İkincisi.\n\nPaylaşımlar çoğunlukla telefonda, güneşte, yürürken görülüyor. Açık zemin üstüne açık gri yazı orada kayboluyor.\n\nBasit kural: Yazıyla zemin arasında güçlü bir zıtlık olsun; ince yazıyı yalnızca büyük başlıklarda kullan.\n\nGri yazıda ısrar eden müşterine bu videoyu göster.",
+      "visual_note": "Aynı tasarım iki telefonda; telefon güneş altında parlar, açık gri yazı kaybolur. 'Ekranda zarif / telefonda okunur' iki etiket; kural kartı.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
+    },
+    {
+      "date": "2027-01-24",
+      "slug": "2027-01-24-teklif-mesaji",
+      "no": 15,
+      "format": "once-sonra",
+      "style": "arayuz",
+      "topic_area": "para",
+      "title": "Aynı fiyat, iki teklif",
+      "script": "Önce: \"Merhaba, fiyatım beş bin lira.\" Sonra: aynı fiyat, dört satırlık bir teklif.\n\nBir: Ne yapılacak; örneğin sekiz gönderi tasarımı ve açıklamaları.\n\nİki: Teslim tarihi.\n\nÜç: Kaç revizyon dahil.\n\nDört: Ödeme planı; örneğin yarısı başta, yarısı teslimde.\n\nRakam aynı ama ikinci mesaj işini bilen birinden geliyor gibi duruyor. Üstelik sonradan \"ama bunu da yapacaktın\" tartışmasını baştan bitiriyor.\n\nTeklifini hâlâ tek satır yazan bir freelancer tanıyorsan, bu şablonu ona gönder.",
+      "visual_note": "Önce/sonra: tek satırlık mesaj balonu, sonra dört satırlık teklif kartı satır satır kurulur (kapsam, tarih, revizyon, ödeme). Kaydedilecek şablon olarak son karede sabit kalır.",
+      "voice_required": true,
+      "batch": "2026-12-23 aylık ses oturumu"
     }
   ],
   "dropped_reels": [
