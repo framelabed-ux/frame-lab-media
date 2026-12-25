@@ -2467,6 +2467,28 @@
     "https://ailookout.news/blog/anthropic-claude-opus-5-6-sonnet-5-6-openai-gpt-6-2-cyber"
    ],
    "note": "Büyük gelişme ölçütünü karşılıyor (yeni ana model). planned_reels 24 Aralık. OpenAI modelleri genel kullanıcıya açık değil, kitleye dokunmuyor."
+  },
+  {
+   "key": "chatgpt-ses-uretimi",
+   "topic": "OpenAI, ChatGPT ve Codex'e ses üretimi ekledi (23 Aralık 2026): metinden ses efekti, ortam sesi, fon müziği ve verilen metinden konuşma; ücretli planlar (Go'dan itibaren), web ve masaüstü; şarkı/söz, sanatçı taklidi ve ses klonlama yok",
+   "found": "2026-12-25",
+   "big": false,
+   "note": "Ana model değil, platform özelliği değil; Lyria 4 ve GPT-Live-1.2 gibi big:false. Reel müziği/efekti açısıyla 'kendi işinde' konusu olabilir; ticari kullanım şartları doğrulanmadı.",
+   "sources": [
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "https://deploymentsafety.openai.com/sound",
+    "https://www.bottlerocketcontent.com/openai-sound-generation-chatgpt-codex-effects-ambience-music-speech-what-it-does/"
+   ]
+  },
+  {
+   "key": "grok-4-8-duyuru",
+   "topic": "Musk, Grok 4.8'in 1,8 trilyon parametreli 'looped' model olacağını ve betanın Noel'den hemen sonra geleceğini söyledi (24 Aralık 2026, X)",
+   "found": "2026-12-25",
+   "big": false,
+   "note": "Henüz yayınlanmadı; beta çıkarsa ana model sürümü olarak yeniden değerlendir.",
+   "sources": [
+    "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/"
+   ]
   }
  ],
  "scheduled": [],
