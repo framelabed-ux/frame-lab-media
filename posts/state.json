@@ -1999,6 +1999,20 @@
    "sources": [
     "Instagram istatistiklerinde en çok etkileşim alan içerik filtresi ve gönderi bazında kaydetme/paylaşım dökümü: blog.hubspot.com/marketing/how-to-use-instagram-insights; örnek başlıklar uydurma, rakam yok"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "slug": "2026-12-26-story",
+   "file": "posts/2026-12-26-story/story.jpg",
+   "media_id": "17961532140310551",
+   "published": true,
+   "layout": "compare",
+   "style": "3d",
+   "topic_area": "para",
+   "about": "Müşteri ilişkisi ipucu: 'Müşterine yılbaşı mesajı mı atacaksın?' İki kart: ✕ HERKESE AYNI 'Mutlu yıllar!' (Toplu mesaj gibi okunur.) / ✓ KİŞİYE ÖZEL 'Selin Hanım, bu yıl kafenizin menüsünü birlikte yeniledik. Ocakta yeni sezon fotoğrafları için de buradayım. Mutlu yıllar!' (Hatırlanır ve yeni işe kapı açar.). 'İyi mesajın üç parçası:' 1 Adıyla başla. 2 Birlikte yaptığınız işi hatırlat. 3 Bir sonraki adımı söyle. (pembe). 3D mutlu Kare. CTA 'İlk kime atacaksın? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
+   "sources": [
+    "genel müşteri iletişimi tavsiyesi; rakam ya da iddia yok; Selin Hanım ve kafe uydurma örnek"
+   ]
   }
  ],
  "replied_comments": [
@@ -3623,6 +3637,27 @@
    },
    "note": "Windsor 7 günlük sorgu (19–25 Aralık): yalnızca 24 Aralık Reel'i (fiyat soran müşteri, seslendirmeli, dm), yayından ~14 saat sonra 182 erişim, skip %64,3, ort. izlenme 7,4 sn, 0 paylaşım, 2 kaydetme. Takipçi 8 → 8. Kuyrukta 14 seslendirmeli Reel (26 Aralık – 20 Ocak); 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (23–25 Aralık): büyük gelişme yok (GLM-5.4, Tencent Hy4.1 flash gibi kitleyle ilgisiz model sürümleri; platform ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18153883195585015). Akşam: bugün tarihli kuyruk öğesi yok, Reel yayınlanmadı; ilk seslendirmeli Reel 26 Aralık. Yeni yorum yok (Windsor ücretsiz plan yalnızca son 30 günde yayınlanan gönderilerin yorumlarını veriyor; 26 Kasım – 25 Aralık sorgusu boş).",
    "lesson": "22 günlük aradan sonra ilk seslendirmeli Reel, sessiz Reel'lerin (100–290 erişim, skip %80+, 2 sn) çok üstünde tutuyor: skip %64, 7,4 sn, 2 kaydetme; ama paylaşım 0 ve erişim henüz test havuzunda. Gönderme/erişim hedefi (%1) tutmadı."
+  },
+  {
+   "date": "2026-12-26",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18111938491973441",
+    "slug": "2026-12-26-fiyat-soran-musteri",
+    "kind": "reel",
+    "format": "dm",
+    "published": "2026-12-24T18:42:56+0000",
+    "reach": 211,
+    "views": 233,
+    "skip_rate": 0.627,
+    "avg_watch_s": 7.3,
+    "shares": 0,
+    "saved": 3,
+    "likes": 1,
+    "comments": 0
+   },
+   "note": "Windsor 7 günlük sorgu (20–26 Aralık): yalnızca 24 Aralık Reel'i (fiyat soran müşteri, seslendirmeli, dm); ~38 saatte 211 erişim (dün 182), skip %62,7, ort. izlenme 7,3 sn, 0 paylaşım, 3 kaydetme. Takipçi 8 → 8. Kuyrukta 14 seslendirmeli Reel (26 Aralık – 20 Ocak); bugün 19:10 'Hangi biyografi takip ettirir?' (hangisi). 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (24–26 Aralık): büyük gelişme yok (Grok 4.8 betası henüz çıkmadı; Instagram 90 dakikalık video testi Ekim'den, yeni değil; platform ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (17961532140310551).",
+   "lesson": "Erişim ikinci günde yavaş büyüyor (182 → 211) ama test havuzunu aşmadı; kaydetme 3'e çıktı, paylaşım hâlâ 0. Gönderme/erişim hedefi (%1) tutmadı."
   }
  ],
  "planned_reels": [
