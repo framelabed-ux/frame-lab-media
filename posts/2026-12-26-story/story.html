@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0D;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(55% 35% at 50% 52%,#1c2410 0%,#0B0B0D 72%)}
+.tag{position:absolute;top:210px;left:0;right:0;text-align:center;font:800 34px Inter;letter-spacing:.08em;color:#C6F24E}
+h1{position:absolute;left:60px;right:60px;top:268px;text-align:center;font:800 88px/1.05 "Inter Display",Inter;letter-spacing:-3px}
+h1 em{font-style:normal;color:#C6F24E}
+.card{position:absolute;left:90px;right:90px;border-radius:40px;padding:34px 40px}
+.bad{top:540px;background:#17171B;border:3px solid #2C2C33}
+.good{top:860px;background:#17171B;border:3px solid #C6F24E}
+.lab{font:800 30px Inter;letter-spacing:.06em}
+.bad .lab{color:#FF2E93}.good .lab{color:#C6F24E}
+.bub{display:inline-block;margin-top:22px;padding:22px 30px;border-radius:30px 30px 30px 8px;background:#2A2A31;font:500 38px/1.32 Inter;color:#fff}
+.good .bub{background:#26301A}
+.note{margin-top:20px;font:600 30px Inter;color:#9a99a3}
+.steps{position:absolute;left:90px;right:300px;top:1330px}
+.steps .h{font:800 38px Inter;color:#fff;margin-bottom:16px}
+.st{display:flex;align-items:center;gap:22px;margin-top:14px;font:600 36px Inter;color:#E9E7E0}
+.st i{font-style:normal;flex:none;width:58px;height:58px;border-radius:50%;background:#C6F24E;color:#111114;font:800 32px Inter;display:flex;align-items:center;justify-content:center}
+.st.p i{background:#FF2E93;color:#fff}
+#kare{position:absolute;left:780px;top:1300px;width:270px;height:270px;mix-blend-mode:lighten}
+.cta{position:absolute;left:50%;top:1640px;transform:translateX(-50%);white-space:nowrap;background:#FF2E93;color:#fff;font:800 42px Inter;padding:26px 46px;border-radius:60px}
+</style></head><body>
+<div id="bg"></div>
+<div class="tag">MÜŞTERİ</div>
+<h1>Müşterine <em>yılbaşı<br>mesajı</em> mı atacaksın?</h1>
+<div class="card bad">
+  <div class="lab">✕ HERKESE AYNI</div>
+  <div class="bub">Mutlu yıllar!</div>
+  <div class="note">Toplu mesaj gibi okunur.</div>
+</div>
+<div class="card good">
+  <div class="lab">✓ KİŞİYE ÖZEL</div>
+  <div class="bub">Selin Hanım, bu yıl kafenizin menüsünü birlikte yeniledik. Ocakta yeni sezon fotoğrafları için de buradayım. Mutlu&nbsp;yıllar!</div>
+  <div class="note">Hatırlanır ve yeni işe kapı açar.</div>
+</div>
+<div class="steps">
+  <div class="h">İyi mesajın üç parçası:</div>
+  <div class="st"><i>1</i>Adıyla başla.</div>
+  <div class="st"><i>2</i>Birlikte yaptığınız işi hatırlat.</div>
+  <div class="st p"><i>3</i>Bir sonraki adımı söyle.</div>
+</div>
+<img id="kare" src="kare.png">
+<div class="cta">İlk kime atacaksın? DM'den yaz</div>
+</body></html>
