@@ -5,6 +5,10 @@ import reelkit as rk
 st = json.load(open(os.path.join(D, "..", "state.json")))
 R = [r for r in st["planned_reels"] if r.get("no") == 2][0]
 A = rk.align(os.path.join(D, "voice.mp3"), R["script"]); K = rk.kare_imgs()
+# yazım: "ve"den önce virgül konmaz (altyazı öbeği virgülle bitip sonraki "ve" ile başlıyorsa virgülü kaldır)
+for i in range(len(A["caps"]) - 1):
+    if A["caps"][i]["text"].endswith(",") and A["caps"][i + 1]["text"].lower().startswith("ve "):
+        A["caps"][i]["text"] = A["caps"][i]["text"][:-1]
 css = """
 .pf{position:absolute;top:430px;width:470px;height:760px;border-radius:44px;background:#fff;color:#111;box-shadow:0 40px 90px rgba(0,0,0,.6);padding:40px 34px;opacity:0}
 .pav{width:120px;height:120px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:56px}
