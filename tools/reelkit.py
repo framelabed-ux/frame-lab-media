@@ -153,7 +153,7 @@ const E=x=>1-Math.pow(1-cl(x),3), S=x=>{x=cl(x);return x*x*(3-2*x)};
 const Bk=x=>{x=cl(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const win=(t,a,b,fi=.35,fo=.35)=>cl((t-a)/fi)*cl((b-t)/fo);
 function st(id,o,x=0,y=0,s=1,r=0,extra=''){const e=$(id);if(!e)return;e.style.opacity=o;e.style.transform=`${extra} translate(${x}px,${y}px) scale(${s}) rotate(${r}deg)`;}
-function hd(id,t,a,b){const v=win(t,a,b,.35,.3);st(id,v,0,(1-E((t-a)/.5))*40);}
+function hd(id,t,a,b){const v=a<=0?cl((b-t)/.3):win(t,a,b,.35,.3);st(id,v,0,a<=0?0:(1-E((t-a)/.5))*40);} // a<=0: ilk kanca 0. karede tam görünür (haftalık gelişim 26 Aralık)
 function kare(id,t,face,x,y,s=1){const e=$(id);e.style.opacity=1;
   const bob=Math.sin(t*2.4)*10, tilt=Math.sin(t*1.3)*5;
   e.style.transform=`translate(${x-150}px,${y-150+bob}px) scale(${s}) rotate(${tilt}deg)`;

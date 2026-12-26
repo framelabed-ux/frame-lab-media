@@ -2629,6 +2629,25 @@
     "ses dosyası için mp3 şartı kalktı",
     "gündem Reel'lerine expires"
    ]
+  },
+  {
+   "week_end": "2026-12-26",
+   "range": "2026-12-20..2026-12-26",
+   "followers": 8,
+   "followers_prev": 9,
+   "followers_change": -1,
+   "note": "Windsor last_7dT (force_refresh yok): tek feed medyası 24 Aralık Reel'i (fiyat soran müşteri, dm, ElevenLabs sesi 'Ahmet', 21:42'de, 22 günlük aradan sonra), ~40 saatlik veri. Takipçi 19 Aralık'ta 9, 24 Aralık'tan beri 8.",
+   "posts": 1,
+   "views": 233,
+   "reach": 211,
+   "best": "18111938491973441 (tek gönderi: erişim 211, izlenme 233, skip %62,7, ort. 7,3 sn / 34,8 sn, 3 kaydetme = %1,4 kaydetme/erişim, 0 paylaşım, 1 beğeni, 0 yorum)",
+   "worst": "aynı gönderi (karşılaştırılacak ikinci gönderi yok)",
+   "shares_per_reach_max": "%0 (hedef %1 tutmadı)",
+   "changes": [
+    "AI seslendirme etiketi birincil kaynakla doğrulandı, Ece'ye karar soruldu",
+    "0. kare kontrolü + reelkit hd() düzeltmesi",
+    "gönderme ipucu hapı 3–8. saniyede"
+   ]
   }
  ],
  "daily_metrics": [
