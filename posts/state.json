@@ -1104,9 +1104,7 @@
    "status": "published",
    "media_id": "18111938491973441",
    "published_at": "2026-12-24T21:4x+03:00 (Ece istedi, 26 Aralık planı öne alındı)"
-  }
- ],
- "queue": [
+  },
   {
    "slug": "2026-12-28-biyografi-hangisi",
    "kind": "reel",
@@ -1125,9 +1123,14 @@
    "caption": "Instagram biyografisi nasıl yazılır? Profilde birkaç saniye kalan biri üç sorunun cevabını arıyor:\nNe yapıyorsun?\nNerede ya da kime yapıyorsun?\nŞimdi ne yapmam gerekiyor?\n\n\"Hayalleriniz bizim tutkumuz\" bu soruların hiçbirine cevap vermiyor. Kendi biyografine bak; eksik olanı bugün düzelt.\n\nBiyografisi hâlâ \"tutku\" kelimesiyle başlayan bir işletme biliyorsan, bu videoyu ona sessizce gönder.\n\n#instagrambiyografi #küçükişletme #sosyalmedya #instagramipuçları #markailetişimi",
    "sources": [],
    "no": 2,
-   "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10.",
-   "status": "queued"
-  },
+   "note": "Ece'nin 23 Aralık aylık ses oturumundan; Claude 23 Aralık'ta üretti (tools/reelkit.py, sahne doğrudan ses zamanında, senkron altyazı). Akşam 19:10. 26 Aralık akşam görevi: altyazıda 've' öncesi virgül kaldırıldı, yeniden render (0. kare artık başlıklı), Windsor ile yayınlandı.",
+   "status": "published",
+   "media_id": "18149558212585675",
+   "published_at": "2026-12-26T19:12+03:00",
+   "date": "2026-12-26"
+  }
+ ],
+ "queue": [
   {
    "slug": "2026-12-30-reel-kapagi-kesiliyor",
    "kind": "reel",
