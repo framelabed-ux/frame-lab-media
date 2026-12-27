@@ -2016,6 +2016,20 @@
    "sources": [
     "genel müşteri iletişimi tavsiyesi; rakam ya da iddia yok; Selin Hanım ve kafe uydurma örnek"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "slug": "2026-12-27-story",
+   "file": "posts/2026-12-27-story/story.jpg",
+   "media_id": "18120652196012558",
+   "published": true,
+   "layout": "poster",
+   "style": "3d",
+   "topic_area": "tasarim",
+   "about": "Tasarım ipucu: 'Yılbaşı kampanyan için görsel mi hazırlıyorsun?' Krem afiş maketi (KAHVE DURAĞI, %20 İNDİRİM, lime kutuda '5 Ocak'a kadar', küçük 'Siparişler DM'den'); yanında yazı sırası: 1 En büyük yazı: teklif, 2 Sonra: son tarih, 3 En küçük: nasıl alınır (pembe). 'Üç saniyede okunmuyorsa yazıyı azalt.' 3D Kare (goz). CTA 'Kampanyan ne olacak? DM'den yaz'. Öne çıkan önerisi: Tasarım.",
+   "sources": [
+    "genel görsel hiyerarşi tavsiyesi; rakam ya da iddia yok; Kahve Durağı ve %20 uydurma örnek"
+   ]
   }
  ],
  "replied_comments": [
@@ -3680,6 +3694,37 @@
    },
    "note": "Windsor 7 günlük sorgu (20–26 Aralık): yalnızca 24 Aralık Reel'i (fiyat soran müşteri, seslendirmeli, dm); ~38 saatte 211 erişim (dün 182), skip %62,7, ort. izlenme 7,3 sn, 0 paylaşım, 3 kaydetme. Takipçi 8 → 8. Kuyrukta 14 seslendirmeli Reel (26 Aralık – 20 Ocak); bugün 19:10 'Hangi biyografi takip ettirir?' (hangisi). 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (24–26 Aralık): büyük gelişme yok (Grok 4.8 betası henüz çıkmadı; Instagram 90 dakikalık video testi Ekim'den, yeni değil; platform ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (17961532140310551).",
    "lesson": "Erişim ikinci günde yavaş büyüyor (182 → 211) ama test havuzunu aşmadı; kaydetme 3'e çıktı, paylaşım hâlâ 0. Gönderme/erişim hedefi (%1) tutmadı."
+  },
+  {
+   "date": "2026-12-27",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18149558212585675",
+    "slug": "2026-12-28-biyografi-hangisi",
+    "kind": "reel",
+    "format": "hangisi",
+    "published": "2026-12-26T16:14:54+0000",
+    "reach": 93,
+    "views": 108,
+    "skip_rate": 0.65,
+    "avg_watch_s": 8.0,
+    "shares": 0,
+    "saved": 1,
+    "likes": 1,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18111938491973441",
+    "slug": "2026-12-26-fiyat-soran-musteri",
+    "reach": 211,
+    "views": 233,
+    "skip_rate": 0.627,
+    "avg_watch_s": 7.3,
+    "shares": 0,
+    "saved": 3
+   },
+   "note": "Windsor 7 günlük sorgu (21–27 Aralık): 26 Aralık Reel'i (Hangi biyografi takip ettirir?, hangisi, seslendirmeli) ~16 saatte 93 erişim, 108 izlenme, skip %65, ort. izlenme 8,0 sn, 0 paylaşım, 1 kaydetme. 24 Aralık Reel'i 211'de sabit (skip %62,7, 7,3 sn, 0 paylaşım, 3 kaydetme). Takipçi 8 → 8. Bugün Reel günü değil; sıradaki 28 Aralık 'Reel kapağın neden kesiliyor?' (once-sonra). Kuyrukta 13 seslendirmeli Reel (28 Aralık – 20 Ocak), metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (25–27 Aralık): büyük gelişme yok (Grok 4.8 betası hâlâ çıkmadı; platform ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18120652196012558).",
+   "lesson": "Ort. izlenme ilk kez 8 sn çizgisine ulaştı (8,0 sn) ama skip %65 ve paylaşım 0; erişim ilk 16 saatte 24 Aralık Reel'inin gerisinde. Gönderme/erişim hedefi (%1) yine tutmadı."
   }
  ],
  "planned_reels": [
