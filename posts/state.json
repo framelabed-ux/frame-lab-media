@@ -2030,6 +2030,21 @@
    "sources": [
     "genel görsel hiyerarşi tavsiyesi; rakam ya da iddia yok; Kahve Durağı ve %20 uydurma örnek"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "2026-12-28-story",
+   "file": "posts/2026-12-28-story/story.jpg",
+   "media_id": "18207983530389633",
+   "published": true,
+   "layout": "chat",
+   "style": "arayuz",
+   "topic_area": "platform",
+   "about": "DM ipucu: 'Aynı soruya her gün aynı cevabı mı yazıyorsun?' DM kartı: 'Yeni müşteri · Mesaj isteği' → 'Merhaba, fiyat alabilir miyim?'; lime çerçeveli 'Kayıtlı yanıt · fiyat' önerisi ('Merhaba, hoş geldiniz! Fiyat listemizi hemen gönderiyorum. Hangi hizmetle ilgileniyorsunuz?'); yazma çubuğunda 'fiyat'. Adımlar: 1 Profesyonel hesapta Kayıtlı yanıtlar bölümünü aç. 2 Cevabı bir kez yaz, kısayol ver: “fiyat”. 3 DM'de kısayolu yaz, cevap hazır gelsin. 3D Kare (mutlu). CTA 'En çok hangi soruyu alıyorsun? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
+   "sources": [
+    "https://www.guidingtech.com/how-to-create-saved-replies-on-instagram/",
+    "https://planoly.com/blog/use-instagrams-quick-replies-feature-planoly (kayıtlı yanıtlar yalnızca profesyonel hesaplarda; kısayol yazınca öneri çıkar)"
+   ]
   }
  ],
  "replied_comments": [
@@ -3725,6 +3740,37 @@
    },
    "note": "Windsor 7 günlük sorgu (21–27 Aralık): 26 Aralık Reel'i (Hangi biyografi takip ettirir?, hangisi, seslendirmeli) ~16 saatte 93 erişim, 108 izlenme, skip %65, ort. izlenme 8,0 sn, 0 paylaşım, 1 kaydetme. 24 Aralık Reel'i 211'de sabit (skip %62,7, 7,3 sn, 0 paylaşım, 3 kaydetme). Takipçi 8 → 8. Bugün Reel günü değil; sıradaki 28 Aralık 'Reel kapağın neden kesiliyor?' (once-sonra). Kuyrukta 13 seslendirmeli Reel (28 Aralık – 20 Ocak), metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (25–27 Aralık): büyük gelişme yok (Grok 4.8 betası hâlâ çıkmadı; platform ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18120652196012558).",
    "lesson": "Ort. izlenme ilk kez 8 sn çizgisine ulaştı (8,0 sn) ama skip %65 ve paylaşım 0; erişim ilk 16 saatte 24 Aralık Reel'inin gerisinde. Gönderme/erişim hedefi (%1) yine tutmadı."
+  },
+  {
+   "date": "2026-12-28",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18149558212585675",
+    "slug": "2026-12-28-biyografi-hangisi",
+    "kind": "reel",
+    "format": "hangisi",
+    "published": "2026-12-26T16:14:54+0000",
+    "reach": 105,
+    "views": 120,
+    "skip_rate": 0.643,
+    "avg_watch_s": 8.0,
+    "shares": 0,
+    "saved": 1,
+    "likes": 1,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18111938491973441",
+    "slug": "2026-12-26-fiyat-soran-musteri",
+    "reach": 211,
+    "views": 233,
+    "skip_rate": 0.627,
+    "avg_watch_s": 7.3,
+    "shares": 0,
+    "saved": 3
+   },
+   "note": "Windsor 7 günlük sorgu (22–28 Aralık): 26 Aralık Reel'i (Hangi biyografi takip ettirir?, hangisi) ~40 saatte 105 erişim (dün 93), 120 izlenme, skip %64,3, ort. izlenme 8,0 sn (7.964 ms), 0 paylaşım, 1 kaydetme. 24 Aralık Reel'i 211'de sabit. Takipçi 8 → 8. Bugün Reel günü: 19:10 'Reel kapağın profilde neden kesiliyor?' (once-sonra, kuyrukta, voice: true). Kuyrukta 13 seslendirmeli Reel (28 Aralık – 20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (26–28 Aralık): büyük gelişme yok (Grok 4.8 betası hâlâ yayınlanmadı; GPT-6.3 Astra 11 Aralık'ta çıkmıştı, yeni değil; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18207983530389633).",
+   "lesson": "Biyografi Reel'i ikinci günde 105'te; test havuzunu aşmadı. İki Reel'de de skip %63–64 ve 0 paylaşım: hap (3–8. sn gönderme ipucu) ve düzeltilmiş 0. kareyle üretilen ilk Reel'ler Ocak'ta gelecek; asıl karşılaştırma onlarla."
   }
  ],
  "planned_reels": [
