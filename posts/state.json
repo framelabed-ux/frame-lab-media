@@ -2552,6 +2552,17 @@
     "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/",
     "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
    ]
+  },
+  {
+   "key": "ai-demon-slayer-fan-film-kaldirildi",
+   "topic": "Ezjie adlı üreticinin yapay zekâyla (Kling 4.5, Claude, Suno; ~1.519 klip, 5 gün) yaptığı 103 dakikalık 'Demon Slayer' hayran filmi X'te 17 milyonu aştı (26 Aralık), ardından telif sahibinin bildirimiyle kaldırıldı (TheWrap, 28 Aralık)",
+   "found": "2026-12-29",
+   "big": false,
+   "sources": [
+    "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/",
+    "https://www.justjared.com/2026/12/28/demon-slayer-ai-generated-fan-movie-sony-copyright-takedown/"
+   ],
+   "note": "Viral bir video ve kaldırılma haberi; yeni model ya da platform özelliği değil, büyük gelişme ölçütünü karşılamıyor. Telifi kimin bildirdiği kaynaklarda net değil (Sony Pictures yorum yapmadı). 'Başkasının karakteriyle yapay zekâ videosu yaparsan ne olur?' açısıyla içerik üreticilerine plan konusu olabilir."
   }
  ],
  "scheduled": [],
