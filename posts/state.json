@@ -2061,6 +2061,18 @@
    "sources": [
     "genel istem tavsiyesi; rakam ya da iddia yok; seramik atölyesi uydurma örnek"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "2026-12-30-story",
+   "file": "posts/2026-12-30-story/story.jpg",
+   "media_id": "18136830502693236",
+   "published": true,
+   "layout": "annotated-message",
+   "style": "3d",
+   "topic_area": "para",
+   "about": "Para ipucu: 'Ocakta fiyatlarını güncelleyecek misin?' Alt satır: 'Müşterin yeni fiyatı faturada değil, önce senden duysun.' Koyu yeşil mesaj balonunda kopyalanacak duyuru ('MÜŞTERİLERİNE GÖNDER, KENDİNE GÖRE DÜZENLE'): 'Merhaba! 15 Ocak'tan itibaren fiyatlarımız güncelleniyor. Yeni fiyat listesini aşağıya bırakıyorum. Bu tarihe kadar onaylanan işler eski fiyattan devam ediyor. Sorunuz olursa yazabilirsiniz.' Üç vurgu numaralı; altında kontrol listesi: 1 Ne zaman başlıyor? 2 Ne değişiyor? 3 Eski işler ne olacak? Sağ üstte 3D Kare (göz). Pembe CTA: 'Zammı nasıl duyuruyorsun? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
+   "sources": []
   }
  ],
  "replied_comments": [
@@ -3830,6 +3842,37 @@
    },
    "note": "Windsor 7 günlük sorgu (23–29 Aralık): 28 Aralık Reel'i (Reel kapağın profilde neden kesiliyor?, once-sonra, seslendirmeli) ~16 saatte 127 erişim, 148 izlenme, skip %78,8, ort. izlenme 4,6 sn (4.641 ms), 0 paylaşım, 0 kaydetme, 2 beğeni. 26 Aralık Reel'i 106 (skip %64,1, 8,0 sn), 24 Aralık Reel'i 211 (skip %63,1, 7,2 sn). Takipçi 8 → 8. Bugün Reel günü değil; sıradaki 30 Aralık 'Yeni yılda hesabını 10 dakikada toparla' (liste, voice: true). Kuyrukta 12 seslendirmeli Reel (30 Aralık – 20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem taraması (27–29 Aralık): büyük gelişme yok (Grok 4.8 yalnızca SpaceX, Tesla ve iş ortaklarında kapalı beta; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18141056059758280).",
    "lesson": "Kapak Reel'i son üç Reel'in en kötü açılışı: skip %78,8 (hedef < %60), ort. izlenme 4,6 sn. Üç Reel üst üste paylaşım 0; gönderme/erişim hedefi (%1) tutmadı."
+  },
+  {
+   "date": "2026-12-30",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18206234848390013",
+    "slug": "2026-12-30-reel-kapagi-kesiliyor",
+    "kind": "reel",
+    "format": "once-sonra",
+    "published": "2026-12-28T16:12:48+0000",
+    "reach": 253,
+    "views": 290,
+    "skip_rate": 0.717,
+    "avg_watch_s": 6.0,
+    "shares": 0,
+    "saved": 2,
+    "likes": 4,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18149558212585675",
+    "slug": "2026-12-28-biyografi-hangisi",
+    "reach": 106,
+    "views": 122,
+    "skip_rate": 0.641,
+    "avg_watch_s": 8.0,
+    "shares": 0,
+    "saved": 1
+   },
+   "note": "Windsor 7 günlük sorgu (24–30 Aralık): 28 Aralık Reel'i (Reel kapağın profilde neden kesiliyor?) ~40 saatte 253 erişim, 290 izlenme, skip %71,7, ort. izlenme 6,0 sn (5.990 ms), 0 paylaşım, 2 kaydetme, 4 beğeni (dün 127 / %78,8 / 4,6 sn). 24 Aralık Reel'i 211 (skip %63,1, 7,2 sn, 3 kaydetme), 26 Aralık 106 (skip %64,1, 8,0 sn). Takipçi 8 → 8. Bugün Reel günü: 'Yeni yılda hesabını 10 dakikada toparla' (liste, voice: true) akşam görevinde 19:10. Kuyrukta 12 seslendirmeli Reel (30 Aralık – 20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok, üretilmedi. Gündem (28–30 Aralık): büyük gelişme yok (Grok 4.8 hâlâ kapalı beta; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18136830502693236).",
+   "lesson": "Kapak Reel'i ikinci günde 127'den 253'e çıktı, skip %78,8'den %71,7'ye indi ama hâlâ hedefin (< %60) çok üstünde; dört Reel üst üste paylaşım 0."
   }
  ],
  "planned_reels": [
