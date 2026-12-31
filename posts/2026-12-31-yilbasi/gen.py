@@ -49,7 +49,6 @@ body{{width:{W}px;height:{H}px;background:#0B0B0D;overflow:hidden;font-family:In
 <canvas id="grain" width="480" height="270"></canvas><div id="vig"></div>
 <div id="cd"></div>
 {sub_html}
-<div id="hd">@frame.labo</div>
 <div id="end"><div id="e1">Bu videoyu baştan sona<br><em>yapay zekâyla</em> biz ürettik.</div><div id="e2">Markan için de üretelim.</div><div id="e3">DM'den yaz</div></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -66,7 +65,7 @@ window.SFX=[[0.2,'whoosh'],[15.2,'tick'],[15.9,'tick'],[16.6,'tick'],[26.4,'ding
 window.render=function(t){{
   gx.putImageData(NZ[Math.floor(t*30)%6],0,0);
   for(const [id,a,b,n] of SCN){{
-    const el=$(id), o=win(t,a,b,id=='s1'?0.4:0.6,0.6); el.style.opacity=o;
+    const el=$(id), o=id=='s1'?win(t,-1,b,0.4,0.6):win(t,a,b,0.6,0.6); el.style.opacity=o;
     const k=KB[id], p=S((t-a)/(b-a)), s=k[0]+(k[1]-k[0])*p, ty=k[3]+(k[4]-k[3])*p;
     el.style.transformOrigin=k[2]; el.style.transform=`translateY(${{ty}}px) scale(${{s}})`;
     const q=cl((t-a)/(b-a))*(n-1), f0=Math.floor(q), fr=q-f0;
@@ -81,7 +80,7 @@ window.render=function(t){{
   const cd=$('cd'); let num='', cv=0, cs=1;
   [[15.2,'3'],[15.9,'2'],[16.6,'1']].forEach(([a,s])=>{{if(t>=a&&t<a+0.7){{num=s; const u=(t-a)/0.7; cv=cl(u/0.12)*cl((1-u)/0.25); cs=1.25-0.25*E(u/0.4);}}}});
   cd.textContent=num; cd.style.opacity=cv; cd.style.transform=`scale(${{cs}})`;
-  const tt=$('ttl'); if(tt){{tt.style.opacity=win(t,0.3,26.3,.6,.5);}}
+  const tt=$('ttl'); if(tt){{tt.style.opacity=win(t,-1,26.3,.6,.5);}}
   // kapanış kartı
   $('end').style.opacity=cl((t-26.3)/0.6);
   $('e1').style.opacity=cl((t-26.9)/0.5); $('e1').style.transform=`translateY(${{(1-E((t-26.9)/0.7))*24}}px)`;
