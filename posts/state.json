@@ -2075,6 +2075,20 @@
    "topic_area": "para",
    "about": "Para ipucu: 'Ocakta fiyatlarını güncelleyecek misin?' Alt satır: 'Müşterin yeni fiyatı faturada değil, önce senden duysun.' Koyu yeşil mesaj balonunda kopyalanacak duyuru ('MÜŞTERİLERİNE GÖNDER, KENDİNE GÖRE DÜZENLE'): 'Merhaba! 15 Ocak'tan itibaren fiyatlarımız güncelleniyor. Yeni fiyat listesini aşağıya bırakıyorum. Bu tarihe kadar onaylanan işler eski fiyattan devam ediyor. Sorunuz olursa yazabilirsiniz.' Üç vurgu numaralı; altında kontrol listesi: 1 Ne zaman başlıyor? 2 Ne değişiyor? 3 Eski işler ne olacak? Sağ üstte 3D Kare (göz). Pembe CTA: 'Zammı nasıl duyuruyorsun? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
    "sources": []
+  },
+  {
+   "date": "2026-12-31",
+   "slug": "2026-12-31-story",
+   "file": "posts/2026-12-31-story/story.jpg",
+   "media_id": "18135525838831311",
+   "published": true,
+   "layout": "tiles",
+   "style": "3d",
+   "topic_area": "platform",
+   "about": "Yıl sonu ipucu: 'Ocak planını yaparken boş sayfaya mı bakıyorsun?' Alt satır: 'Cevap profilinde: bu yıl en çok kaydedilen gönderilerin. Kaydedilen gönderi, izleyicinin yeniden bakmak istediği konudur.' Üç gönderi kartı (1 pembe, 2–3 lime, kaydetme simgesi). Adımlar: 1 İçgörülerde gönderilerini kaydetme sayısına göre sırala. 2 En çok kaydedilen 3 gönderiyi not al. 3 Ocakta aynı konuları yeni bir formatla anlat. 3D Kare (mutlu). Pembe CTA: 'Hangi konun birinci? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
+   "sources": [
+    "genel ipucu; rakam ya da iddia yok"
+   ]
   }
  ],
  "replied_comments": [
@@ -2577,6 +2591,16 @@
     "https://www.justjared.com/2026/12/28/demon-slayer-ai-generated-fan-movie-sony-copyright-takedown/"
    ],
    "note": "Viral bir video ve kaldırılma haberi; yeni model ya da platform özelliği değil, büyük gelişme ölçütünü karşılamıyor. Telifi kimin bildirdiği kaynaklarda net değil (Sony Pictures yorum yapmadı). 'Başkasının karakteriyle yapay zekâ videosu yaparsan ne olur?' açısıyla içerik üreticilerine plan konusu olabilir."
+  },
+  {
+   "key": "grok-5-beta",
+   "topic": "xAI, Grok 4.8 yerine geçen modeli Grok 5 olarak adlandırdı ve yalnızca seçili kullanıcılara beta açtı; genel kullanıcılar Grok 4.7'de, çıkış tarihi yok",
+   "found": "2026-12-31",
+   "big": false,
+   "note": "Kapalı beta, kitlenin bu hafta kullanacağı bir şey değil; yapay zekâ. Herkese açılırsa yeniden değerlendirilir.",
+   "sources": [
+    "https://www.tokenpost.com/news/technology/84493"
+   ]
   }
  ],
  "scheduled": [],
@@ -3875,6 +3899,37 @@
    },
    "note": "Windsor 7 günlük sorgu (24–30 Aralık): 28 Aralık Reel'i (Reel kapağın profilde neden kesiliyor?) ~40 saatte 253 erişim, 290 izlenme, skip %71,7, ort. izlenme 6,0 sn (5.990 ms), 0 paylaşım, 2 kaydetme, 4 beğeni (dün 127 / %78,8 / 4,6 sn). 24 Aralık Reel'i 211 (skip %63,1, 7,2 sn, 3 kaydetme), 26 Aralık 106 (skip %64,1, 8,0 sn). Takipçi 8 → 8. Bugün Reel günü: 'Yeni yılda hesabını 10 dakikada toparla' (liste, voice: true) akşam görevinde 19:10. Kuyrukta 12 seslendirmeli Reel (30 Aralık – 20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok, üretilmedi. Gündem (28–30 Aralık): büyük gelişme yok (Grok 4.8 hâlâ kapalı beta; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18136830502693236).",
    "lesson": "Kapak Reel'i ikinci günde 127'den 253'e çıktı, skip %78,8'den %71,7'ye indi ama hâlâ hedefin (< %60) çok üstünde; dört Reel üst üste paylaşım 0."
+  },
+  {
+   "date": "2026-12-31",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18141707839710399",
+    "slug": "2027-01-02-yeni-yil-profil-toparla",
+    "kind": "reel",
+    "format": "liste",
+    "published": "2026-12-30T16:12:43+0000",
+    "reach": 1119,
+    "views": 1209,
+    "skip_rate": 0.437,
+    "avg_watch_s": 6.9,
+    "shares": 4,
+    "saved": 23,
+    "likes": 7,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18206234848390013",
+    "slug": "2026-12-30-reel-kapagi-kesiliyor",
+    "reach": 253,
+    "views": 290,
+    "skip_rate": 0.717,
+    "avg_watch_s": 6.0,
+    "shares": 0,
+    "saved": 2
+   },
+   "note": "Windsor 7 günlük sorgu (25–31 Aralık): 30 Aralık Reel'i (Yeni yılda hesabını 10 dakikada toparla, liste, seslendirmeli) ~16 saatte 1.119 erişim, 1.209 izlenme, skip %43,7, ort. izlenme 6,9 sn (6.930 ms), 4 paylaşım, 23 kaydetme, 7 beğeni, 0 yorum. 28 Aralık Reel'i 253 (skip %71,7, 6,0 sn, 2 kaydetme), 26 Aralık 106 (skip %64,1, 8,0 sn). Takipçi 8 → 8. Bugün Reel günü: yılbaşı videosu (voice: true) akşam görevinde 19:10. Kuyrukta yılbaşından sonra 10 seslendirmeli Reel (2–20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem (29–31 Aralık): büyük gelişme yok (Grok 5 adıyla yalnızca seçili kullanıcılara beta; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18135525838831311).",
+   "lesson": "Liste formatı ilk kez test havuzunu aştı: skip %43,7 (hedefin altında), 23 kaydetme (kaydetme/erişim %2,1), paylaşım/erişim %0,36 (hedef %1). Ort. izlenme 6,9 sn hâlâ 8 sn hedefinin altında."
   }
  ],
  "planned_reels": [
