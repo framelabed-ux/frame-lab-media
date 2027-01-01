@@ -2091,6 +2091,20 @@
    "sources": [
     "genel ipucu; rakam ya da iddia yok"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "slug": "2027-01-01-story",
+   "file": "posts/2027-01-01-story/story.jpg",
+   "media_id": "18111618863649343",
+   "published": true,
+   "layout": "bignum",
+   "style": "3d",
+   "topic_area": "marka",
+   "about": "Marka ipucu: 'Her yerde hâlâ 2026 mı yazıyor?' Alt satır: 'Yılın ilk günü, eski tarihleri bulmak için en kolay gün.' Dev '2026' (gri, pembe çizik) → '2027' (lime). 'BUGÜN ŞU ÜÇ YERE BAK': 1 Web sitenin en alt satırı (“© 2026” gibi telif satırı) 2 Fiyat listen ve teklif şablonun (Tarih ve geçerlilik süresi) 3 E-posta imzan ve biyografin (“2026 kampanyası” gibi eski ifadeler). Not: 'Eski bir tarih, sayfanın uzun süredir güncellenmediğini düşündürebilir.' 3D Kare (şaşkın). Pembe CTA: 'Sende hangisi eski kaldı? DM'den yaz'. Öne çıkan önerisi: Mutfak.",
+   "sources": [
+    "genel ipucu; rakam ya da iddia yok"
+   ]
   }
  ],
  "replied_comments": [
@@ -3932,6 +3946,36 @@
    },
    "note": "Windsor 7 günlük sorgu (25–31 Aralık): 30 Aralık Reel'i (Yeni yılda hesabını 10 dakikada toparla, liste, seslendirmeli) ~16 saatte 1.119 erişim, 1.209 izlenme, skip %43,7, ort. izlenme 6,9 sn (6.930 ms), 4 paylaşım, 23 kaydetme, 7 beğeni, 0 yorum. 28 Aralık Reel'i 253 (skip %71,7, 6,0 sn, 2 kaydetme), 26 Aralık 106 (skip %64,1, 8,0 sn). Takipçi 8 → 8. Bugün Reel günü: yılbaşı videosu (voice: true) akşam görevinde 19:10. Kuyrukta yılbaşından sonra 10 seslendirmeli Reel (2–20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem (29–31 Aralık): büyük gelişme yok (Grok 5 adıyla yalnızca seçili kullanıcılara beta; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18135525838831311).",
    "lesson": "Liste formatı ilk kez test havuzunu aştı: skip %43,7 (hedefin altında), 23 kaydetme (kaydetme/erişim %2,1), paylaşım/erişim %0,36 (hedef %1). Ort. izlenme 6,9 sn hâlâ 8 sn hedefinin altında."
+  },
+  {
+   "date": "2027-01-01",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18143121385656166",
+    "slug": "2026-12-31-yilbasi",
+    "kind": "reel",
+    "published": "2026-12-31T16:15:56+0000",
+    "reach": 101,
+    "views": 111,
+    "skip_rate": 0.647,
+    "avg_watch_s": 3.4,
+    "shares": 0,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18141707839710399",
+    "slug": "2027-01-02-yeni-yil-profil-toparla",
+    "reach": 1133,
+    "views": 1226,
+    "skip_rate": 0.438,
+    "avg_watch_s": 6.9,
+    "shares": 4,
+    "saved": 23
+   },
+   "note": "Windsor 7 günlük sorgu (26 Aralık – 1 Ocak): 31 Aralık yılbaşı Reel'i ~13 saatte 101 erişim, 111 izlenme, skip %64,7, ort. izlenme 3,4 sn (3.369 ms), 0 paylaşım, 0 kaydetme, 0 beğeni. 30 Aralık Reel'i (profil toparla) 1.133 erişim, 23 kaydetme, 4 paylaşım (dün 1.119). 28 Aralık 253, 26 Aralık 107. Takipçi 8 → 8. Bugün Reel günü değil; sıradaki 2 Ocak 'Hashtag hakkın artık beş' (oyun, voice: true). Kuyrukta 10 seslendirmeli Reel (2–20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem (30 Aralık – 1 Ocak): büyük gelişme yok (Qwen-Image-3.5 kapalı API, Çin açık modelleri; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18111618863649343).",
+   "lesson": "Yılbaşı Reel'i test havuzunda kaldı (101, 3,4 sn): kitleye 'bu hafta yapacağı iş' dokunmayan kutlama videosu, liste formatının (1.133, 23 kaydetme) tam tersi sonuç verdi."
   }
  ],
  "planned_reels": [
