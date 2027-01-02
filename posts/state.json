@@ -2787,6 +2787,51 @@
     "0. kare kontrolü + reelkit hd() düzeltmesi",
     "gönderme ipucu hapı 3–8. saniyede"
    ]
+  },
+  {
+   "week_end": "2027-01-02",
+   "range": "2026-12-27..2027-01-02",
+   "followers": 8,
+   "followers_prev": 8,
+   "followers_change": 0,
+   "note": "Windsor last_14dT (force_refresh yok). Haftada 3 Reel: 28 Aralık (Reel kapağı, önce-sonra, arayüz), 30 Aralık (Profil toparla, liste, 3D + sayaç), 31 Aralık (yılbaşı, hipergerçekçi yapay zekâ, etiketsiz, DM'den hizmet çağrısı). Erişim gönderi başına toplamdır (tekil değil).",
+   "posts": 3,
+   "views": 1634,
+   "reach": 1494,
+   "per_post": {
+    "18206234848390013": {
+     "reach": 254,
+     "views": 290,
+     "skip": 0.717,
+     "avg_watch_s": 6.0,
+     "saves_per_reach": 0.0079,
+     "shares_per_reach": 0.0
+    },
+    "18141707839710399": {
+     "reach": 1135,
+     "views": 1229,
+     "skip": 0.44,
+     "avg_watch_s": 6.9,
+     "saves_per_reach": 0.0203,
+     "shares_per_reach": 0.0035
+    },
+    "18143121385656166": {
+     "reach": 105,
+     "views": 115,
+     "skip": 0.66,
+     "avg_watch_s": 3.5,
+     "saves_per_reach": 0.0,
+     "shares_per_reach": 0.0
+    }
+   },
+   "best": "18141707839710399 (Profil toparla: 1.135 erişim, skip %44, 23 kaydetme %2,0, 4 paylaşım %0,35)",
+   "worst": "18143121385656166 (Yılbaşı: 105 erişim, skip %66, 3,5 sn, 0 kaydetme, 0 paylaşım)",
+   "shares_per_reach_max": "%0,35 (hedef %1 tutmadı)",
+   "changes": [
+    "ilk 2 sn arayüz değil hareket",
+    "takvim kancası",
+    "tanıtım dozu"
+   ]
   }
  ],
  "daily_metrics": [
