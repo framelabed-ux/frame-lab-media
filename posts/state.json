@@ -2105,6 +2105,20 @@
    "sources": [
     "genel ipucu; rakam ya da iddia yok"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "slug": "2027-01-02-story",
+   "file": "posts/2027-01-02-story/story.jpg",
+   "media_id": "18115448081218439",
+   "published": true,
+   "layout": "compare",
+   "style": "3d",
+   "topic_area": "tasarim",
+   "about": "Tasarım ipucu: 'Profil fotoğrafın küçük dairede okunuyor mu?' Alt satır: 'Yorumlarda ve mesaj listesinde logon bir parmak ucu kadar görünür.' Karşılaştırma: 'Böyle kaybolur' (krem dairede uzun, kenarlardan kesilen 'ATÖLYE MİNA SERAMİK' yazısı, büyük ve küçük hali; 'Uzun yazı, kesik kenarlar') ↔ 'Böyle okunur' (siyah dairede lime 'M'; 'Tek harf, ortada, boşluklu'). 'YÜKLEMEDEN ÖNCE ÜÇ KONTROL': 1 Uzun yazıyı çıkar (Tek harf yeter, adın zaten yanında yazıyor.) 2 Logoyu ortaya al (Daire köşeleri keser, etrafında boşluk bırak.) 3 Küçültüp bak (Kendi yorumunun yanında hâlâ tanınıyor mu?). 3D Kare (göz). Pembe CTA: 'Seninki hangi tarafta? DM'den yaz'. Öne çıkan önerisi: Tasarım.",
+   "sources": [
+    "genel ipucu; rakam ya da iddia yok; marka adı uydurma"
+   ]
   }
  ],
  "replied_comments": [
@@ -2616,6 +2630,17 @@
    "note": "Kapalı beta, kitlenin bu hafta kullanacağı bir şey değil; yapay zekâ. Herkese açılırsa yeniden değerlendirilir.",
    "sources": [
     "https://www.tokenpost.com/news/technology/84493"
+   ]
+  },
+  {
+   "key": "tiktok-sartlar-ai-egitimi-2027",
+   "topic": "TikTok'un yeni kullanım şartları (ABD dışı 'RoW' sürümü): içerik lisansı yapay zekâ eğitimini açıkça kapsıyor, başka kullanıcının videosunu ticari kullanmak izin gerektiriyor; 15 Aralık 2026'da yayımlandı, 14 Ocak 2027'de yürürlükte",
+   "found": "2027-01-02",
+   "big": false,
+   "note": "Son 48 saatin duyurusu değil; tek kaynak bir araç satıcısının blogu (birincil metin tiktok.com/legal üzerinden doğrulanmadı). Türkiye'nin hangi sürüme girdiği belirtilmemiş. Kendi işinde açısı (Reel'ini TikTok'a da yükleyenler) varsa birincil metinle doğrulanıp değerlendirilebilir.",
+   "sources": [
+    "https://cut.pro/en/blog/tiktok-terms-ai-training-2027",
+    "https://www.tiktok.com/legal/page/row/terms-of-service/en"
    ]
   }
  ],
@@ -3976,6 +4001,36 @@
    },
    "note": "Windsor 7 günlük sorgu (26 Aralık – 1 Ocak): 31 Aralık yılbaşı Reel'i ~13 saatte 101 erişim, 111 izlenme, skip %64,7, ort. izlenme 3,4 sn (3.369 ms), 0 paylaşım, 0 kaydetme, 0 beğeni. 30 Aralık Reel'i (profil toparla) 1.133 erişim, 23 kaydetme, 4 paylaşım (dün 1.119). 28 Aralık 253, 26 Aralık 107. Takipçi 8 → 8. Bugün Reel günü değil; sıradaki 2 Ocak 'Hashtag hakkın artık beş' (oyun, voice: true). Kuyrukta 10 seslendirmeli Reel (2–20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok. Gündem (30 Aralık – 1 Ocak): büyük gelişme yok (Qwen-Image-3.5 kapalı API, Çin açık modelleri; Instagram/TikTok/YouTube ve tasarım araçlarında yeni duyuru bulunamadı). Story yayınlandı (18111618863649343).",
    "lesson": "Yılbaşı Reel'i test havuzunda kaldı (101, 3,4 sn): kitleye 'bu hafta yapacağı iş' dokunmayan kutlama videosu, liste formatının (1.133, 23 kaydetme) tam tersi sonuç verdi."
+  },
+  {
+   "date": "2027-01-02",
+   "followers": 8,
+   "last_reel": {
+    "media_id": "18143121385656166",
+    "slug": "2026-12-31-yilbasi",
+    "kind": "reel",
+    "published": "2026-12-31T16:15:56+0000",
+    "reach": 104,
+    "views": 114,
+    "skip_rate": 0.657,
+    "avg_watch_s": 3.5,
+    "shares": 0,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "prev_reel": {
+    "media_id": "18141707839710399",
+    "slug": "2027-01-02-yeni-yil-profil-toparla",
+    "reach": 1134,
+    "views": 1228,
+    "skip_rate": 0.439,
+    "avg_watch_s": 6.9,
+    "shares": 4,
+    "saved": 23
+   },
+   "note": "Windsor 7 günlük sorgu (27 Aralık – 2 Ocak): 31 Aralık yılbaşı Reel'i ~37 saatte 104 erişim, 114 izlenme, skip %65,7, ort. izlenme 3,5 sn (3.519 ms), 0 paylaşım, 0 kaydetme, 0 beğeni. 30 Aralık Reel'i (profil toparla) 1.134 erişim, 1.228 izlenme, 23 kaydetme, 4 paylaşım, skip %43,9. 28 Aralık 253. Takipçi 8 → 8. Bugün Reel günü: 'Hashtag hakkın artık beş' (oyun, voice: true) akşam görevinde 19:10. Kuyrukta bugünden sonra 9 seslendirmeli Reel (4–20 Ocak) → metin gönderilmedi; 13. metin (kısa yaz deme) için hâlâ ses yok, üretilmedi. Gündem (31 Aralık – 2 Ocak): büyük gelişme yok; TikTok'un yeni kullanım şartları (yapay zekâ eğitimi lisansta, 14 Ocak'ta yürürlükte) 15 Aralık'ta yayımlanmış, son 48 saatin haberi değil, hot_pending'e big:false yazıldı. Story yayınlandı (18115448081218439).",
+   "lesson": "Yılbaşı Reel'i ikinci günde de test havuzunda kaldı (101 → 104); 'kendi işine dokunan' liste Reel'i ile arasındaki fark 10 kat."
   }
  ],
  "planned_reels": [
